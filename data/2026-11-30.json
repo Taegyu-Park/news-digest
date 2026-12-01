@@ -1,0 +1,902 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-12-01T10:25:53.082Z",
+  "categories": [
+    {
+      "id": "it",
+      "label": "IT·과학·AI"
+    },
+    {
+      "id": "economy",
+      "label": "경제·금융"
+    },
+    {
+      "id": "politics",
+      "label": "정치·사회"
+    },
+    {
+      "id": "world",
+      "label": "세계·국제"
+    },
+    {
+      "id": "editorial",
+      "label": "사설·칼럼",
+      "opinion": true,
+      "summaryMaxChars": 220
+    }
+  ],
+  "feedStatus": [
+    {
+      "source": "Ars Technica",
+      "category": "it",
+      "ok": true,
+      "matched": 3
+    },
+    {
+      "source": "Hacker News",
+      "category": "it",
+      "ok": false,
+      "error": "fetch failed",
+      "matched": 0
+    },
+    {
+      "source": "TechCrunch",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "The Verge",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "블로터",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "전자신문",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "ZDNet Korea",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "BBC Business",
+      "category": "economy",
+      "ok": true,
+      "matched": 7
+    },
+    {
+      "source": "The Guardian",
+      "category": "economy",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "매일경제 경제",
+      "category": "economy",
+      "ok": true,
+      "matched": 4
+    },
+    {
+      "source": "연합뉴스",
+      "category": "economy",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "경향신문 사회",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "경향신문 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 26
+    },
+    {
+      "source": "노컷뉴스",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "서울신문",
+      "category": "politics",
+      "ok": true,
+      "matched": 1
+    },
+    {
+      "source": "연합뉴스 사회",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "연합뉴스 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "SBS 뉴스",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "world",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "BBC World",
+      "category": "world",
+      "ok": true,
+      "matched": 2
+    },
+    {
+      "source": "NPR",
+      "category": "world",
+      "ok": true,
+      "matched": 5
+    },
+    {
+      "source": "The Guardian",
+      "category": "world",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "연합뉴스 국제",
+      "category": "world",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "매일경제 증권",
+      "category": "economy",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "경향신문 오피니언",
+      "category": "editorial",
+      "ok": true,
+      "matched": 14
+    },
+    {
+      "source": "NYT Opinion",
+      "category": "editorial",
+      "ok": true,
+      "matched": 4
+    },
+    {
+      "source": "The Guardian Opinion",
+      "category": "editorial",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "Washington Post Opinions",
+      "category": "editorial",
+      "ok": true,
+      "matched": 6
+    },
+    {
+      "source": "동아일보 사설",
+      "category": "editorial",
+      "ok": true,
+      "matched": 15
+    },
+    {
+      "source": "동아일보 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "조선일보",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "동아일보 경제",
+      "category": "economy",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "머니투데이",
+      "category": "economy",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "Wired",
+      "category": "it",
+      "ok": true,
+      "matched": 16
+    },
+    {
+      "source": "DW News",
+      "category": "world",
+      "ok": true,
+      "matched": 4
+    }
+  ],
+  "items": [
+    {
+      "id": "eaa5641d53af",
+      "category": "it",
+      "source": "Ars Technica",
+      "region": "intl",
+      "title": "Apple이 OpenAI의 하드웨어 야망을 압살하려 한다고 OpenAI 주장",
+      "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "publishedAt": "2026-11-30T14:40:03.000Z",
+      "description": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+      "author": "Tim Bradshaw, Financial Times",
+      "summary": "전 AI 파트너였던 OpenAI와 Apple이 하드웨어 시장 경쟁을 앞두고 서로를 맹렬히 비난하고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "26b1b139cc15",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "WIRED가 추천하는 에스프레소 머신 최대 38% 할인",
+      "link": "https://www.wired.com/story/cyber-monday-coffee-espresso-deals-11-30-2026/",
+      "publishedAt": "2026-11-30T14:33:21.000Z",
+      "description": "Score discounts on WIRED-tested coffee gear before these Cyber Monday savings disappear.",
+      "author": "Kat Merck",
+      "summary": "WIRED가 엄선한 커피 용품에 대한 사이버 먼데이 할인 혜택이 종료되기 전에 구매할 수 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "d258ad75cb71",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "100달러 이하 최고 사이버 먼데이 거래 30선 (2026)",
+      "link": "https://www.wired.com/story/best-cyber-monday-deals-under-100-11-30-2026/",
+      "publishedAt": "2026-11-30T14:20:33.000Z",
+      "description": "Here are the best Cyber Monday discounts we’ve found so far on WIRED-tested gear.",
+      "author": "Molly Higgins",
+      "summary": "WIRED가 직접 테스트한 100달러 이하의 사이버 먼데이 최고 거래 상품 30개를 소개한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "1b6fde95cba3",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "최대 57% 할인 헤드폰 사이버 먼데이 거래 17선 (2026)",
+      "link": "https://www.wired.com/story/cyber-monday-headphone-deals-11-30-26/",
+      "publishedAt": "2026-11-30T14:16:40.000Z",
+      "description": "Get up to 57 percent off some of my favorite headphones and earbuds from Apple, Sony, Nothing, and more.",
+      "author": "Harry Rabinowitz",
+      "summary": "Apple, Sony, Nothing 등 브랜드의 헤드폰과 이어버드를 최대 57% 할인받을 수 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "8aa33c975c0d",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "REI 연례 휴일 세일 아웃도어 거래 36선 (2026)",
+      "link": "https://www.wired.com/story/best-rei-cyber-week-outdoor-deals-2026/",
+      "publishedAt": "2026-11-30T13:27:51.000Z",
+      "description": "Stock up on outdoor gear and gifts for friends at REI’s annual holiday sale.",
+      "author": "Scott Gilbertson",
+      "summary": "REI의 연례 휴일 세일에서 아웃도어 장비와 선물을 구입할 수 있는 기회를 제공한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "5acfc7caf2dc",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "전문가가 엄선한 사이버 먼데이 거래 (2026)",
+      "link": "https://www.wired.com/live/cyber-monday-live-2026/",
+      "publishedAt": "2026-11-30T12:50:49.000Z",
+      "description": "Oh, you thought it was over? Cyber Monday sales are just getting started, and we’re here to share our best finds and hot takes.",
+      "author": null,
+      "summary": "WIRED 전문가들이 실시간으로 발굴한 최고의 사이버 먼데이 할인 거래를 계속 소개하고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "bc40f6f0e3b0",
+      "category": "it",
+      "source": "Ars Technica",
+      "region": "intl",
+      "title": "15개월 GrapheneOS 사용 후 기존 안드로이드로 돌아갈 수 없다",
+      "link": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
+      "publishedAt": "2026-11-30T12:00:18.000Z",
+      "description": "It's not for everyone, but GrapheneOS isn't as much of a compromise as you might think.",
+      "author": "Nick Indge",
+      "summary": "GrapheneOS는 모든 사람에게 적합하지는 않지만 예상보다 큰 타협을 요구하지 않는다고 한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "e229c54a83e4",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "최대 50달러 할인 닌텐도 스위치 2 사이버 먼데이 거래 (2026)",
+      "link": "https://www.wired.com/story/best-cyber-monday-nintendo-switch-deals-11-30-2026/",
+      "publishedAt": "2026-11-30T11:26:32.000Z",
+      "description": "Plenty of game discounts have already expired, but you can still save on two console bundles and pick up Star Wars Outlaws for $25.",
+      "author": "Simon Hill",
+      "summary": "많은 게임 할인이 종료됐지만 콘솔 번들과 25달러에 구입 가능한 스타워즈 아웃로즈 등 거래가 남아있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "7ebdc01fb67f",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "트럼프 미디어, Truth Social 운영사가 여러 위기에 처했다",
+      "link": "https://www.wired.com/story/trump-media-is-in-a-world-of-trouble/",
+      "publishedAt": "2026-11-30T11:00:00.000Z",
+      "description": "The company behind Truth Social faces a plummeting stock price, multiple investigations, and just took out $450 million in loans on Monday. And that’s just for starters.",
+      "author": "Noah Shachtman",
+      "summary": "Truth Social의 운영사인 트럼프 미디어는 주가 급락, 복수의 조사, 4억 5천만 달러 대출 등 다중 위기를 겪고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "fdd9c437c15c",
+      "category": "it",
+      "source": "Ars Technica",
+      "region": "intl",
+      "title": "Review: VisionQuest는 WandaVision 3부작의 만족스러운 완결편",
+      "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+      "publishedAt": "2026-11-29T18:23:27.000Z",
+      "description": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
+      "author": "Jennifer Ouellette",
+      "summary": "창의적인 프로덕션 디자인, 위트 있는 유머, 뛰어난 연기력이 이 작품을 가치 있는 MCU 추가작으로 만들었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "a1a0aa7780b3",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "경제성장보다 더 불어나는 정부 지출…2030년 나랏돈 1000조 넘게 쓴다",
+      "link": "https://www.mk.co.kr/news/economy/12222125",
+      "publishedAt": "2026-11-30T13:19:11.000Z",
+      "description": "나랏돈 씀씀이 ‘눈덩이’ 우려 반도체 호황에 성장률 뛰자 기준 중위소득 인상폭 최대 생계급여 등 수급대상 늘어 고령화로 연금 지출도 커져 경기 꺾일땐 적자 늘어날듯821조원 규모 ..",
+      "author": "매일경제",
+      "summary": "경제 성장보다 빠른 속도로 증가하는 정부 지출이 2030년에 1000조원을 넘을 것으로 예상되며, 반도체 호황에도 불구하고 고령화와 사회보장 수급대상 확대로 인한 지출 증가가 경기 악화 시 재정 적자를 키울 것으로 우려된다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "670374df6a45",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "'비거주 종부세 공제 12억' 정부 원안 유지",
+      "link": "https://www.mk.co.kr/news/economy/12222030",
+      "publishedAt": "2026-11-30T11:07:15.000Z",
+      "description": "국회 재정경제기획위원회가 뜨거운 감자였던 종합부동산세 개정안을 정부안의 골격을 대체로 유지한 채 30일 통과시켰다. 실거주·비거주 차등 원칙을 고수한 정부안에 따라 실거주 1주택자..",
+      "author": "매일경제",
+      "summary": "국회 재정경제기획위원회가 종합부동산세 개정안을 정부안의 골격을 유지한 채 통과시켰으며, 비거주 1주택자의 공제액은 12억원으로 결정되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "8cc82e933304",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "'주가누르기 방지법' 통과 … 低PBR기업 상속세 크게 늘듯",
+      "link": "https://www.mk.co.kr/news/economy/12222029",
+      "publishedAt": "2026-11-30T11:07:11.000Z",
+      "description": "상장사 최대주주가 주가를 낮게 유지해 상속·증여세를 줄이는 것을 막기 위한 이른바 '주가 누르기 방지법'이 국회 재정경제기획위원회를 통과했다. 정부안의 업종별 상대평가 대신 주가순..",
+      "author": "매일경제",
+      "summary": "상장사 최대주주가 상속·증여세를 줄이기 위해 주가를 의도적으로 낮게 유지하는 것을 막기 위한 '주가 누르기 방지법'이 국회를 통과했으며, 이는 저PBR 기업의 상속세 부담을 크게 증가시킬 것으로 예상된다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b3f217d2cfe8",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "전기차 생산세액공제…국회 재경위서 의결",
+      "link": "https://www.mk.co.kr/news/economy/12222019",
+      "publishedAt": "2026-11-30T11:02:08.000Z",
+      "description": "전기자동차가 우여곡절 끝에 국내생산세액공제에 포함됐다. 국회 재정경제기획위원회는 30일 전체회의를 열고 전기차를 국내생산세액공제에 포함하는 내용을 담은 조세특례제한법 개정안을 의결..",
+      "author": "매일경제",
+      "summary": "국회 재정경제기획위원회가 전기자동차를 국내 생산세액공제에 포함하는 조세특례제한법 개정안을 의결했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "79537c528f17",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "엔비디아 CEO 젠슨 황이 의회 출석 시 직면할 3가지 질문",
+      "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T10:17:10.000Z",
+      "description": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "author": null,
+      "summary": "AI 칩 제조사를 주도하는 엔비디아의 복귀한 CEO 젠슨 황이 미국 의회의 비공개 청문회에서 의원들의 질의를 받을 예정이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "3fa9f65e711d",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "에너지 요금이 급등할 때 고정 요금제를 선택해야 할까?",
+      "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T10:13:20.000Z",
+      "description": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+      "author": null,
+      "summary": "가정용 에너지 요금이 급등할 예정이지만 지출을 통제할 수 있는 방법들이 존재한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "6ea6e1a24026",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "과다한 세금을 내고 있지는 않을까? 확인하는 방법",
+      "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T09:33:20.000Z",
+      "description": "Millions of people will receive their tax code digitally rather than through the post from February.",
+      "author": null,
+      "summary": "2월부터 수백만 명이 세금 코드를 우편이 아닌 디지털 방식으로 받게 된다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "45231cf61f02",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "사이버 공격으로 서비스 중단된 가운데 DWP가 600명의 추가 인력 배치",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T09:30:36.000Z",
+      "description": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+      "author": null,
+      "summary": "사이버 공격으로 서비스가 중단된 사회보장청이 추가 인력을 배치했으며, 지급 지연이나 우려사항이 있는 청구자들은 정부 헬프라인에 전화해야 한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "a99dc9492458",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "AI로 생성된 고장 난 제품 사진이 소규모 기업에 대한 환불 청구에 악용되고 있어",
+      "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T06:07:45.000Z",
+      "description": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
+      "author": null,
+      "summary": "중소 기업을 대상으로 AI 생성 이미지를 이용한 거짓 환불 청구가 증가하고 있으며, 기업들이 의심 사례를 적발하기 어려운 상황이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "16dda88b3793",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "생수 불안이 드러낸 인도의 안전한 먹는물 확보의 어려움",
+      "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T00:20:52.000Z",
+      "description": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
+      "author": null,
+      "summary": "인도의 최대 생수 브랜드에서 규제 당국이 안전 문제를 적발한 사건이 국가적 먹는물 안전 문제를 노출시켰다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "3ccc41586bff",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "김정은, 1일 중국 국빈방문",
+      "link": "https://www.khan.co.kr/article/202611302125015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-11-30T12:25:01.000Z",
+      "description": "전용열차 오후 베이징 도착 전망최고지도자 집권 후 7번째 방중국빈방문은 김일성 후 44년 만국정원 “정상회담 후 3일 복귀”김정은 북한 국무위원장이 시진핑 중국 국가주석의 초청으로 중국을 국빈방문한다. 김 위원장은 30일 평양에서 전용열차 태양호를 타고 출발해 이튿날인 12월1일 오후 베이징에 도착할 것으로 보인다. 북한 최고지도자의 중국 국빈방문은 김일성···",
+      "author": "김병관 기자",
+      "summary": "김정은 북한 국무위원장이 시진핑 중국 국가주석의 초청으로 11월 30일 평양에서 전용열차로 출발해 12월 1일 오후 베이징에 도착할 예정이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "dfa08cf776b6",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "김정은 '최고 예우' 3박4일…경제·군사 협력 구체화 나설 듯",
+      "link": "https://www.khan.co.kr/article/202611302119005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-11-30T12:19:00.000Z",
+      "description": "북·중 정상회담 주요 의제는방중 앞두고 군부대 시찰 김정은 북한 국무위원장이 지난 29일 미사일총국 산하 무기체계학원에서 군 관계자의 설명을 듣고 있다. 창밖으로 미사일과 군용차량이 보인다. 연합뉴스중 “조·중관계, 양국 관심사 논의”…우호 과시 ‘외교 이벤트’ 예고 접경지 교역 확대·두만강 하구 개발 프로젝트 등 경협 논의 전망 대미 메시지 조율 등 ‘북···",
+      "author": "김원진·김병관 기자",
+      "summary": "김정은 국무위원장의 3박4일 중국 국빈방문은 최고 예우로 진행되며, 양국은 접경지 교역 확대 및 두만강 하구 개발 등 경협과 대미 메시지 조율을 논의할 것으로 예상된다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "2768eab65313",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "김정은, 태양호 열차로 중국 방문…베이징 외 상하이 등 지역 첫 방문 관측",
+      "link": "https://www.khan.co.kr/article/202611302118005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-11-30T12:18:00.000Z",
+      "description": "김정은 방중 예상 일정“환영회·회담·만찬” 발표한 중국 날짜·장소 등 세부 내용 ‘미공개’김정은 북한 국무위원장의 중국 국빈방문이 공식 발표되면서 김 위원장의 방중 일정에 관심이 쏠린다. 김 위원장이 베이징 외에 여러 도시를 찾을 것이라는 관측도 나온다.중국 신화통신과 북한 조선중앙통신은 30일 김 위원장이 시진핑 중국 국가주석 초청으로 중국을 국빈방문한···",
+      "author": "최민지 기자",
+      "summary": "김정은 국무위원장이 '움직이는 요새'로 불리는 특별 열차 태양호를 타고 중국을 방문하며 베이징 외에 상하이 등 여러 도시를 방문할 것으로 관측된다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "9af4c108ebb6",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "55년 만에 해병대서 '4성 장군' 진급…위상 제고 본격화",
+      "link": "https://www.khan.co.kr/article/202611302114005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-11-30T12:14:00.000Z",
+      "description": "국방부, 대장 보직 8명 중 6명 교체주일석 해병사령관, 합참차장 발탁합참의장엔 육사 출신 김규하 내정주일석 해병대사령관(중장·해사 46기·사진)이 대장으로 진급하며 합동참모본부 차장에 보임된다. 해병대 현역 장군이 4성 장군으로 진급한 것은 1971년 이후 55년 만이다. 합참의장에는 김규하 육군참모총장(대장·육사 47기)이 내정됐다. 국방부는 30일 대···",
+      "author": "강연주 기자",
+      "summary": "주일석 해병대사령관이 대장으로 진급해 합동참모본부 차장에 보임되었으며, 현역 해병대 장군의 4성 진급은 1971년 이후 55년 만이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b0559d30e997",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "장동혁 '발포 명령' '사형 각오'…장외 집회 발언 수위 연일 '아슬'",
+      "link": "https://www.khan.co.kr/article/202611302112005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-11-30T12:12:00.000Z",
+      "description": "12·3 내란 2년 앞 ‘민심 역주행’장동혁 국민의힘 대표(사진)가 한 달 가까이 장외 투쟁을 벌이는 가운데 12·3 내란 2주년을 앞두고 “발포 명령” “사형 각오” 등 표현을 쓰며 발언 수위를 높였다. 장 대표는 올해 12·3 전후로 서울, 경북 등에서 장외 집회를 이어갈 계획이다. 국민의힘이 성찰 대신 강경 투쟁에 매달리며 민심과 멀어지고 있다는 지적···",
+      "author": "김나현 기자",
+      "summary": "국민의힘 대표 장동혁이 약 한 달간 장외 투쟁을 벌이면서 '발포 명령', '사형 각오' 등으로 발언 수위를 높이고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "5880ec890aa5",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "최민희 '민주당 정치인으로서 사망 선고…정청래 지지 후회 안 해'",
+      "link": "https://www.khan.co.kr/article/202611302111005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-11-30T12:11:00.000Z",
+      "description": "‘당원권 정지 2년’ 징계 후 첫 최고위재심 신청 결과 따라 법적 대응 시사처분 확정 때까지 내홍 불가피할 듯더불어민주당 윤리심판원으로부터 당원 자격 정지 2년의 중징계를 받은 최민희 최고위원이 “민주당 정치인으로서 사망 선고를 받았다”고 반발했다. 최 최고위원은 재심을 신청할 계획이다. 징계가 확정될 때까지 당 내홍은 불가피할 것으로 전망된다.최 최고위원···",
+      "author": "김한솔·강한들 기자",
+      "summary": "더불어민주당 윤리심판원으로부터 당원 자격 2년 정지 중징계를 받은 최민희 최고위원이 중징계에 반발하며 재심을 신청할 계획이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "182354d349a7",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "조작기소 특검에 '검사 출신' 이임성 임명",
+      "link": "https://www.khan.co.kr/article/202611302108025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-11-30T12:08:02.000Z",
+      "description": "이 대통령, 여 추천 인물 임명경기도 고문변호사 이력 논란이재명 대통령이 30일 이 대통령 관련 사건 등의 조작수사·기소 여부를 수사할 조작기소 특검에 여당이 추천한 이임성 변호사(사진)를 임명했다.김성완 청와대 대변인은 이날 언론 공지를 내고 이같이 밝혔다.이 특검은 앞으로 최장 200일 동안 윤석열 정부 당시 검찰청·국가정보원·감사원 등의 조작수사·조작···",
+      "author": "정환보 기자",
+      "summary": "이재명 대통령이 여당 추천 인물인 검사 출신 이임성 변호사를 조작기소 특검에 임명했으며, 최장 200일 동안 윤석열 정부 당시 검찰·국정원·감사원 등의 조작 수사·기소 의혹을 수사한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "211cfa39ecfd",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "범여권 법사위원 '법관대표회의, 조희대 방탄·책임회피 일관'",
+      "link": "https://www.khan.co.kr/article/202611302052001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-11-30T11:52:00.000Z",
+      "description": "여권의 조희대 대법원장 탄핵 추진에 대한 법원 내부의 비판이 잇따르는 가운데 30일 전국 법관 대표 회의가 열리고 있는 경기도 일산 사법연수원 앞에서 윤석열 대통령 지지자들이 집회를 열고 있다. 이준헌 기자더불어민주당을 비롯한 범여권 법제사법위원회 위원들이 조희대 대법원장의 탄핵을 반대하는 전국법관대표회의의 입장을 두고 “‘조희대 방탄’과 책임회피로 일관한···",
+      "author": "강연주 기자",
+      "summary": "범여권 법제사법위원회 위원들이 조희대 대법원장 탄핵을 반대하는 전국법관대표회의의 입장을 '조희대 방탄'과 책임회피라고 비판했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "ca91b259d10f",
+      "category": "politics",
+      "source": "서울신문",
+      "region": "kr",
+      "title": "이재명, 조작기소 특검 이임성 임명…야당 '공소 취소용' 강력 반발",
+      "link": "https://www.seoul.co.kr/news/newsView.php?id=20261201006003",
+      "publishedAt": "2026-11-30T11:04:20.000Z",
+      "description": "이재명 대통령이 30일 조작기소 특별검사로 더불어민주당이 추천한 검사 출신 이임성(64·사법연수원 21기) 변호사를 임명했다. 이 특검은 최장 200일 동안 윤석열 정부 검찰의 조작 수사·기소 의혹에 대해 수사한다. 야당은 이 대통령의 ‘공소 취소용 특검’이라며 강하게 반발했다. 김성완 청와대 대변인은 이날 오후 언론 공지를 내고 “이 대통령은 오늘 ‘윤석열 정권 검찰청, 국가정보원, 감사원 등 국가기관의 조작수사·조작기소 등 의혹의 진상규명을 위한 특별검사’에 이임성 변호사를 임명했다”고 밝혔다. 앞서 민주당은 지난 26일 이임성 변호사를, 조국혁신당은 판사 출신인 이정훈 변호사를 각각 추천했다. 이 대통령은 임명 시한을 하루 앞둔 29일 기자간담회에서 특검 임명에 대해 “책임지고 권한을 행사하는 게 정상”이라며 “인사는 종합적으로 하는 것”이라고 밝힌 바 있다. 서울 출생인 이 특검은 사시 31회 출신으로 서울중앙지검 부부장검사, 의정부지검 부장검사를 지냈다. 검찰을 떠난 뒤에는 변호사로 활동하며 법조윤리협의회 위원장을 맡고 있다. 이 특검은 과거 이 대통령이 경기지사 재임 시절 경기도 고문 변호사 등을 지내며 지역에서 활발하게 활동했다. 특히 검사의 보",
+      "author": "김진아·김서호·곽진웅 기자",
+      "summary": "이재명 대통령이 더불어민주당 추천 인물 이임성 변호사를 조작기소 특검으로 임명했으며, 야당은 이를 '공소 취소용'이라며 강력히 반발했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "253481b1e41b",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "러시아 '북한, 대러 군사지원 중단설' 부인···'양국 관계 중시'",
+      "link": "https://www.khan.co.kr/article/202611301948001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-11-30T10:48:00.000Z",
+      "description": "러시아 교통부가 지난 9월8일 공개한 사진. 러시아 연해주 하산에서 열린 북·러 간 두만강 도로 교량 개통식에서 러시아 트럭들이 새로 건설된 다리를 건너고 있다. EPA연합뉴스러시아 정부가 북한이 최근 대러 군사지원을 중단했다는 우크라이나 정보당국의 주장을 부인했다.러시아 관영 타스통신에 따르면 드미트리 페스코프 크렘린궁 대변인은 30일(현지시간) 기자들과···",
+      "author": "최경윤 기자",
+      "summary": "러시아 크렘린궁 대변인이 우크라이나 정보당국의 북한 대러 군사지원 중단 주장을 부인하며 양국 관계를 중시한다고 밝혔다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "0ab8dc910a08",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "독일 연금제도의 위기와 개혁 과제",
+      "link": "https://www.dw.com/en/baby-boomers-flood-into-retirement-how-to-save-germany-s-pension-system/a-80096866?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-11-30T14:40:00.000Z",
+      "description": "Millions of baby boomers are entering retirement while fewer workers are replacing them. DW examines why the German pension system is under pressure and why politicians are struggling with reforms.",
+      "author": null,
+      "summary": "베이비붐 세대의 대량 은퇴로 근로자가 감소하면서 독일 연금 체계가 압박을 받고 있으며, 정치인들도 개혁에 어려움을 겪고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "59031bf689f6",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "EU 제재, 폴란드 호박 공급망 재편",
+      "link": "https://www.dw.com/en/the-amber-squeeze-poland-kaliningrad-and-the-search-for-new-supplies/a-80001352?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-11-30T12:35:00.000Z",
+      "description": "EU sanctions have cut Polish manufacturers off from Russian amber, forcing producers to find new supplies while proving the origin of a stone that carries few geological fingerprints.",
+      "author": null,
+      "summary": "EU 제재로 인해 폴란드 제조업체들이 러시아산 호박 공급을 받지 못해 새로운 공급처를 찾아야 했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "79e7211a3017",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "스페인 보수당 선거 승리, 미국 의회 셧다운 위기",
+      "link": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+      "publishedAt": "2026-11-30T12:20:11.000Z",
+      "description": "Spain's current prime minister conceded shortly after polls closed and called Alberto Núñez Feijóo to congratulate him. And, Congress returns with less than two weeks to avoid a government shutdown.",
+      "author": "Brittney Melton",
+      "summary": "스페인 현 총리가 선거 패배를 인정하고 보수당 알베르토 누네스 페이조에 축하했으며, 미국 의회는 셧다운을 피하기 위해 2주 안에 조치를 취해야 한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "574f8d6c0b5c",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "두테르테 전 대통령 국제형사재판소 재판 개시",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
+      "publishedAt": "2026-11-30T10:00:00.000Z",
+      "description": "Former Philippine President Rodrigo Duterte's trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs.",
+      "author": "Howard Johnson",
+      "summary": "필리핀의 로드리고 두테르테 전 대통령이 국제형사재판소에서 마약과의 전쟁 중 저질렀다는 인도에 반인류 범죄 혐의로 재판을 받는다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "0ba92882186b",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "김정은의 중국 방문과 미-북 관계",
+      "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T09:12:54.000Z",
+      "description": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
+      "author": null,
+      "summary": "북한 지도자 김정은의 중국 방문이 미국과 북한 관계 개선의 발판이 될 가능성을 살펴본다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "11a7d76452d9",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "김정은, 중국 국빈 방문 예정",
+      "link": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+      "publishedAt": "2026-11-30T08:40:34.000Z",
+      "description": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
+      "author": "The Associated Press",
+      "summary": "북한의 김정은 지도자가 중국 시진핑 국가주석의 초청으로 중국을 국빈 방문하며, 양국 협력 확대에 초점을 맞춘다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "f6cb9625d008",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "HIV 예방약 레나카파비르의 한계와 가능성",
+      "link": "https://www.dw.com/en/lenacapavir-hiv-s-game-changer-but-a-cure-remains-elusive/a-79745569?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-11-30T07:36:00.000Z",
+      "description": "Two injections a year can now protect people from HIV. But the same drug can't reach the virus once it's hiding in the body. Here's what lenacapavir can and can't do.",
+      "author": null,
+      "summary": "레나카파비르는 연 2회 주사로 HIV 감염을 예방할 수 있지만, 이미 체내에 숨어 있는 바이러스는 제거하지 못한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "c93321e9e9db",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "스페인 극우당, 51년 만에 정권 참여 추진",
+      "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T06:03:19.000Z",
+      "description": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+      "author": null,
+      "summary": "스페인의 국민당과 극우 보크스당이 연립을 체결할 경우 의회 다수 지위를 차지하게 될 것으로 보인다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "3608d5adb565",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "스페인 보수당 승리, 극우당 협력 필수",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
+      "publishedAt": "2026-11-29T22:23:49.000Z",
+      "description": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
+      "author": "Miguel Macias",
+      "summary": "스페인 보수당이 선거에서 승리했으나 정권 구성을 위해 극우당의 협력이 필수적이며, 이번 선거는 근래 가장 논란이 많았다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "adb93717d119",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "세르비아 매체주 체포, 부치치 세력 책임 추궁 논란",
+      "link": "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-11-29T19:14:00.000Z",
+      "description": "The arrest of media owner Dragan J. Vucicevic raises questions about whether Serbia is holding the people behind the country's pro-Vucic media accountable — or whether this is another political power struggle.",
+      "author": null,
+      "summary": "세르비아의 친 부치치 매체 소유자 드래건 J. 부치체비치가 체포되며, 이것이 국가 권력에 순종하는 매체 세력에 대한 책임 추궁인지 정치 권력 싸움인지 의문이 제기된다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "7485722845fd",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "트럼프 행정부는 왜 극좌 테러 위협에 이렇게 집중하는가?",
+      "link": "https://www.nytimes.com/2026/11/27/opinion/international-world/far-left-terrorism-threat-america.html",
+      "publishedAt": "2026-11-30T14:47:07.000Z",
+      "description": "The administration’s increasing focus on far-left terrorist groups has left many counterterrorism experts confounded.",
+      "author": "Colin P. Clarke",
+      "summary": "콜린 클라크는 트럼프 행정부가 극좌 테러 그룹에 집중하는 것에 대해 많은 반테러 전문가들이 혼란스러워하고 있다고 주장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "2b88ee048ce2",
+      "category": "editorial",
+      "source": "동아일보 사설",
+      "region": "kr",
+      "title": "[사설]김정은 첫 국빈 방중… 분수령 맞은 李 북핵 외교",
+      "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118697/2",
+      "publishedAt": "2026-11-30T14:30:00.000Z",
+      "description": "김정은 북한 국무위원장이 시진핑 중국 국가주석의 초청으로 중국을 국빈 방문한다고 중국 정부가 30일 밝혔다. 국가정보원은 이날 북한을 출발한 김정은이 정상회담 등 일정을 소화한 뒤 이달 3일 북한으로 돌아갈 것이라고 국회에 보고했다. 김정은의 중국 방문은 7번째이자 집권 15년 만의 첫 국빈 방중이다. 무엇보다 김정은의 방중은 지난달 중순 중국에서 열린 아시아태평양경제협력체(APEC) 정상회의 때 성사된 미-중-러 정상회담과 이달 중순 미국에서 개최되는 주요 20개국(G20) 정상회의를 계기로 열릴 미중 정상회담을 사이에 두고 이뤄진다. 자신을 향해 끊임없이 러브콜을 보내 온 도널드 트럼프 미 대통령이 시 주석에게 북핵 문제와 관련해 어떤 메시지를 전했는지 듣고, 트럼프 대통령에게 제시할 북-미 회담의 조건을 시 주석과 조율하려는 것일 수 있다. 문제는 김정은의 입지가 영변 핵시설이라도 폐기하려 했던 7, 8년 전과는 확연히 달라졌다는 점이다. 중-러가 대북 제재에 동참했던",
+      "author": null,
+      "summary": "동아일보는 김정은의 국빈 방중이 미-중 정상회담을 계기로 북-미 회담의 조건을 중국과 조율하려는 의도로 보이지만, 김정은의 입지가 과거와 달라져 우려된다고 주장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "615377d03559",
+      "category": "editorial",
+      "source": "동아일보 사설",
+      "region": "kr",
+      "title": "[사설]대법원장 탄핵 반대 입장 표명한 법관대표회의",
+      "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118699/2",
+      "publishedAt": "2026-11-30T14:27:00.000Z",
+      "description": "전국법관대표회의가 30일 더불어민주당 등의 조희대 대법원장 탄핵 추진과 관련해 반대한다는 입장을 표명했다. 법관대표회의는 “헌법상 삼권분립과 재판독립의 원칙은 국민의 기본적 인권을 보장하고, 헌정 질서를 수호하기 위한 필수적 장치”라며 “대한민국 헌법이 부여한 사법권과 법관의 재판독립을 뿌리째 흔드는 부당한 탄핵 등 정치적 시도를 반대한다”고 밝혔다. 이어 “탄핵 제도가 법치주의와 삼권분립을 위협하는 도구로 사용될 수 있음을 깊이 우려한다”고 했다. 법관대표회의는 투표에 참여한 법관 110명 가운데 91명의 찬성으로 입장문을 냈다. 14명은 입장문 내용에 반대했다. 전국법관대표회의는 각급 법원별로 투표로 선출된 법관 대표들의 모임이고, 내부 규칙상 법관 독립에 관한 사항에 대해 의견 표명을 할 수 있다. 이번 법관대표회의의 입장 표명을 조 대법원장이 이끄는 대법원 재판 내용에 대해 사법부 구성원들이 동의한 것이라거나, 조 대법원장을 지키기 위한 것이라고 확대 해석해선 안 된다는",
+      "author": null,
+      "summary": "법관대표회의는 더불어민주당 등의 조희대 대법원장 탄핵 추진에 반대하며, 탄핵이 법치주의와 삼권분립을 위협하는 도구로 사용될 수 있음을 우려한다고 표명했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "657c05ad3b55",
+      "category": "editorial",
+      "source": "동아일보 사설",
+      "region": "kr",
+      "title": "[사설]5대 산업 절반 불과한 AI 수출 고용창출 효과… '소부장' 키워야",
+      "link": "https://www.donga.com/news/Opinion/article/all/20261130/135118701/2",
+      "publishedAt": "2026-11-30T14:24:00.000Z",
+      "description": "인공지능(AI)발 반도체 초호황에도 국내 일자리 창출 효과는 제한적이라는 한국은행의 진단이 나왔다. 올해 반도체를 포함한 AI 관련 수출액은 2023년 실적의 4배가 넘을 것으로 추정된다고 한다. 하지만 이로 인한 일자리 증가율은 같은 기간 약 20%에 그쳤다. AI 관련 수출의 대부분을 차지하는 반도체 산업, 그중에서도 소수 대기업만 폭발적으로 성장하는 ‘집중형 호황’은 이처럼 국내에서 일자리를 만들어 경기 전체를 끌어올리는 데는 뚜렷한 한계를 보이고 있다. 반도체는 대규모 설비 투자에 기반한 기술집약형 산업으로, 노동집약형 산업보다 상대적으로 일자리 창출 효과가 작은 것은 사실이다. 한은에 따르면 실제 AI 관련 제품을 10억 원어치 수출했을 때 만들어지는 일자리는 2.5명으로, 전자(반도체 포함) 자동차 조선 석유화학 철강 등 5대 산업 평균인 4.4명의 절반을 조금 웃도는 수준이다. 5대 산업 평균에서 반도체가 빠지면 그 차이는 더 벌어졌을 것이다. 한국은 글로벌 AI",
+      "author": null,
+      "summary": "동아일보는 AI 발 반도체 호황이 소수 대기업의 성장에 그쳐 일자리 창출 효과가 제한적이라며, 일자리 창출이 많은 소부장 산업의 육성이 필요하다고 주장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "9efcec68d179",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "낮은 신뢰 인터넷의 귀환",
+      "link": "https://www.nytimes.com/video/opinion/100000011299694/welcome-back-to-the-low-trust-internet.html",
+      "publishedAt": "2026-11-30T14:07:49.000Z",
+      "description": "The internet has grown to be a reliable platform for everything from communication to commerce and finance. But as A.I. supercharges cyberattacks, are we regressing to an era of “low-trust”? On “The Ezra Klein Show,” the cybersecurity expert Nicole Perlroth and Ezra Klein discuss the return of a more unreliable internet.",
+      "author": null,
+      "summary": "사이버보안 전문가 니콜 펄로스는 AI의 사이버 공격 강화로 인해 인터넷이 신뢰할 수 없는 시대로 역행하고 있다며 더욱 불안정한 인터넷 환경으로의 회귀를 우려했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "773b6c3e138b",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "은폐된 보고서가 전체주의와 바츨라프 하벨의 진실을 드러내다",
+      "link": "https://www.washingtonpost.com/opinions/2026/11/30/prison-vaclav-havel-lost-himself-found-himself-again/",
+      "publishedAt": "2026-11-30T12:00:00.000Z",
+      "description": "Years before he became Czechoslovakia’s president, he made a devil’s bargain.",
+      "author": "Gary Saul Morson",
+      "summary": "개리 사울 모르손은 체코슬로바키아 대통령이 되기 전 바츨라프 하벨이 전체주의와 타협하는 악마적 거래를 했다는 숨겨진 보고서의 내용을 폭로했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "0956a22262fb",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "민주당은 트럼프의 관세를 끝내야 하는가? 쉬운 결정이다",
+      "link": "https://www.washingtonpost.com/opinions/2026/11/30/democrats-have-chance-end-trumps-tariffs/",
+      "publishedAt": "2026-11-30T11:45:00.000Z",
+      "description": "It’s a smart move politically, economically and legally.",
+      "author": "Scott Lincicome",
+      "summary": "스콧 린시컴은 민주당이 트럼프의 관세를 폐지하는 것이 정치적, 경제적, 법적으로 현명한 조치라고 주장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "94f0d3da1da1",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[사설]대법원장 탄핵 비판한 법관대표들, 사법불신 자성해야 공감 얻을 것",
+      "link": "https://www.khan.co.kr/article/202611302039001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-11-30T11:39:00.000Z",
+      "description": "경기도 고양시 사법연수원에서 30일 열린 전국법관대표회의 올해 하반기 정기회의에서 참석자들이 국기에 경례하고 있다. 연합뉴스 전국법관대표들이 30일 더불어민주당을 비롯한 범여권 정당들의 조희대 대법원장 탄핵 추진에 대해 공식적으로 반대 입장을 표명했다. 전국법관대표들은 이날 경기 고양시 사법연수원에서 열린 하반기 정기회의 현장에서 발의된 ‘사법권 독립’···",
+      "author": null,
+      "summary": "경향신문은 법관대표들의 대법원장 탄핵 반대 입장이 공감을 얻으려면 먼저 사법부가 사법 불신의 원인을 자성할 필요가 있다고 촉구했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "7019f83f9d40",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[김재인의 피지컬vs디지털]질문에 대해 질문하라",
+      "link": "https://www.khan.co.kr/article/202611302011005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-11-30T11:11:00.000Z",
+      "description": "질문 능력을 기르려면 생각하는 인간부터 돼야 한다. 이것은 철학적 사고 훈련으로 길러진다 철학은 교훈의 학문이 아니다. 그 힘은 사고의 훈련, 아니 더 솔직히 말해서 사고의 훈육에서 온다 노력하지 않아도 숨은 저절로 쉬지만, 평상시 훈련해야 뛰고 싶을 때 마음껏 뛸 수 있다강의가 끝난 뒤 질문이 있느냐고 물으면 청중은 눈을 내리깔고 딴청을 피우곤 한다. 다···",
+      "author": "김재인 경희대 비교문화연구소 교수",
+      "summary": "김재인 교수는 질문 능력을 기르기 위해서는 철학적 사고 훈련을 통해 생각하는 인간이 되어야 하며, 평상시 사고의 훈련과 훈육이 중요하다고 주장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "4bd67b42cbe6",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[생각그림]따뜻한 아메리카노",
+      "link": "https://www.khan.co.kr/article/202611302009015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-11-30T11:09:01.000Z",
+      "description": "종이에 아크릴(30×42㎝)어느덧 차가운 아이스 아메리카노보다 따뜻한 아메리카노가 더 어울리는 계절이 되었습니다. 따뜻한 이불, 따뜻한 목욕물, 따뜻한 외투, 따뜻한 국물이 더 좋은 계절이 되었습니다. 아침에 창문 밖을 보며 따뜻한 커피를 만들어봅니다. 향긋한 원두향과 사각거리며 갈리는 소리, 뜨거운 물에 예쁘게 부풀어 오르는 커피가루와 조르르 흘러내리는 ···",
+      "author": "김상민 기자",
+      "summary": "김상민 기자는 차가운 아이스 아메리카노보다 따뜻한 아메리카노가 어울리는 겨울 계절을 맞이하면서, 계절 변화 속 따뜻함의 소중함을 담아냈다.",
+      "summarySource": "llm"
+    }
+  ],
+  "summarizedAt": "2026-12-01T10:29:37.785Z",
+  "summaryStats": {
+    "llm": 50,
+    "fallback": 0,
+    "model": "claude-haiku-4-5"
+  }
+}
