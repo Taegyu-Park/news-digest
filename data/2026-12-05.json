@@ -1,0 +1,901 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-06T02:59:40.155Z",
+  "categories": [
+    {
+      "id": "it",
+      "label": "IT·과학·AI"
+    },
+    {
+      "id": "economy",
+      "label": "경제·금융"
+    },
+    {
+      "id": "politics",
+      "label": "정치·사회"
+    },
+    {
+      "id": "world",
+      "label": "세계·국제"
+    },
+    {
+      "id": "editorial",
+      "label": "사설·칼럼",
+      "opinion": true,
+      "summaryMaxChars": 220
+    }
+  ],
+  "feedStatus": [
+    {
+      "source": "Ars Technica",
+      "category": "it",
+      "ok": true,
+      "matched": 11
+    },
+    {
+      "source": "Hacker News",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "TechCrunch",
+      "category": "it",
+      "ok": true,
+      "matched": 7
+    },
+    {
+      "source": "The Verge",
+      "category": "it",
+      "ok": true,
+      "matched": 3
+    },
+    {
+      "source": "블로터",
+      "category": "it",
+      "ok": true,
+      "matched": 31
+    },
+    {
+      "source": "전자신문",
+      "category": "it",
+      "ok": true,
+      "matched": 19
+    },
+    {
+      "source": "ZDNet Korea",
+      "category": "it",
+      "ok": true,
+      "matched": 13
+    },
+    {
+      "source": "BBC Business",
+      "category": "economy",
+      "ok": true,
+      "matched": 10
+    },
+    {
+      "source": "The Guardian",
+      "category": "economy",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "매일경제 경제",
+      "category": "economy",
+      "ok": true,
+      "matched": 5
+    },
+    {
+      "source": "연합뉴스",
+      "category": "economy",
+      "ok": true,
+      "matched": 25
+    },
+    {
+      "source": "경향신문 사회",
+      "category": "politics",
+      "ok": true,
+      "matched": 8
+    },
+    {
+      "source": "경향신문 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 10
+    },
+    {
+      "source": "노컷뉴스",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "서울신문",
+      "category": "politics",
+      "ok": true,
+      "matched": 1
+    },
+    {
+      "source": "연합뉴스 사회",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "연합뉴스 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 16
+    },
+    {
+      "source": "SBS 뉴스",
+      "category": "politics",
+      "ok": true,
+      "matched": 14
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "world",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "BBC World",
+      "category": "world",
+      "ok": true,
+      "matched": 13
+    },
+    {
+      "source": "NPR",
+      "category": "world",
+      "ok": true,
+      "matched": 4
+    },
+    {
+      "source": "The Guardian",
+      "category": "world",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "연합뉴스 국제",
+      "category": "world",
+      "ok": true,
+      "matched": 81
+    },
+    {
+      "source": "매일경제 증권",
+      "category": "economy",
+      "ok": true,
+      "matched": 6
+    },
+    {
+      "source": "경향신문 오피니언",
+      "category": "editorial",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "NYT Opinion",
+      "category": "editorial",
+      "ok": true,
+      "matched": 24
+    },
+    {
+      "source": "The Guardian Opinion",
+      "category": "editorial",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "Washington Post Opinions",
+      "category": "editorial",
+      "ok": true,
+      "matched": 7
+    },
+    {
+      "source": "동아일보 사설",
+      "category": "editorial",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "동아일보 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 21
+    },
+    {
+      "source": "조선일보",
+      "category": "politics",
+      "ok": true,
+      "matched": 2
+    },
+    {
+      "source": "동아일보 경제",
+      "category": "economy",
+      "ok": true,
+      "matched": 33
+    },
+    {
+      "source": "머니투데이",
+      "category": "economy",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "Wired",
+      "category": "it",
+      "ok": true,
+      "matched": 9
+    },
+    {
+      "source": "DW News",
+      "category": "world",
+      "ok": true,
+      "matched": 17
+    }
+  ],
+  "items": [
+    {
+      "id": "0f079754675f",
+      "category": "it",
+      "source": "ZDNet Korea",
+      "region": "kr",
+      "title": "'OLED 소재업체' 에스켐, 3분기 반도체 공정 첨가제 매출 첫 발생",
+      "link": "https://zdnet.co.kr/view/?no=20261205232938",
+      "publishedAt": "2026-12-05T14:34:08.000Z",
+      "description": "[지디넷코리아]유기발광다이오드(OLED) 소재 합성·정제가 주력인 에스켐이 3분기 처음으로 반도체 공정 소재 매출을 올렸다. 5일 업계에 따르면 에스켐은 3분기 보고서에서 반도체 공정 첨가제 '스핀온 하드마스크'(Spin-on Hardmask, SOH)용 매출이 1600만원이라고 밝혔다. 3분기 누적 전체 매출(185억원)의 0.1%에 그치지만, SOH 원재료 매출 발생은 이번이 처음이다. SOH는 액상(Spin-on) 형태 하드마스크 소재를 웨이퍼 위에 스핀 코팅한 뒤 열경화로 만드는 박막이다. 액상 공정은 균일한 박막 형성, 미세회로 구현, 공정비용 절감, 공정 단순화를 기대할 수 있다. 기존 하드마스크는 플라스마강화화학기상증착(PECVD)이나 저압화학기상증착(LPCVD) 공정으로 질화규소(SiN), 이산화규소(SiO₂) 또는 비정질탄소(ACL) 등을 증착했다. 에스켐은 지난 8월 공개한 반기보고서부터 반도체 공정용 SOH 첨가제 시장 진출 계획을 밝혔다. 관련 원재료를 개발하기 위해 올해 6~9월 14억원을 투자해 생산시설을 구축했다. 투자내용은 \"반도체 공정 첨가제 등 고순도 정밀화학 소재 생산을 위한 클린룸, 승화정제시설, 유도결합플라스마 질량분석법",
+      "author": "이기종 기자",
+      "summary": "에스켐이 반도체 공정 첨가제 스핀온 하드마스크(SOH) 첫 매출 1600만원을 기록했으며, 이는 3분기 전체 매출 185억원의 0.1%에 해당한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "adeb8f728b46",
+      "category": "it",
+      "source": "ZDNet Korea",
+      "region": "kr",
+      "title": "시간 멈춰 단서 찾고, 추리 따라 결말 달라져…엘리멘타, '실버팰리스' 주요 콘텐츠 공개",
+      "link": "https://zdnet.co.kr/view/?no=20261205225100",
+      "publishedAt": "2026-12-05T14:00:01.000Z",
+      "description": "[지디넷코리아]엘리멘타가 오픈월드 추리 어드벤처 액션 RPG '실버 팰리스'의 정식 출시를 앞두고 프리뷰 방송을 열어 수사 시스템과 첫 장 이야기를 공개했다.엘리멘타는 5일 방송에서 탐정이 시간을 멈춰 현장을 살피고, 수집한 단서를 연결해 사건을 해결하는 과정을 소개했다. 첫 장 '잿더미 신데렐라' 예고편을 공개하고 캐릭터별 전투 방식과 출시 기념 보상도 안내했다.무대는 신비로운 물질 '리퀴드 실버(LS)'를 바탕으로 번영한 빅토리아풍 대도시 실버니아다. 이용자는 탐정이 돼 동료들과 단서를 추적하고, LS를 둘러싼 세력 간 갈등 속에서 도시 이면에 감춰진 진실을 파헤친다.엘리멘타는 오는 11일 사전 다운로드를 시작하고 14일 PC, 플레이스테이션5, iOS, 안드로이드에서 글로벌 동시 출시할 예정이다.탐정의 핵심 기능 '관찰'은 사건 현장의 시간을 멈춘다. 이용자는 관찰로 주변 인물과 현장을 살피며 단서를 찾아야 한다. 메인 스토리를 이어갈 사건 해결에 필요한 과정이다.별도 추리 콘텐츠 '기이 사건'에서는 '되살아난 시체의 수수께끼' 등 개별 사건에 도전한다. 이용자는 현장에서 모은 단서를 단서판에 배열해 가설을 세운다. 같은 사건도 추리 결과에 따라 결말이",
+      "author": "진성우 기자",
+      "summary": "엘리멘타가 오픈월드 추리 액션 RPG '실버팰리스'의 수사 시스템을 공개했으며, 12월 11일 사전 다운로드와 14일 글로벌 동시 출시를 예정 중이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "e68cdac116bb",
+      "category": "it",
+      "source": "전자신문",
+      "region": "kr",
+      "title": "터널서 화물차 불났다고 본인만 도망…뒤따르던 버스에 고립된 26명 사망",
+      "link": "https://www.etnews.com/20261205000121",
+      "publishedAt": "2026-12-05T13:30:00.000Z",
+      "description": "중국 남동부 푸젠성의 고속도로 터널에서 발생한 화물차 화재로 26명이 숨지고 10명이 다쳤다. 타이어에서 시작된 불이 화물차 트레일러에 실린 플라스틱 제품으로 번지면서 짙은 연기가 터널 내부에 확산됐고, 뒤따르던 버스 승객을 중심으로 대규모 인명 피해가 발생했다. 5일 중국중앙TV(CC TV) 등에 따르면 사고는 전날 오후 11시 50분(현지시간)께 푸젠성 닝더시 푸딩의 선하이(선양~하이커우) 고속도로 지컹터널에서 발생했다. 푸딩에서 샤푸현 방",
+      "author": "이상목",
+      "summary": "중국 푸젠성 고속도로 터널에서 화물차 화재가 발생해 26명이 숨지고 10명이 다쳤으며, 화물차 운전자가 혼자 도망쳐 뒤따르던 버스 승객들이 고립됐다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "c2c57484b311",
+      "category": "it",
+      "source": "블로터",
+      "region": "kr",
+      "title": "SK하이닉스, 美 대중 수출규제에 뉴욕 낸드공장 계획 철회",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=680543",
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "description": "SK하이닉스의 미국 자회사 솔리다임이 뉴욕주에 추진하던 450억달러(약 59조3000억원) 규모의 낸드플래시 공장 건설 계획을 철회했다고 4일(현지시간) 로이터통신이 보도했다. 미국 정부의 대중국 반도체 장비 수출통제가 중국 생산시설 운영과 미국 내 투자에도 타격을 준 것으로 전해진다.로이터는 뉴욕주 관계자들을 인용해 솔리다임의 뉴욕주 북부 낸드플래시 공장 단지 건설 계획이 무산됐다고 전했다. 캐시 호컬 뉴욕 주지사 대변인은 성명을 통해 “솔리다임이 뉴욕주에서 사업을 확장하지 않기로 한 것에 대해 유감스럽게 생각하지만 회사의 결정을",
+      "author": "최경미 기자",
+      "summary": "SK하이닉스의 미국 자회사 솔리다임이 뉴욕주 450억달러 규모 낸드플래시 공장 건설 계획을 철회했으며, 미국의 대중국 수출규제가 영향을 준 것으로 전해졌다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "89d9d755d0e8",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "모호한 성명들이 AI 암호화 공황을 증폭시키다",
+      "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "description": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "author": "Lily Hay Newman",
+      "summary": "기술업계 주요 인사들의 불명확한 성명과 오도적 추측으로 암호화가 깨졌다는 루머가 확산됐으나 실제로는 사실이 아니다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b2d58cafbbaf",
+      "category": "it",
+      "source": "The Verge",
+      "region": "intl",
+      "title": "솔리테어 게임의 새로운 버전들이 주목받다",
+      "link": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "description": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few weeks there has been a handful of new iterations of the game that have sucked me right back into obsessively stacking cards. First up is Solitaire(ish), an Apple Arcade exclusive from the internal development team at Playstack, the indie publisher behind a little game called Balatro. The two games have a lo",
+      "author": null,
+      "summary": "솔리테어 카드 게임의 새로운 버전들이 인기를 얻고 있으며, Apple Arcade의 'Solitaire(ish)' 등 여러 재해석 버전이 출시되고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "e919dcf8d106",
+      "category": "it",
+      "source": "Ars Technica",
+      "region": "intl",
+      "title": "TikTok의 추천 알고리즘, 청소년 불안감을 증폭시키다",
+      "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "publishedAt": "2026-12-05T12:00:40.000Z",
+      "description": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+      "author": "Jason Parham, wired.com",
+      "summary": "연구에 따르면 TikTok이 추천하는 동영상 중 약 25%가 플랫폼 자체 안전 정책을 위반한 것으로 나타났다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "175812001306",
+      "category": "it",
+      "source": "블로터",
+      "region": "kr",
+      "title": "아파트 대체재로 팔린 생숙, 오피스텔로 바뀌는 이유",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=680500",
+      "publishedAt": "2026-12-05T11:00:00.000Z",
+      "description": "충남 아산에서 짓는 '한화포레나 천안아산역' 1166실이 생활형 숙박시설(생숙)에서 오피스텔로 용도를 바꿨다. 집값 상승기에 아파트 대체재로 공급된 생숙을 실거주나 주거용 임대에 쓰려면 용도변경을 거쳐야 한다. 거주하려는 계약자와 미분양·공실을 줄이려는 사업자의 이해가 맞물린 가운데 정부가 건축기준과 동의 요건을 완화하면서 전환이 이어지고 있다. 청약통장 없이 분양…실거주는 용도변경부터생숙은 2012년 장기 체류객을 위한 취사 가능한 숙박시설로 도입됐다. 호실 단위로 분양할 수 있었고 청약·전매 제약이 아파트보다 적어 집값 상승기에",
+      "author": "김호연 기자",
+      "summary": "충남 아산 한화포레나 천안아산역 1166실이 생활형 숙박시설에서 오피스텔로 용도변경됐으며, 거주 의향 계약자와 미분양을 줄이려는 사업자의 이해가 맞물렸다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "4dc3de600365",
+      "category": "it",
+      "source": "전자신문",
+      "region": "kr",
+      "title": "주가 50% 폭등했는데도 저평가…외국인들, 삼전닉스 이어 TSMC까지 떠나는 이유",
+      "link": "https://www.etnews.com/20261205000119",
+      "publishedAt": "2026-12-05T10:48:35.000Z",
+      "description": "세계 최대 파운드리(반도체 위탁생산) 업체인 대만 TSMC의 주가가 올해 약 50% 상승했지만 외국인 투자자들의 보유 비중은 20년 만에 최저 수준으로 떨어졌다. 인공지능(AI) 반도체 수요 확대에 힘입어 실적 전망은 개선되고 있지만, 미국의 대중국 수출 규제와 글로벌 AI 투자 열기 둔화가 외국인 자금의 추가 유입을 제약하고 있다는 분석이다. 4일(현지시간) 블룸버그통신에 따르면 TSMC의 외국인 보유 지분율은 68%로 집계됐다. 2005년",
+      "author": "이상목",
+      "summary": "대만 TSMC의 주가가 올해 50% 상승했으나 외국인 투자자 보유 비중은 68%로 20년 만에 최저 수준이 됐으며, 미국의 대중국 수출규제와 AI 투자 열기 둔화가 영향을 준 것으로 전해졌다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b60826091ad0",
+      "category": "it",
+      "source": "TechCrunch",
+      "region": "intl",
+      "title": "SEC 제출서류에서 Nvidia, 경영진의 역할을 문제 삼다",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "publishedAt": "2026-12-05T01:29:08.000Z",
+      "description": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "author": "Julie Bort",
+      "summary": "Nvidia가 분기 보고서 지연 이유를 SEC 제출 서류에서 경영진의 조직 문화 문제('tone at the top')로 지적했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "0a2f72cdd191",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "맘스터치·케이조선·BKR…올해 ‘빅 딜’ 해 넘길까 [M&A복덕방]",
+      "link": "https://www.mk.co.kr/news/stock/12226943",
+      "publishedAt": "2026-12-05T12:28:57.000Z",
+      "description": "올해 인수·합병(M&A) 시장을 달군 대형 딜 일부가 해를 넘겨야 마무리될 전망이다. 맘스터치와 BKR(버거킹), 노랑통닭 등 식음료(F&B) 딜이 대표적이다. 맘스터치는 본입찰이..",
+      "author": "매일경제",
+      "summary": "올해 인수·합병(M&A) 시장을 달군 대형 딜 일부가 해를 넘겨야 마무리될 전망이다. 맘스터치와 BKR(버거킹), 노랑통닭 등 식음료(F&B) 딜이 대표적이다. 맘스터치는 본입찰이..",
+      "summarySource": "rss"
+    },
+    {
+      "id": "2f92ca958e5c",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "Community cafe tackles food poverty and isolation",
+      "link": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T12:20:06.000Z",
+      "description": "New community kitchen will help those struggling with the cost of living and loneliness.",
+      "author": null,
+      "summary": "New community kitchen will help those struggling with the cost of living and loneliness.",
+      "summarySource": "rss"
+    },
+    {
+      "id": "120ca1eb639f",
+      "category": "economy",
+      "source": "동아일보 경제",
+      "region": "kr",
+      "title": "11번가, 판매자·고객 7485명 개인정보 유출…이름·연락처 등 피해",
+      "link": "https://www.donga.com/news/Economy/article/all/20261205/135148232/1",
+      "publishedAt": "2026-12-05T11:49:38.000Z",
+      "description": "11번가 판매자와 고객 7485명의 개인정보가 유출됐다.11번가는 지난 3일 비정상적인 외부 접근을 인지하고 해당 경로를 차단했다고 5일 밝혔다.이번 사고로 정보가 유출된 피해자는 7485명으로, 판매자가 대다수를 차지했다. 유출 항목에는 상품 페이지에 공개된 판매자 이름과 휴대전화번호, 이메일 주소 등이 포함됐다.회사 측이 파악한 이름과 휴대전화번호의 동시 유출 사례는 61건이다. 고객의 구매 내역이나 카드 결제 정보 등의 개인정보는 유출되지 않았다.11번가가 비정상적인 외부 접근을 인지한 시점은 지난 3일이다. 회사는 이를 확인한 뒤 접근에 이용된 경로를 막았으며, 다음 날인 4일 개인정보보호위원회와 한국인터넷진흥원(KISA)에 신고했다.피해 당사자에 대한 안내는 5일 진행됐다. 개인정보가 유출된 판매자와 고객에게 문자메시지와 이메일을 보내 사고 사실을 통지했다. 2차 피해를 막기 위한 대처 방안과 함께 개인정보 유출로 인해 손해가 발생할 경우 보상받을 수 있는 방법을",
+      "author": null,
+      "summary": "11번가 판매자와 고객 7485명의 개인정보가 유출됐다.11번가는 지난 3일 비정상적인 외부 접근을 인지하고 해당 경로를 차단했다고 5일 밝혔다.이번 사고로 정보가 유출된 피해자는 7485명으로, 판매자가 대다수를 차지했다.",
+      "summarySource": "rss"
+    },
+    {
+      "id": "0d6a6d3d4ba0",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "“괜찮다, 새벽부터 고생 많으셨다”…구급차에 차 긁힌 차주의 훈훈한 배려",
+      "link": "https://www.mk.co.kr/news/society/12226937",
+      "publishedAt": "2026-12-05T11:47:10.000Z",
+      "description": "응급 환자를 옮기던 구급차가 주차된 자신의 차량을 긁었음에도 수리비를 요구하지 않고 오히려 구급대원들을 격려해 돌려보낸 차주의 사연이 알려져 훈훈한 감동을 주고 있다. 최근 사회관..",
+      "author": "매일경제",
+      "summary": "응급 환자를 옮기던 구급차가 주차된 자신의 차량을 긁었음에도 수리비를 요구하지 않고 오히려 구급대원들을 격려해 돌려보낸 차주의 사연이 알려져 훈훈한 감동을 주고 있다. 최근 사회관..",
+      "summarySource": "rss"
+    },
+    {
+      "id": "c4970a48b6e7",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "“죽겠다” 말한 뒤 추락사한 아들…보험금 지급 거절한 보험사, 법원 판단은 [어쩌다 세상이]",
+      "link": "https://www.mk.co.kr/news/economy/12226929",
+      "publishedAt": "2026-12-05T10:41:37.000Z",
+      "description": "여자친구와 다툰 뒤 만취 상태서 추락사 보험사, 119 신고 내용 근거로 보험금 거절 법원 “고의 사고 단정할 수 없어” 고의 사고에 대한 입증책임 보험사에상해보험은 우연한 사고로..",
+      "author": "매일경제",
+      "summary": "여자친구와 다툰 뒤 만취 상태서 추락사 보험사, 119 신고 내용 근거로 보험금 거절 법원 “고의 사고 단정할 수 없어” 고의 사고에 대한 입증책임 보험사에상해보험은 우연한 사고로..",
+      "summarySource": "rss"
+    },
+    {
+      "id": "f039da5c44c2",
+      "category": "economy",
+      "source": "연합뉴스",
+      "region": "kr",
+      "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
+      "link": "https://www.yna.co.kr/view/AKR20261205049800030",
+      "publishedAt": "2026-12-05T10:29:54.000Z",
+      "description": "(서울=연합뉴스) 이상서 기자 = 웅진씽크빅[095720]에서 해킹 공격으로 인해 고객과 교사 등의 개인정보 200여건이 유출되는 사고가 발생했...",
+      "author": "이상서",
+      "summary": "(서울=연합뉴스) 이상서 기자 = 웅진씽크빅[095720]에서 해킹 공격으로 인해 고객과 교사 등의 개인정보 200여건이 유출되는 사고가 발생했...",
+      "summarySource": "rss"
+    },
+    {
+      "id": "b2b403f5c612",
+      "category": "economy",
+      "source": "연합뉴스",
+      "region": "kr",
+      "title": "국내 연안 참다랑어 어획량 늘린다…대형어 쿼터 75.8% 확대",
+      "link": "https://www.yna.co.kr/view/AKR20261204169900051",
+      "publishedAt": "2026-12-05T10:27:34.000Z",
+      "description": "(부산=연합뉴스) 이영재 기자 = 기후 변화로 국내 연안에서 참다랑어가 눈에 띄게 증가했음에도 국가별 연간 어획 쿼터 제한에 막혀 속앓이해온 어...",
+      "author": "이영재",
+      "summary": "(부산=연합뉴스) 이영재 기자 = 기후 변화로 국내 연안에서 참다랑어가 눈에 띄게 증가했음에도 국가별 연간 어획 쿼터 제한에 막혀 속앓이해온 어...",
+      "summarySource": "rss"
+    },
+    {
+      "id": "a7e9ce5eba3e",
+      "category": "economy",
+      "source": "동아일보 경제",
+      "region": "kr",
+      "title": "“자녀 이름도 새어나갔다”…웅진씽크빅 또 유출",
+      "link": "https://www.donga.com/news/Economy/article/all/20261205/135148157/1",
+      "publishedAt": "2026-12-05T09:10:27.000Z",
+      "description": "웅진씽크빅에서 외부 공격으로 자사 직원과 고객 개인정보가 유출되는 사고가 발생했다.5일 교육 업계 등에 따르면 웅진씽크빅은 전날 자사 홈페이지에 사과문을 올리고 “외부 공격으로 개인정보가 일부 유출된 사실을 확인했다”고 밝혔다. 웅진씽크빅은 웅진그룹의 에듀테크 교육출판 기업으로 현재 약 49만명의 회원을 보유했다. 웅진씽크빅 측은 “지난 3일 새벽께 내부 업무 시스템 및 진단 서비스에 비정상적인 접근이 있었고, 같은 날 오후 사고를 인지했다”며 “이후 관련 시스템에 대한 긴급 보안 조치를 시행했으며 추가 피해 방지를 위해 시스템 전반을 점검·보완했다”고 말했다.웅진씽크빅이 공개한 개인정보 유출 건수는 총 212건(직원 37건, 고객 90건, 교사 85건)이다. 고객의 경우 ▲보호자 이름 ▲아이디 ▲자녀 이름 ▲자녀 생년월일 ▲진단 이력 ▲내부 회원 코드가 유출됐다. 직원은 이름, 아이디, 비밀번호가, 교사는 이름, 교사 번호, 센터명, 팀명이 빠져나갔다.웅진씽크빅은 “확인",
+      "author": null,
+      "summary": "웅진씽크빅에서 외부 공격으로 자사 직원과 고객 개인정보가 유출되는 사고가 발생했다.5일 교육 업계 등에 따르면 웅진씽크빅은 전날 자사 홈페이지에 사과문을 올리고 “외부 공격으로 개인정보가 일부 유출된 사실을 확인했다”고 밝혔다. 웅진씽크빅은 웅진그룹의 에듀테크 교육출판 기업으로 현재 약 49만명의 회원을 보유했다.",
+      "summarySource": "rss"
+    },
+    {
+      "id": "a9635158a70f",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "Thousands of toys on offer from £1 at charity sale",
+      "link": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T07:16:33.000Z",
+      "description": "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas.",
+      "author": null,
+      "summary": "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas.",
+      "summarySource": "rss"
+    },
+    {
+      "id": "04ce5a95cb21",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "AI ‘보안 공포’에 엑스게이트 일주일 새 134% 폭등 [이주의 Bull기둥]",
+      "link": "https://www.mk.co.kr/news/stock/12226879",
+      "publishedAt": "2026-12-05T06:56:12.000Z",
+      "description": "美정부 차세대 암호체계 전환 권고 보안株 동반 급등, 실적은 아직 적자인공지능(AI) 해킹 피해가 잇따르자 이를 막아줄 네트워크 보안업체들의 주가가 치솟고 있다. AI 기술이 기존..",
+      "author": "매일경제",
+      "summary": "美정부 차세대 암호체계 전환 권고 보안株 동반 급등, 실적은 아직 적자인공지능(AI) 해킹 피해가 잇따르자 이를 막아줄 네트워크 보안업체들의 주가가 치솟고 있다. AI 기술이 기존..",
+      "summarySource": "rss"
+    },
+    {
+      "id": "e62b0bdb2d91",
+      "category": "politics",
+      "source": "동아일보 정치",
+      "region": "kr",
+      "title": "국힘 \"'인생 날조' 한준호, 검증 넘어 수사 대상…고발 준비\"",
+      "link": "https://www.donga.com/news/Politics/article/all/20261205/135148285/1",
+      "publishedAt": "2026-12-05T13:49:39.000Z",
+      "description": "국민의힘은 5일 허위 학력과 멘사 이력 등 논란이 인 한준호 행정안전부 장관 후보자를 두고 “검증 대상을 넘어 수사 대상”이라며 당 차원의 고발을 예고했다.박성훈 국민의힘 수석대변인은 이날 국회에서 기자들과 만나 “당 차원에서 허위공문서 작성 및 행사, 위계에 의한 공무집행방해 등 혐의로 고발을 준비 중”이라고 말했다. 예비적 혐의로는 공직선거법상 허위사실 공표 혐의도 추가할 방침이다.박 수석대변인은 “선거 공고에 본인 학력을 세탁하고 허위로 기재했다면 유권자에게 잘못 판단할 수 있는 자료를 의도적으로 제공한 것”이라며 “유권자가 오독할 수 있는 정보를 제공함으로써 국회의원에 당선됐다면 그 자체만으로 허위사실공표죄에 해당한다는 것이 대다수 법조인의 공통된 시각”이라고 덧붙였다.최은석 국민의힘 원내수석대변인은 이날 오전 논평을 통해 “한 후보자는 성공담 자체가 아니라 그 성공담의 진위부터 검증해야 할 지경에 이르렀다”며 “단순한 기억의 착오나 이력 기재상의 실수로 치부하기에는 논",
+      "author": null,
+      "summary": "국민의힘은 한준호 행정안전부 장관 후보자의 허위 학력 논란과 관련해 허위공문서 작성 및 위계에 의한 공무집행방해 등 혐의로 고발을 준비했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "c7675e494178",
+      "category": "politics",
+      "source": "SBS 뉴스",
+      "region": "kr",
+      "title": "\"배신 DNA 끊어야\" vs \"합쳐야 이긴다\"",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879166",
+      "publishedAt": "2026-12-05T13:21:00.000Z",
+      "description": "이어서 정치권 소식입니다. 야권에선 주말인데도 장외 세대결이 뜨거웠습니다. 장동혁 대표와 한동훈 무소속 의원이 동시에 경북 영주를 찾은 건데요.",
+      "author": "spring@sbs.co.kr(김보미)",
+      "summary": "야권의 장동혁 대표와 한동훈 무소속 의원이 동시에 경북 영주를 방문하며 주말 장외 세대결을 벌였다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "d769ba073538",
+      "category": "politics",
+      "source": "경향신문 사회",
+      "region": "kr",
+      "title": "자녀 생년월일까지 털렸다…웅진씽크빅 개인정보 212건 유출",
+      "link": "https://www.khan.co.kr/article/202612052025001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+      "publishedAt": "2026-12-05T11:25:00.000Z",
+      "description": "경기 파주시 웅진씽크빅 본사. 연합뉴스웅진씽크빅에서 해킹으로 고객과 교사 등의 개인정보 200여건이 유출됐다.웅진씽크빅은 5일 홈페이지에 공지를 올려 “외부 공격으로 회원님의 개인정보가 일부 유출된 사실을 확인했다”고 밝혔다.지난 3일 외부 공격으로 직원 37건, 고객 90건, 교사 85건 등 총 212건의 개인정보가 유출된 것으로 파악됐다.유출된 정보는 ···",
+      "author": "조해람 기자",
+      "summary": "웅진씽크빅이 외부 공격으로 인해 직원 37건, 고객 90건, 교사 85건 등 총 212건의 개인정보가 유출된 사실을 확인했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "840a06b08651",
+      "category": "politics",
+      "source": "연합뉴스 정치",
+      "region": "kr",
+      "title": "與김영진 \"유시민 말은 수명끝난 이월상품…이제 그만할 때\"",
+      "link": "https://www.yna.co.kr/view/AKR20261205050400001",
+      "publishedAt": "2026-12-05T10:57:09.000Z",
+      "description": "(서울=연합뉴스) 김정진 기자 = '원조 친명(친이재명)'인 더불어민주당 김영진 의원은 5일 이재명 대통령을 강도 높게 비판하고 있는 범여권 논...",
+      "author": "김정진",
+      "summary": "더불어민주당 김영진 의원이 유시민의 발언을 '수명 끝난 이월상품'에 비유하며 비판했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "f8133f8a1238",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "장동혁 행사 간 날, 10㎞ 옆엔 한동훈···\"힘 합쳐야 민주당 이긴다\" 복당 뜻 재차 내비쳐",
+      "link": "https://www.khan.co.kr/article/202612051841001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-12-05T09:41:00.000Z",
+      "description": "한동훈 무소속 의원이 지난 3일 국회 의원회관에서 비상계엄 2년 정치현안 관련 기자간담회를 하고 있다. 박민규 선임기자한동훈 무소속 의원이 “합쳐야 이긴다”며 복당 의사를 재차 밝혔다.한 의원은 5일 경북 영주 영주시민회관에서 열린 한국여성유권자연맹 영주시지부 초청 강연에 참석해 “더불어민주당 정권을 너무 가볍게 보지 말라. 지금 자기들끼리 싸우는 것 같아···",
+      "author": "조해람 기자",
+      "summary": "한동훈 무소속 의원이 경북 영주에서 '합쳐야 이긴다'며 국민의힘으로의 복당 의사를 재차 밝혔다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "3e801babe94d",
+      "category": "politics",
+      "source": "연합뉴스 정치",
+      "region": "kr",
+      "title": "한동훈, 張과 같은날 TK 찾아 \"대충하면 與 못이긴다…합쳐야\"",
+      "link": "https://www.yna.co.kr/view/AKR20261205046500001",
+      "publishedAt": "2026-12-05T09:21:43.000Z",
+      "description": "(서울=연합뉴스) 박수윤 기자 = 무소속 한동훈 의원은 5일 경북 영주를 방문해 \"합쳐야 이긴다\"며 국민의힘으로 복당하겠다는 뜻을 재확인했다.",
+      "author": "박수윤",
+      "summary": "한동훈 무소속 의원이 경북 영주 방문에서 국민의힘으로의 복당 의사를 재확인했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "0c8d59b3e1be",
+      "category": "politics",
+      "source": "SBS 뉴스",
+      "region": "kr",
+      "title": "국민의힘 \"'허위공문서 작성' 고발\"…'연대 출신' 민주당 의원 \"동문 자랑스럽다\"",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879142",
+      "publishedAt": "2026-12-05T09:03:00.000Z",
+      "description": "▲ 한준호 행정안전부 장관 후보자가 3일 인사청문회 준비 사무실이 마련된 서울 종로구 광화문 플래티넘 빌딩으로 출근하며 발언하고 있다…",
+      "author": "wook@sbs.co.kr(김지욱)",
+      "summary": "국민의힘이 한준호 행정안전부 장관 후보자를 허위공문서 작성 혐의로 고발했고, 연대 출신 민주당 의원은 동문을 자랑스럽다고 반응했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "5409fdce642a",
+      "category": "politics",
+      "source": "동아일보 정치",
+      "region": "kr",
+      "title": "與, 한준호 엄호…\"野 저열한 정치공세, 선거법 위반 단정 사과하라\"",
+      "link": "https://www.donga.com/news/Politics/article/all/20261205/135148106/1",
+      "publishedAt": "2026-12-05T08:31:12.000Z",
+      "description": "더불어민주당이 한준호 행정안전부 장관 후보자에 대한 야권의 학력 누락 논란 등 공세를 “저열한 정치공세”로 규정하며 엄호에 나섰다.이주희 민주당 원내대변인은 5일 서면 브리핑을 통해 한 후보자의 공직선거법 위반을 주장한 주진우 국민의힘 의원을 겨냥, “저열한 정치공세”라며 “사실관계도 제대로 확인하지 않은 채 선거법 위반을 단정한 데 대해 사과하라”고 했다.이 원내대변인은 “지난 3월 경기지사 경선 때 공개된 영상에서 문제 삼은 자막은 1995년 군 전역 무렵의 이야기”라며 “한 후보자는 입대 전에 원광보건대에 입학했고, 1997년 2월에 졸업했다”고 했다.이어 “즉 전역 당시 최종 졸업 학력은 고졸”이라며 “당시의 최종 졸업 학력을 표기한 자막이 어떻게 허위 학력 공표의 증거가 되나. 사실을 거짓으로 몰아가는 이런 식으로 검사 때도 일했나”라고 말했다.이 원내대변인은 아울러 “후보자 측은 인사청문요청안에 졸업 이력을 빠뜨리고 편입 연도를 잘못 적은 점을 인정하고 사과했다”며",
+      "author": null,
+      "summary": "더불어민주당이 한준호 후보자에 대한 야권의 학력 논란 공세를 저열한 정치공세로 규정하고 선거법 위반 단정에 사과를 요구했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "94b16b119222",
+      "category": "politics",
+      "source": "조선일보",
+      "region": "kr",
+      "title": "[그 영화 어때] 20분 미리 본 '둠스데이', 이번엔 믿어봐도 될까",
+      "link": "https://www.chosun.com/culture-life/culture_general/2026/12/05/L2USYX3F7ZA2DICARWGIMOHSAE/",
+      "publishedAt": "2026-12-05T08:00:58.000Z",
+      "description": "",
+      "author": "백수진 기자",
+      "summary": "영화 평론 코너에서 영화 '둠스데이'의 20분 영상을 미리 본 후 평가했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "0fc6d6a649a8",
+      "category": "politics",
+      "source": "서울신문",
+      "region": "kr",
+      "title": "'극한 갈등' 장동혁·한동훈, 나란히 경북 영주行… 2㎞ 거리 세 대결",
+      "link": "https://www.seoul.co.kr/news/newsView.php?id=20261205500009",
+      "publishedAt": "2026-12-04T23:25:39.000Z",
+      "description": "장동혁 국민의힘 대표와 한동훈 무소속 의원이 5일 경북 영주를 나란히 찾는다. 국민의힘 제명 징계와 복당 문제 등을 두고 극한 대립을 이어 온 두 사람이 같은 날, 같은 지역을 방문하면서 지지층 간 세 대결이 펼쳐질 것으로 보인다. 정치권에 따르면 국민의힘 영주·영양·봉화 당원협의회는 이날 오전 10시 영주국민체육센터에서 당원교육을 연다. 이어 오전 11시에는 조희대 대법원장 탄핵 및 조작기소 특검법 규탄대회를 개최한다. 이 자리에는 장 대표와 당협위원장인 임종득 의원, 나경원 의원 등이 참석한다. 같은 날 오후 2시에는 한 의원이 영주시민회관에서 초청 강연을 통해 지지자들을 만난다. 한국여성유권자연맹 영주시지부 주관으로 열리는 ‘여성이 주도하는 미래 정책 아카데미 초청강연’에서 한 의원은 ‘새로운 시대 보수의 가치와 경북의 중요성, 여성의 사회적 지위 향상’을 주제로 강연한다. 두 행사장은 불과 2㎞ 떨어져 있다. 시간상 일정이 직접 겹치지는 않지만, 한 의원의 방문을 앞두고 서울과 경기, 부산, 대구, 광주 등 전국 각지에서 영주행 지지자 버스 안내가 공유되는 등 세 결집 움직임도 포착됐다. 양측은 일정이 겹친 데 특별한 정치적 의도가 없다고 선을 그었다",
+      "author": "영주 민경석 기자",
+      "summary": "국민의힘의 장동혁 대표와 제명 중인 한동훈 의원이 경북 영주에서 불과 2km 떨어진 장소에서 같은 날 행사를 열며 지지층 간 세 대결을 펼쳤다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "521d29d43944",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "후티, 홍해 사우디 항구에 탄도미사일 공격…충돌 격화",
+      "link": "https://www.yna.co.kr/view/AKR20261205054100099",
+      "publishedAt": "2026-12-05T14:48:54.000Z",
+      "description": "(요하네스버그=연합뉴스) 나확진 특파원 = 홍해에 있는 사우디아라비아 파라산 제도의 항구가 예멘의 친이란 후티 반군의 공격을 받았다고 사우디 주...",
+      "author": "나확진",
+      "summary": "홍해의 사우디아라비아 파라산 제도 항구가 예멘의 친이란 후티 반군의 탄도미사일 공격을 받았다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "d2eca594958a",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "아르메니아 평등법안에 성소수자들 의구심",
+      "link": "https://www.dw.com/en/armenia-s-draft-equality-law-leaves-queer-citizens-skeptical/a-80135231?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-05T14:44:00.000Z",
+      "description": "Armenia’s draft equality law includes sexual orientation for the first time. While PM Pashinyan says it aims to curb EU asylum claims, queer Armenians warn that without enforcement, little will change.",
+      "author": null,
+      "summary": "아르메니아의 초안 평등법이 성적지향을 처음 포함했으나, 집행 메커니즘이 부재하면 실질적 변화가 제한적일 수 있다는 우려가 제기됐다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "fdacfbcc5a1b",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "AI 무기 위협, 英 정보기관장이 즉각 대응 촉구",
+      "link": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-05T13:45:00.000Z",
+      "description": "The head of MI6, Blaise Metreweli, told a security forum in Qatar that the world should expect a \"period of broad, complex cyber disruption ahead.\"",
+      "author": null,
+      "summary": "영국 정보기관 MI6의 장관이 보안 포럼에서 광범위한 사이버 혼란의 시대가 도래할 것으로 경고했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "c1635c3a256c",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "우크라이나 민간인 공격, EU가 전쟁범죄 가능성 경고",
+      "link": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-05T12:46:00.000Z",
+      "description": "Russia's attacks on Ukrainian civilian targets could amount to war crimes, the EU's top diplomat said. Meanwhile, Russia has seen 1.6 million troops killed or injured since invading Ukraine, according to UK intelligence.",
+      "author": null,
+      "summary": "EU 최고 외교관은 러시아의 우크라이나 민간인 목표 공격이 전쟁범죄에 해당할 수 있다고 주장했으며, 영국 정보에 따르면 러시아의 사상자는 160만 명에 달한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "de3ece555283",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "짐바브웨 작가의 AI 혐의 무혐의 판정, 광범위한 논의 촉발",
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+      "publishedAt": "2026-12-05T12:00:00.000Z",
+      "description": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing.",
+      "author": "Kate Bartlett",
+      "summary": "짐바브웨 작가의 AI 작성 혐의 무혐의 판정은 인종 편견, AI 탐지기의 신뢰도, 인간의 글쓰기 정의 등의 문제를 제기했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "754382642421",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "집단성폭행 혐의 佛 유명 작가 우엘벡, 신작 출간 보류돼",
+      "link": "https://www.yna.co.kr/view/AKR20261205051400009",
+      "publishedAt": "2026-12-05T11:49:02.000Z",
+      "description": "(서울=연합뉴스) 박성진 기자 = 프랑스의 대표적인 현대 소설가인 미셸 우엘벡(70)이 프랑스 국민배우 제라르 드파르디외(77)와 함께 집단 성...",
+      "author": "박성진",
+      "summary": "프랑스의 현대 소설가 미셸 우엘벡은 배우 제라르 드파르디외와 함께 집단성폭행 혐의로 신작 출간이 보류됐다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "fc2ebd5d60a4",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "범죄 미드 '덱스터' 심취해 모방 살인…英 대학생 종신형",
+      "link": "https://www.yna.co.kr/view/AKR20261205050800009",
+      "publishedAt": "2026-12-05T11:34:14.000Z",
+      "description": "(서울=연합뉴스) 강훈상 기자 = 미국의 인기 범죄 드라마 '덱스터'에 심취해 극 중 주인공의 범행 수법을 모방, 여성을 살해한 영국 대학생에게...",
+      "author": "강훈상",
+      "summary": "미국 드라마 '덱스터'의 극 중 주인공 범행 수법을 모방해 여성을 살해한 영국 대학생에게 종신형이 선고됐다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "f747d9bac131",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "파키스탄 발루치스탄 광산 습격…5명 사망, 외국인 포함 인질",
+      "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+      "publishedAt": "2026-12-05T10:43:08.000Z",
+      "description": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
+      "author": "The Associated Press",
+      "summary": "파키스탄 발루치스탄의 광산 캠프가 무장단체의 공격을 받아 5명이 사망했으며, 외국인을 포함한 약 20명이 여전히 인질로 잡혀 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "53dd7da88a75",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "트럼프의 새로운 백악관 대변인 마이크 월츠",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T10:04:08.000Z",
+      "description": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "author": null,
+      "summary": "마이크 월츠가 1월 백악관 대변인으로 취임할 예정이며, 이는 10월 5일간 재직한 전임자 이후의 임명이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "53855f74b695",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "1945년 이후 첫 미군 총살형 사형 집행",
+      "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T08:54:40.000Z",
+      "description": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
+      "author": null,
+      "summary": "포트 후드 공격자의 총살형 집행은 1945년 이후 미국 군부대의 첫 번째 총살형 사형 집행이었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b6f6e7db27d4",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "현대 닭의 기원",
+      "link": "https://www.nytimes.com/video/opinion/100000011322272/the-story-behind-todays-chickens.html",
+      "publishedAt": "2026-12-05T14:41:37.000Z",
+      "description": "Chickens used to be scrawny backyard animals, until a government co-sponsored contest and agricultural businesses turbocharged their genetics. Lewis Bollard, managing director of the Farm Animal Welfare Fund, explains the origin of the modern chicken on “The Ezra Klein Show.”",
+      "author": null,
+      "summary": "Lewis Bollard는 정부 지원 대회와 농업 기업들이 닭의 유전자를 급속도로 개량해 현대 닭이 만들어졌다고 설명한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "d86837fd4ba0",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "생명의 가치는 8센트인가",
+      "link": "https://www.nytimes.com/2026/12/05/opinion/malnutrition-starvation-usaid.html",
+      "publishedAt": "2026-12-05T12:09:57.000Z",
+      "description": "If you could save a life for basically no money, would you?",
+      "author": "Nicholas Kristof",
+      "summary": "Nicholas Kristof는 거의 무료로 생명을 구할 수 있다면 도덕적으로 그렇게 해야 하는지 의문을 제기한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "57fd66a3e482",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "CIA가 JFK를 죽이지 않았다. 충분히 나쁜 짓은 했지만",
+      "link": "https://www.nytimes.com/2026/12/05/opinion/mcdonagh-cia-coup-trump-cuba.html",
+      "publishedAt": "2026-12-05T12:00:25.000Z",
+      "description": "A White House that will sabotage a government abroad may well subvert democracy at home.",
+      "author": "Tim Weiner",
+      "summary": "Tim Weiner는 CIA가 해외에서 정부를 전복할 수 있다면 국내 민주주의도 훼손할 위험이 있다고 경고한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "63772d5c3ec1",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "Jensen Huang, 약화된 Trump, 의심스러운 산업",
+      "link": "https://www.nytimes.com/video/opinion/100000011324014/jensen-huang-a-weakened-trump-and-a-suspect-industry.html",
+      "publishedAt": "2026-12-05T12:00:18.000Z",
+      "description": "Jensen Huang, the chief executive of Nvidia, sat through a bipartisan grilling from senators this week. On “The Opinions,” the columnist Carlos Lozada argues that the scandal presents Republicans with a convenient moment to rediscover their oversight powers. “Republicans are looking for a way to distance themselves from Trump, and the timing of this particular scandal therefore kind of works out for them,” he says.",
+      "author": null,
+      "summary": "Carlos Lozada는 Nvidia CEO Jensen Huang을 둘러싼 스캔들이 공화당에게 Trump과의 거리두기 기회를 제공한다고 주장한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "42a82661b218",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "지역 저널리즘의 쇠퇴, 비영리 단체의 역할",
+      "link": "https://www.nytimes.com/2026/12/05/opinion/communities-fund-local-journalism-ajp.html",
+      "publishedAt": "2026-12-05T12:00:09.000Z",
+      "description": "This holiday season, we hope you will consider supporting local news.",
+      "author": "The Editorial Board",
+      "summary": "NYT 편집국은 급격한 쇠퇴 속 지역 저널리즘을 지원하는 비영리 단체를 후원할 것을 촉구한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "9cfb01197d30",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "본 산타들",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/05/edith-pritchett-cartoon-santa-claus-christmas-decor-holidays/",
+      "publishedAt": "2026-12-05T11:30:00.000Z",
+      "description": "Edith Pritchett cartoon on Christmas decor.",
+      "author": "Edith Pritchett",
+      "summary": "Edith Pritchett는 크리스마스 시즌의 산타와 겨울 장식을 담은 만화를 통해 휴일 풍경을 풍자한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "bebaf4be0580",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "영국의 'Netflix세'는 BBC를 구하지 못한다",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/05/british-netflix-tax-would-not-save-bbc/",
+      "publishedAt": "2026-12-05T10:45:00.000Z",
+      "description": "A century-old funding system collides with the age of streaming.",
+      "author": "Editorial Board",
+      "summary": "Washington Post 편집국은 스트리밍 시대에 BBC의 1세기 된 자금 체계로는 충분하지 않다고 주장한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "4ee121d5295a",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "UN을 노리는 Lana Nusseibeh, 수단 문제에 답해야",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/04/lana-nusseibeh-wants-run-un-first-she-must-answer-sudan/",
+      "publishedAt": "2026-12-04T22:07:41.000Z",
+      "description": "The pragmatic case for her is strong. So is the moral case against her.",
+      "author": "David Ignatius",
+      "summary": "David Ignatius는 Nusseibeh의 UN 사무총장 입후보가 실용적으로는 가치 있지만 수단 문제로 인한 도덕적 의문이 있다고 지적한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "f6da3dc2a18a",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "공적 연금 개혁, 이 주의 사례",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/04/fixing-public-pensions-north-dakota-is-an-example/",
+      "publishedAt": "2026-12-04T21:44:42.000Z",
+      "description": "Social Security, online gambling, utilities and more, in readers’ eyes.",
+      "author": "Letters to the Editor",
+      "summary": "독자들은 공적 연금 개혁, 사회보장, 온라인 도박, 유틸리티 등 여러 정책 문제에 대해 의견을 제시한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "fa1ac4ededea",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "몬테소리 교육을 훼손하지 마세요",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/04/dont-dilute-montessori/",
+      "publishedAt": "2026-12-04T21:39:56.000Z",
+      "description": "School choice, ultra-processed foods and more, in readers’ eyes.",
+      "author": "Letters to the Editor",
+      "summary": "독자들은 몬테소리 교육 보호, 학교 선택권, 초가공식품 규제 등 교육 및 식품 정책에 대해 의견을 제시한다.",
+      "summarySource": "llm"
+    }
+  ],
+  "summarizedAt": "2026-12-06T03:06:26.735Z",
+  "summaryStats": {
+    "llm": 40,
+    "fallback": 10,
+    "model": "claude-haiku-4-5"
+  }
+}
