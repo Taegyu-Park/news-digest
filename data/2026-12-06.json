@@ -1,0 +1,901 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-07T03:01:03.519Z",
+  "categories": [
+    {
+      "id": "it",
+      "label": "IT·과학·AI"
+    },
+    {
+      "id": "economy",
+      "label": "경제·금융"
+    },
+    {
+      "id": "politics",
+      "label": "정치·사회"
+    },
+    {
+      "id": "world",
+      "label": "세계·국제"
+    },
+    {
+      "id": "editorial",
+      "label": "사설·칼럼",
+      "opinion": true,
+      "summaryMaxChars": 220
+    }
+  ],
+  "feedStatus": [
+    {
+      "source": "Ars Technica",
+      "category": "it",
+      "ok": true,
+      "matched": 2
+    },
+    {
+      "source": "Hacker News",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "TechCrunch",
+      "category": "it",
+      "ok": true,
+      "matched": 6
+    },
+    {
+      "source": "The Verge",
+      "category": "it",
+      "ok": true,
+      "matched": 6
+    },
+    {
+      "source": "블로터",
+      "category": "it",
+      "ok": true,
+      "matched": 16
+    },
+    {
+      "source": "전자신문",
+      "category": "it",
+      "ok": true,
+      "matched": 18
+    },
+    {
+      "source": "ZDNet Korea",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "BBC Business",
+      "category": "economy",
+      "ok": true,
+      "matched": 8
+    },
+    {
+      "source": "The Guardian",
+      "category": "economy",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "매일경제 경제",
+      "category": "economy",
+      "ok": true,
+      "matched": 25
+    },
+    {
+      "source": "연합뉴스",
+      "category": "economy",
+      "ok": true,
+      "matched": 4
+    },
+    {
+      "source": "경향신문 사회",
+      "category": "politics",
+      "ok": true,
+      "matched": 30
+    },
+    {
+      "source": "경향신문 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 12
+    },
+    {
+      "source": "노컷뉴스",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "서울신문",
+      "category": "politics",
+      "ok": true,
+      "matched": 4
+    },
+    {
+      "source": "연합뉴스 사회",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "연합뉴스 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 38
+    },
+    {
+      "source": "SBS 뉴스",
+      "category": "politics",
+      "ok": true,
+      "matched": 13
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "world",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "BBC World",
+      "category": "world",
+      "ok": true,
+      "matched": 20
+    },
+    {
+      "source": "NPR",
+      "category": "world",
+      "ok": true,
+      "matched": 4
+    },
+    {
+      "source": "The Guardian",
+      "category": "world",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "연합뉴스 국제",
+      "category": "world",
+      "ok": true,
+      "matched": 55
+    },
+    {
+      "source": "매일경제 증권",
+      "category": "economy",
+      "ok": true,
+      "matched": 18
+    },
+    {
+      "source": "경향신문 오피니언",
+      "category": "editorial",
+      "ok": true,
+      "matched": 15
+    },
+    {
+      "source": "NYT Opinion",
+      "category": "editorial",
+      "ok": true,
+      "matched": 11
+    },
+    {
+      "source": "The Guardian Opinion",
+      "category": "editorial",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "Washington Post Opinions",
+      "category": "editorial",
+      "ok": true,
+      "matched": 6
+    },
+    {
+      "source": "동아일보 사설",
+      "category": "editorial",
+      "ok": true,
+      "matched": 12
+    },
+    {
+      "source": "동아일보 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 19
+    },
+    {
+      "source": "조선일보",
+      "category": "politics",
+      "ok": true,
+      "matched": 20
+    },
+    {
+      "source": "동아일보 경제",
+      "category": "economy",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "머니투데이",
+      "category": "economy",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "Wired",
+      "category": "it",
+      "ok": true,
+      "matched": 5
+    },
+    {
+      "source": "DW News",
+      "category": "world",
+      "ok": true,
+      "matched": 10
+    }
+  ],
+  "items": [
+    {
+      "id": "cb26f0d9bec7",
+      "category": "it",
+      "source": "블로터",
+      "region": "kr",
+      "title": "보령, AI로 일하는 방식 바꾼다…美 케이론에 지분투자",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=680551",
+      "publishedAt": "2026-12-06T14:30:00.000Z",
+      "description": "보령이 미국 인공지능(AI) 기업 케이론(Cheiron)과 손잡고 전사 업무의 AI 대전환을 선언했다. 회사는 단순히 AI를 업무 보조 수단으로 활용하는 데 그치지 않고 연구개발(R&D)부터 허가, 사업 운영까지 일하는 방식 자체를 바꾸겠다는 복안이다. 이를 위해 케이론 지분투자도 병행하기로 했다. 최근 항암제 ‘탁소텔’의 글로벌 사업권 인수를 계기로 해외 시장 확대에 속도를 내고 있는 만큼, 각국의 허가·규제 대응에도 AI를 적극 활용할 방침이다. 보령이 이를 기반으로 업무 효율성을 높이는 동시에 글로벌 사업 경쟁력을 끌어올릴 수",
+      "author": "주샛별 기자",
+      "summary": "보령이 미국 AI 기업 케이론과 협력하여 연구개발부터 사업 운영까지 일하는 방식 자체를 AI로 대전환하기로 했으며, 케이론에 지분투자도 함께 진행한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "56af0bd305ec",
+      "category": "it",
+      "source": "The Verge",
+      "region": "intl",
+      "title": "프레임워크 노트북 12, 여전히 결함 있지만 리눅스로 훨씬 재미있다",
+      "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "publishedAt": "2026-12-06T14:00:00.000Z",
+      "description": "Linux is a wide open playground. | Photo: Antonio G. Di Benedetto / The Verge From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services, software, and subscriptions. Enter the Framework Laptop 12. Framework's entry-level laptop is back after its debut last year, and the 12-inch convertible remains a charmer (just look at those colors). In a",
+      "author": null,
+      "summary": "프레임워크 12인치 노트북은 모듈식 포트와 수리 용이성이 장점이지만 윈도우 11의 마이크로소프트 서비스 광고가 단점이며, 리눅스 사용 시 더 매력적인 경험을 제공한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "def72bb14c2f",
+      "category": "it",
+      "source": "블로터",
+      "region": "kr",
+      "title": "삼성화재, 간·폐·신장질환 보장 세분화…6개월 배타적 사용권 확보",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=680547",
+      "publishedAt": "2026-12-06T14:00:00.000Z",
+      "description": "삼성화재가 간·폐·신장질환 환자의 장기 치료 과정에 초점을 맞춘 보장을 내놨다. 진단 이후 반복적으로 이뤄지는 투석과 산소요법, 약물치료 등을 보험금 지급 대상으로 삼았다. 기존 진단비나 특정 치료 중심의 보장에서 나아가 실제 환자들이 지속적으로 받는 치료까지 보장 범위를 넓히려는 시도다.6일 삼성화재에 따르면 손해보험협회 신상품심의위원회로부터 '특정 간·폐·신장질환 장기보조치료비'와 '특정 간·폐·신장질환 특정약물치료비'에 대해 각각 6개월의 배타적 사용권을 획득했다. 두 담보 모두 보험업계 최초로 선보이는 보장이다.배타적 사용권",
+      "author": "김지영 기자",
+      "summary": "삼성화재가 간·폐·신장질환 환자의 투석, 산소요법, 약물치료 등 장기 치료 비용을 보장하는 신상품을 출시했으며, 보험업계 최초 담보에 6개월의 배타적 사용권을 획득했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "92c3f4db71a7",
+      "category": "it",
+      "source": "전자신문",
+      "region": "kr",
+      "title": "미사일 없이 드론 51대 무력화하는 '대드론 기술'",
+      "link": "https://www.etnews.com/20261204000326",
+      "publishedAt": "2026-12-06T13:30:00.000Z",
+      "description": "드론 1000대를 동시에 띄워 거대한 공중 방어막을 형성하는 시연 영상이 공개된 가운데, 미사일 없이 드론 51대를 한꺼번에 무력화하는 기술이 눈길을 끌고 있습니다. 지난달 15일(현지시간) 튀르키예 방산기업 아셀산은 고출력 전자기파를 이용한 드론 방어체계 '에즈데르하(EJDERHA)'의 시험 영상을 공개했습니다. 이 기술은 레이더와 광학센서로 드론을 탐지하고 추적한 뒤 강력한 전자기파로 내부 전자장치에 장애를 일으키는 방식입니다. 시험에서는",
+      "author": "이창민",
+      "summary": "튀르키예 방산기업 아셀산이 고출력 전자기파로 드론 내부 전자장치에 장애를 일으키는 대드론 방어체계 에즈데르하를 개발해 51대를 동시에 무력화하는 시연을 했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "368dbc733a37",
+      "category": "it",
+      "source": "The Verge",
+      "region": "intl",
+      "title": "앱 연례 회고 기능 과포화 현상 심화",
+      "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+      "publishedAt": "2026-12-06T13:00:00.000Z",
+      "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Although many people associate year-end app recaps with Spotify, the trend didn't exactly start there. The music streaming platform may have popularized it, but it made its first mainstream appearance - albeit a rocky one - with Facebook. In 2012, Facebook launched Year in Review, which not only highlighted the trending topics, events, and public figure",
+      "author": null,
+      "summary": "스포티파이와 페이스북 등이 앱의 연례 회고 기능을 대중화시켰지만, 현재 연례 회고 기능이 과도하게 많아져 사용자 피로도가 증가하고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "35b2ebacda12",
+      "category": "it",
+      "source": "Ars Technica",
+      "region": "intl",
+      "title": "스팀의 취소된 Next Fest로 인디 개발자들 생존 위협",
+      "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "publishedAt": "2026-12-06T12:15:42.000Z",
+      "description": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+      "author": "Kyle Orland",
+      "summary": "스팀의 Next Fest 취소로 인디 게임 개발자들이 생존 위기에 처했으며, 파산 위기에 있는 개발자들은 4개월 추가 대기가 불가능한 상황이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "99321356bc9f",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "티달, AI 생성 음악 2900만 곡 제거 정책 추진",
+      "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "publishedAt": "2026-12-06T12:00:00.000Z",
+      "description": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+      "author": "Reece Rogers",
+      "summary": "음악 스트리밍 서비스 티달이 플랫폼에서 2900만 개의 AI 생성 음악을 제거하고 향후 업로드를 금지하기로 결정했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "a91c19ab8334",
+      "category": "it",
+      "source": "전자신문",
+      "region": "kr",
+      "title": "해외 패키지 여행서 갈등…귀국 비행기서 머리 내려쳐 기절시킨 20대에 '징역 1년'",
+      "link": "https://www.etnews.com/20261206000102",
+      "publishedAt": "2026-12-06T10:29:42.000Z",
+      "description": "해외 단체 패키지여행에서 만난 여성을 귀국 항공기에서 폭행해 중상을 입힌 20대 여성이 징역 1년을 선고받았다. 연합뉴스에 따르면 인천지법 형사1단독 이창경 판사는 상해 혐의로 기소된 A씨(23)에게 징역 1년을 선고했다고 6일 밝혔다. A씨는 지난 2월 28일 오후 6시 20분께 미국 로스앤젤레스(LA)에서 인천으로 향하던 항공기에서 잠을 자고 있던 B씨(34)의 머리를 물건으로 내리쳐 다치게 한 혐의를 받았다. 두 사람은 10일간의 단체 패",
+      "author": "이상목",
+      "summary": "해외 단체 패키지 여행에서 만난 여성을 귀국 항공기에서 폭행해 중상을 입힌 20대 여성이 징역 1년을 선고받았다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "ad0bab3d154f",
+      "category": "it",
+      "source": "TechCrunch",
+      "region": "intl",
+      "title": "유튜브, 완전 AI 생성 곡 구독 수익 대상 제외",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "publishedAt": "2026-12-05T18:51:03.000Z",
+      "description": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "author": "Anthony Ha",
+      "summary": "유튜브가 완전 AI 생성 음악을 구독 수익 지급 대상에서 제외하기로 결정했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "601ea175c07c",
+      "category": "it",
+      "source": "TechCrunch",
+      "region": "intl",
+      "title": "XGIMI 엘핀 Flip 4K 프로젝터: 컴팩트한 고화질 솔루션",
+      "link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "publishedAt": "2026-12-05T17:00:00.000Z",
+      "description": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+      "author": "Aisha Malik",
+      "summary": "XGIMI Elfin Flip 4K 프로젝터는 대부분의 4K 삼중 레이저 프로젝터보다 저렴하면서도 우수한 화질을 제공해 프로젝터 입문자에게 적합한 제품이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "408cb39b5115",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "AI 발전 늦추는 법안에 경고하는 비즈니스 장관",
+      "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T14:43:37.000Z",
+      "description": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+      "author": null,
+      "summary": "영국 비즈니스 담당 장관 조나단 레이놀즈는 AI 발전을 차단하는 법안이 영국이 새로운 모델 접근을 잃게 할 것이라고 경고했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "2c2d0ed76f64",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "번험-맨시티 회의 기록 곧 공개될 것, 장관 발표",
+      "link": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T12:58:27.000Z",
+      "description": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
+      "author": null,
+      "summary": "번험은 맨시티가 프리미어리그 규칙 위반으로 고소된 이후 클럽과의 회의 기록 공개 압박을 받고 있으며, 관련 기록이 곧 공개될 예정이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "f2e8fed05032",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "개미의 비명, 이러니 클 수밖에…ETF 거래 톱10, 절반이 레버리지·인버스",
+      "link": "https://www.mk.co.kr/news/stock/12227337",
+      "publishedAt": "2026-12-06T12:25:37.000Z",
+      "description": "올해 ETF시장 분석해보니 개미 레버리지 ETF 투자 광풍 하이닉스 상품에만 8조 몰려 순매수 톱은 TIGER S&P500 연금저축 등 장기투자는 美로올해 국내 상장지수펀드(ETF..",
+      "author": "매일경제",
+      "summary": "올해 거래량 상위 10개 ETF 중 절반 이상이 하이닉스 레버리지·인버스 상품으로, 개인투자자들이 고위험 자산에 집중 투자한 것으로 나타났다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "717ecb52111a",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "매경 올해의 금융인상 박상진 산업은행 회장",
+      "link": "https://www.mk.co.kr/news/economy/12227314",
+      "publishedAt": "2026-12-06T08:40:29.000Z",
+      "description": "박상진 한국산업은행 회장이 대한민국 금융인의 최고 영예인 '올해의 금융인상' 수상자로 선정됐다. 매일경제·MBN이 주최하는 '2026 대한민국 금융대상' 심사위원회(위원장 김병환 ..",
+      "author": "매일경제",
+      "summary": "박상진 한국산업은행 회장이 대한민국 금융인의 최고 영예인 '2026 대한민국 금융대상'의 올해의 금융인상 수상자로 선정됐다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "09903ff7416d",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "나스닥 23시간 문 연다 … 오전 11시부터 거래",
+      "link": "https://www.mk.co.kr/news/stock/12227299",
+      "publishedAt": "2026-12-06T08:37:35.000Z",
+      "description": "미국 나스닥 등 주요 증권거래소들이 하루 거래시간을 23시간으로 확대한다. 그동안 대체거래시스템(ATS)을 중심으로 이뤄졌던 야간 거래에 정규 증권거래소가 가세하면서 해외 투자자 ..",
+      "author": "매일경제",
+      "summary": "미국 나스닥 등 주요 증권거래소가 거래시간을 23시간으로 확대하여 오전 11시부터 개장하며, 그동안 대체거래시스템 중심이던 야간 거래에 정규 증권거래소가 참여했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "67d98f129522",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "10억이상 금융자산가 50만명 첫 돌파",
+      "link": "https://www.mk.co.kr/news/economy/12227277",
+      "publishedAt": "2026-12-06T08:33:35.000Z",
+      "description": "국내에서 금융자산 10억원 이상을 보유한 한국 부자가 지난해 처음으로 50만명을 넘어섰다. 전체 인구에서 차지하는 비중도 처음으로 1%를 돌파했다. 주식시장이 급등하며 투자 수익..",
+      "author": "매일경제",
+      "summary": "금융자산 10억원 이상을 보유한 국내 부자가 지난해 처음으로 50만명을 넘어섰으며, 전체 인구 대비 비중도 1%를 돌파했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "c01fdc5ad6e5",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "남미 경제권 메르코수르와 한국, 5년만에 무역협상 재개",
+      "link": "https://www.mk.co.kr/news/economy/12227276",
+      "publishedAt": "2026-12-06T08:33:29.000Z",
+      "description": "한국과 남미 최대 경제권인 메르코수르가 5년 만에 무역협정(TA) 협상을 재개한다. 협정이 체결되면 미국과 중국에 편중된 수출시장을 다변화하고 핵심광물 공급망을 강화하는 데 도움이..",
+      "author": "매일경제",
+      "summary": "한국과 남미 최대 경제권 메르코수르가 5년 만에 무역협정 협상을 재개하여, 미국·중국 중심의 수출시장 다변화와 핵심광물 공급망 강화를 추진했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "1244972221fb",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "국민성장펀드 수혈에도 투자처 고심 깊은 PEF",
+      "link": "https://www.mk.co.kr/news/stock/12227256",
+      "publishedAt": "2026-12-06T08:29:01.000Z",
+      "description": "국민성장펀드 자금을 받은 사모펀드(PEF) 운용사들이 4조원에 가까운 '실탄'을 쥐고도 마땅한 투자처를 찾지 못하는 분위기다. 펀드 결성은 모두 끝났지만 정작 핵심적인 투자 대상인..",
+      "author": "매일경제",
+      "summary": "국민성장펀드 자금을 받은 사모펀드 운용사들이 4조원대의 자금을 보유했음에도 적절한 투자처를 찾지 못하고 있으며, 펀드 결성 후 실질적 투자 단계에서 어려움을 겪고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "5943f87a25ce",
+      "category": "economy",
+      "source": "연합뉴스",
+      "region": "kr",
+      "title": "GS건설, 사가정·여의도서 1조6천억원 정비사업 수주",
+      "link": "https://www.yna.co.kr/view/AKR20261206028900003",
+      "publishedAt": "2026-12-06T08:23:31.000Z",
+      "description": "(세종=연합뉴스) 오진송 기자 = GS건설이 서울 중랑구와 영등포구에서 1조6천208억원 규모의 도시정비사업을 수주했다.",
+      "author": "오진송",
+      "summary": "GS건설이 서울 중랑구 사가정과 영등포구 여의도 지역에서 1조6천208억원 규모의 도시정비사업을 수주했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "8d6bc7c03113",
+      "category": "economy",
+      "source": "연합뉴스",
+      "region": "kr",
+      "title": "중남미 AI 전환 수요 공략…아르헨티나서 무역·혁신 포럼",
+      "link": "https://www.yna.co.kr/view/AKR20261206027500003",
+      "publishedAt": "2026-12-06T07:00:01.000Z",
+      "description": "(서울=연합뉴스) 장보인 기자 = 중남미가 인공지능(AI) 산업의 새로운 거점으로 주목받는 가운데 국내 AI 기업들이 아르헨티나에서 현지 공략에...",
+      "author": "장보인",
+      "summary": "중남미가 AI 산업의 새로운 거점으로 주목받으면서 국내 AI 기업들이 아르헨티나에서 현지 진출을 위한 무역·혁신 포럼을 개최했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "73ae1a887db4",
+      "category": "politics",
+      "source": "서울신문",
+      "region": "kr",
+      "title": "강경파 의원 후원금 3억 받을 때 온건파 중진 절반도 못 채웠다",
+      "link": "https://www.seoul.co.kr/news/newsView.php?id=20261207006006",
+      "publishedAt": "2026-12-06T14:15:24.000Z",
+      "description": "검찰개혁 주도 與 의원들 다 채워 김용민, 이미 7월쯤에 계좌 닫아 온건파 중진, 막판까지 후원 호소 일부 초선, 눈물 흘리는 모습 연출 연말 정치후원금 마감이 임박한 가운데 올해도 의원들의 후원 ‘빈익빈 부익부’ 현상이 이어지고 있다. 검찰개혁 이슈를 선도한 강경파 여당 의원은 지난 여름에 이미 후원금 한도를 다 채운 반면, 온건파 중진 의원은 이달까지 한도의 절반도 못 채워 후원 독려에 나섰다. 올해까진 후원 한도가 3년 연속 3억원이었지만 전국 단위 선거가 없는 내년은 절반으로 줄다 보니 의원들도 막판 모금에 매진하는 모습이다. 6일 여권에 따르면 검찰개혁 선봉에 섰던 김용민 더불어민주당 의원은 지난 7월쯤 후원금 한도 3억원이 모두 차 계좌를 닫은 것으로 전해졌다. 김 의원의 선명한 개혁 행보를 응원하는 개인 후원자들의 입금이 늘어난 게 컸다고 한다. 검찰 출신의 한 민주당 초선 의원도 잦은 방송 출연 등으로 얼굴을 알리면서 올해 한도의 3분의 2 이상을 채운 것으로 파악됐다. 지난 6월 국회의원 재보궐 선거를 통해 다시 여의도로 돌아온 6선 송영길 의원은 높은 인지도 덕에 후원금(보궐선거 당선자는 한도 1억 5000만원 적용)이 금세 찼다고 한다. ",
+      "author": "한지은·김주연·반영윤 기자",
+      "summary": "검찰개혁을 주도한 여당 강경파 의원들은 연초에 이미 3억원 후원금 한도를 다 채운 반면, 온건파 중진 의원들은 연말까지 절반도 채우지 못했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "63ccc5949dba",
+      "category": "politics",
+      "source": "SBS 뉴스",
+      "region": "kr",
+      "title": "\"무책임·무능·무기력 민주당\"…\"자기가 대표인가\"",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879969",
+      "publishedAt": "2026-12-06T14:10:00.000Z",
+      "description": "청문회를 앞두고 여야의 대치 전선이 가팔라지는 가운데, 민주당 내 분위기도 심상치 않습니다. 정청래 전 대표가 오늘 사실상 '독자 노선'을 선언했습니다.",
+      "author": "khm@sbs.co.kr(김혜민)",
+      "summary": "정청래 전 대표가 청문회를 앞두고 사실상 독자 노선을 선언하면서 민주당 내 갈등이 심화되고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "c5e63893527e",
+      "category": "politics",
+      "source": "동아일보 정치",
+      "region": "kr",
+      "title": "이재명 대통령 청와대 관저로 입주",
+      "link": "https://www.donga.com/news/Politics/article/all/20261206/135150339/1",
+      "publishedAt": "2026-12-06T13:24:00.000Z",
+      "description": "이재명 대통령과 김혜경 여사가 6일 청와대 관저로 입주했다. 청와대 관저 복귀는 문재인 전 대통령이 퇴임한 2022년 5월 9일 이후 1,672일 만이다.이재명 대통령은 2025년 6월 4일 취임한 가운데 그동안 한남동 관저에서 출퇴근을 이어왔다. 처음에는 용산 대통령실로 출근했었고, 청와대 개방에 따른 본관, 국가위기관리센터 등 업무・행사시설 정비를 마친 뒤 지난해 12월 29일부터는 청와대로 출근을 시작했다.이재명 대통령 부부가 관저로 입주해 생활하게 되면서 모든 정비를 끝마쳤다. 청와대 관저까지 제 자리를 찾으면서, 업무동과 본관 등에 이어 청와대가 온전한 모습으로 돌아와 4년 212일 만에 ‘완전체’가 됐다.한편, 청와대는 한남동 관저는 해당 국유재산이 효율적으로 활용될 수 있도록 관계 부처들과 논의해 나갈 예정이라고 밝혔다.",
+      "author": null,
+      "summary": "이재명 대통령 부부가 청와대 관저로 입주하여 현직 대통령의 청와대 거주가 약 4년 만에 복구되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "765f79f6ea9b",
+      "category": "politics",
+      "source": "경향신문 사회",
+      "region": "kr",
+      "title": "충주 유수지 물고기 1만마리 폐사···철거업체가 버린 세제가 원인",
+      "link": "https://www.khan.co.kr/article/202612062156001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+      "publishedAt": "2026-12-06T12:56:00.000Z",
+      "description": "충북 충주시가 메가폴리스산업단지 유수지 일대에서 물고기 폐사 신고를 접수하고, 긴급 방제 작업을 실시하고 있다. 충주시 제공최근 충북 충주시 메가폴리스산업단지 유수지 일대에서 물고기 1만마리가 폐사한 사건은 철거업체가 무단으로 버린 세제가 원인인 것으로 드러났다.충북 충주시는 세제 용액 260ℓ를 우수로에 버린 한 철거업체를 물환경보전법 위반 혐···",
+      "author": "이우사 기자",
+      "summary": "충북 충주의 메가폴리스산업단지 유수지에서 물고기 1만마리가 폐사한 사건은 철거업체가 무단으로 버린 세제 용액 260ℓ가 원인으로 드러났다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b967a1bf54c5",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "정청래, \"당대표 아닌 당원 중심 정당 돼야\"…청와대 만찬 전날 김민석에 '직격탄'",
+      "link": "https://www.khan.co.kr/article/202612062119025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-12-06T12:19:02.000Z",
+      "description": "“민주당 무능” 김 대표 체제 비판7일 이 대통령 중재 통할지 주목친명계 “당원 선택 존중 않는 게 정청래 민낯인가”정청래 전 더불어민주당 대표(사진)가 6일 “당대표 1인 중심 정당이 아니라 당원 중심 당원주권정당으로 일신우일신해야 한다”며 김민석 대표를 비판했다. 김 대표는 “원칙 있게 정리해 가겠다”며 맞대응을 자제했지만 당 내홍은 악화일로로 치닫는 ···",
+      "author": "박하얀·강한들 기자",
+      "summary": "정청래 전 대표가 김민석 현 대표에 대해 당 대표 중심 체제가 아닌 당원 중심 정당으로 개혁해야 한다고 비판했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "c1c4d643b2ff",
+      "category": "politics",
+      "source": "경향신문 사회",
+      "region": "kr",
+      "title": "때아닌 '겨울 장마'…10일 오전까지 내린다",
+      "link": "https://www.khan.co.kr/article/202612062108005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+      "publishedAt": "2026-12-06T12:08:00.000Z",
+      "description": "12월 일 강수량 최고 기록 경신“저기압·서해상 기압골 영향”제주 강풍에 항공편 결항·회항물에 잠긴 길 한 시민이 6일 오후 대구 가천잠수교 인근 금호강 둔치에서 전날부터 내린 많은 비로 물에 잠겨 출입이 통제된 자전거길을 보고 있다. 연합뉴스지난 5일부터 많은 비가 내려 곳곳에서 12월 일 강수량 최고 기록이 경신됐다. 이례적인 양의 겨울비로 전국 곳곳···",
+      "author": "오경민·노도현·백경열·박미라·고귀한 기자",
+      "summary": "12월 강수량이 최고기록을 경신하는 이례적인 겨울비가 저기압과 서해상 기압골의 영향으로 10일 오전까지 계속될 예정이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "5686fb449553",
+      "category": "politics",
+      "source": "조선일보",
+      "region": "kr",
+      "title": "고이즈미 국방상의 아내, 슈퍼마켓 주차장에서 장남과 경비원을 치다",
+      "link": "https://www.chosun.com/jp/international-jp/2026/12/06/L5FUJKVR4BFHNC5YOSGAYADBTY/",
+      "publishedAt": "2026-12-06T11:09:53.000Z",
+      "description": "",
+      "author": "東京＝柳井（リュ・ジョン）特派員",
+      "summary": "고이즈미 국방상의 아내가 슈퍼마켓 주차장에서 차량으로 장남과 경비원을 친 사건이 발생했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "512fd3893262",
+      "category": "politics",
+      "source": "연합뉴스 정치",
+      "region": "kr",
+      "title": "강금실 \"국가보안법 폐지, 안보 지형상 현명한 선택 아냐\"",
+      "link": "https://www.yna.co.kr/view/AKR20261206045000001",
+      "publishedAt": "2026-12-06T09:56:32.000Z",
+      "description": "(서울=연합뉴스) 박수윤 기자 = 강금실 국가정보원장 후보자는 6일 \"국가보안법을 폐지하는 것은 우리 안보 지형상 현명한 선택이 아니라고 생각한...",
+      "author": "박수윤",
+      "summary": "강금실 국가정보원장 후보자는 국가보안법 폐지가 한국의 안보 지형상 현명한 선택이 아니라는 입장을 나타냈다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "5309ecf4758d",
+      "category": "politics",
+      "source": "연합뉴스 정치",
+      "region": "kr",
+      "title": "'청와대 관저 입주' 이재명 대통령 '직주일치로 일할 시간 확보'",
+      "link": "https://www.yna.co.kr/view/AKR20261206032451001",
+      "publishedAt": "2026-12-06T09:22:31.000Z",
+      "description": "(서울=연합뉴스) 임형섭 기자 = 이재명 대통령 부부가 6일 오후 서울 한남동 관저를 떠나 청와대 관저로 입주 절차를 마무리했다.",
+      "author": "임형섭",
+      "summary": "이재명 대통령 부부가 청와대 관저로 입주를 완료하여 직주일치로 업무 효율성을 높이게 되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "d1501e2fc53b",
+      "category": "politics",
+      "source": "조선일보",
+      "region": "kr",
+      "title": "정청래 '깃발'에 김민석 \"원칙있게 정리\" 친명계 \"반기 깃발 내려라\"",
+      "link": "https://www.chosun.com/politics/politics_general/2026/12/06/RMUKPNUP5VFCTEMHBB5TOGTSUY/",
+      "publishedAt": "2026-12-06T06:25:57.000Z",
+      "description": "",
+      "author": "이해인 기자",
+      "summary": "정청래 전 대표의 비판에 대해 김민석 대표가 원칙있게 정리하겠다고 응하고, 친명계에서는 비판을 거두라고 촉구하고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "48907a4f7c86",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "美민주 상원 원내대표 슈머, 2년 뒤 은퇴 선언 \"재선 불출마\"",
+      "link": "https://www.yna.co.kr/view/AKR20261206052800071",
+      "publishedAt": "2026-12-06T14:46:29.000Z",
+      "description": "(워싱턴=연합뉴스) 박성민 특파원 = 미국 민주당 연방 상원을 이끌어온 척 슈머(뉴욕) 원내대표가 2028년 대선과 함께 치러지는 상원의원 선거...",
+      "author": "박성민",
+      "summary": "미국 민주당 상원 원내대표 척 슈머가 2028년 상원의원 선거에 출마하지 않겠다고 선언했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "ef525add47e0",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "이란, 여성에 오토바이 면허 최초 허용…\"히잡은 필수\"",
+      "link": "https://www.yna.co.kr/view/AKR20261206052600079",
+      "publishedAt": "2026-12-06T14:24:07.000Z",
+      "description": "(카이로=연합뉴스) 김상훈 특파원 = 이란 여성들이 사상 처음으로 오토바이 운전면허를 신청할 수 있게 됐다고 이란 경찰청장이 6일(현지시간) 밝...",
+      "author": "김상훈",
+      "summary": "이란이 사상 처음으로 여성들에게 오토바이 운전면허 신청을 허용했으나 히잡 착용은 여전히 의무로 유지했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "0c5f84ec00c7",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "콩고민주공화국의 폭력이 에볼라 발생을 악화시키고 있다고 WHO 수장이 경고",
+      "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T14:08:35.000Z",
+      "description": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+      "author": null,
+      "summary": "세계보건기구 사무총장이 콩고민주공화국의 무장 충돌이 에볼라 발생 대응을 심각하게 훼손하고 있다고 경고했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "74a7c6ef48f4",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "파키스탄 광산 무장단체 공격에 자동차 폭탄 사용",
+      "link": "https://www.dw.com/en/car-bomb-used-in-militant-attack-on-pakistani-mine-officials-say/a-80152476?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-06T13:51:00.000Z",
+      "description": "Officials have given details of Saturday's militant attack on a mine in Balochistan that killed at least nine people, including an Australian and two South Africans.",
+      "author": null,
+      "summary": "파키스탄 발루치스탄의 광산을 대상으로 한 무장단체 공격에서 자동차 폭탄이 사용되어 호주인과 남아공인을 포함한 최소 9명이 사망했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "821459b9f581",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "본디 해변 총격사건 1년, 호주가 추모",
+      "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T13:04:25.000Z",
+      "description": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+      "author": null,
+      "summary": "호주 시드니의 본디 해변에서 유대인 하누카 축제 기간 중 총격사건 1주년을 추도하는 행사가 열렸다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "15aacb687f57",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "'15명 희생' 호주 시드니 유대인 총격테러 1년…추모행사 열려",
+      "link": "https://www.yna.co.kr/view/AKR20261206051600084",
+      "publishedAt": "2026-12-06T12:57:48.000Z",
+      "description": "(하노이=연합뉴스) 박진형 특파원 = 15명의 희생자를 초래한 호주 시드니 유대인 축제 총기난사 사건 발생 1년을 앞두고 6일(현지시간) 사고 ...",
+      "author": "박진형",
+      "summary": "호주 시드니 유대인 축제 총기난사로 15명이 사망한 사건 1주년을 맞아 추도식이 개최되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "71b2c6cbcc0f",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "드라마 'Chicago Med' 배우 Marlyne Barrett, 48세로 사망",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-06T12:09:52.000Z",
+      "description": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+      "author": null,
+      "summary": "미국 드라마 'Chicago Med'와 'The Wire'에 출연했던 배우 마를린 배럿이 48세의 나이에 짧은 병환 끝에 사망했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "d6ef53b09c0b",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "독일 자동차산업, 국제 경쟁에서 낙후",
+      "link": "https://www.dw.com/en/german-car-industry-lags-in-international-comparison/a-80152383?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-06T11:56:00.000Z",
+      "description": "Key German carmakers turned in losses in the third quarter, while international rivals have posted revenue rises, an analysis shows. The industry is facing a multitude of challenges, particularly from China.",
+      "author": null,
+      "summary": "독일의 주요 자동차 제조사들이 3분기에 손실을 기록했으나 국제 경쟁사들은 수익을 증가시켰으며, 특히 중국으로부터의 경쟁이 심화되고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "7eddb2413377",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "중국 도로 터널에서 화재, 26명 사망",
+      "link": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+      "publishedAt": "2026-12-06T09:20:25.000Z",
+      "description": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
+      "author": "The Associated Press",
+      "summary": "중국 남동부 도로 터널에서 트럭 화재로 인해 다른 차량들이 갇혀 장거리 버스 승객 26명이 사망했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b4fb7ef07d6d",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "캐나다 배릭, 무장단체 살상으로 파키스탄 광산 사업 중단",
+      "link": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+      "publishedAt": "2026-12-06T08:53:14.000Z",
+      "description": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
+      "author": "The Associated Press",
+      "summary": "캐나다 광산회사 배릭이 파키스탄 Reko Diq 구리-금 광산 프로젝트에서 무장단체의 공격으로 호주인과 남아공인을 포함한 8명이 살해된 후 사업을 중단했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "30c4700cc51b",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "온라인 도박이 이미 워싱턴 D.C.에 도착했다",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/06/online-gambling-has-already-arrived-dc/",
+      "publishedAt": "2026-12-06T14:36:43.000Z",
+      "description": "Calling 911, the GAO, homework and more, in readers’ eyes.",
+      "author": "Letters to the Editor",
+      "summary": "온라인 도박이 워싱턴 D.C.에 도입된 것과 관련하여 911 신고, 의회예산처, 교육 등 다양한 주제에 대한 독자들의 의견을 담았다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "0e4f9a016e13",
+      "category": "editorial",
+      "source": "동아일보 사설",
+      "region": "kr",
+      "title": "[사설]오픈AI-앤스로픽도 보안 무력화 경고… 국가 생존의 문제",
+      "link": "https://www.donga.com/news/Opinion/article/all/20261206/135152191/2",
+      "publishedAt": "2026-12-06T14:30:00.000Z",
+      "description": "글로벌 금융시장과 산업 전반에 인공지능(AI)발 ‘보안 쇼크’가 덮쳤다. 최근 비약적인 AI 기술 발전이 그동안 전 세계 인터넷 보안을 지탱해 온 암호체계를 한순간에 무력화할 수 있다는 가능성이 확인된 것이다. 미 국가안보국(NSA)의 이 같은 경고가 나온 뒤 세계 각국의 중앙은행들은 차세대 암호체계 전환에 속도를 내기 시작했다고 한다. AI로 기존 암호체계의 취약점을 찾아낸 오픈AI와 앤스로픽 역시 자체 보안시스템 내 차세대 암호체계 도입을 당초보다 수년 빠른 내년 상반기 마무리하기로 했다. 암호체계가 뚫리면 개인의 일상은 물론이고 국가 경제와 안보까지 심각한 위험에 노출될 수밖에 없다. 외부 해커가 개인 정보와 기업 기밀을 손쉽게 탈취할 수 있고 국방, 전력, 통신, 교통, 의료, 행정 등 국가 기반 시설의 전산망도 혼란에 빠질 수 있다. 일부 국가 인프라가 무너지면 단순한 경제적 손실로 끝날 일이 아니다. 지금 당장은 금융 시장에서 가상화폐 가치 급락과 같은 공포심을 드러내고",
+      "author": null,
+      "summary": "AI 기술 발전이 현존 암호체계를 무력화할 수 있다는 국가 생존 차원의 위협을 경고했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "9a489ef40955",
+      "category": "editorial",
+      "source": "동아일보 사설",
+      "region": "kr",
+      "title": "[사설]'공룡' 미래기금, 성장동력 확충 외엔 한눈팔면 안 된다",
+      "link": "https://www.donga.com/news/Opinion/article/all/20261206/135152195/2",
+      "publishedAt": "2026-12-06T14:27:00.000Z",
+      "description": "내년도 예산안 통과로 201조5000억 원 규모의 초대형 미래대응기금이 내년에 공식 출범한다. 올해 추가 세수까지 반영되면서 애초 정부안 162조3000억 원보다 덩치가 40조 원 가까이 더 불어났다. 국회 심의 과정에서 여야가 국채 발행 축소 물량을 5조 원 늘리고 정부의 사업비 변경 재량 한도를 30%에서 20%로 낮췄지만 기금의 태생적 한계와 재정 운용의 모순은 여전하다. 무엇보다 나랏빚이 많은데도 천문학적 금액의 여윳돈부터 쌓는 구조가 문제로 지적된다. 내년 국가채무가 1509조5000억 원으로 올해보다 97조 원이나 급증하는 상황에서 오히려 여유자금을 104조4000억 원에서 129조2000억 원으로 25조 원 가까이 늘렸다. 국채 이자는 연 4%를 웃돌지만 여윳돈을 운용해 거둘 수 있는 수익은 3%대 후반에 그칠 것으로 예상된다. 돈을 굴리는 것보다 빚을 갚는 게 국가적으로 더 유리한 셈이다. 경제·재정학 분야 10개 학회의 전현직 회장 등 52명이 “형편이 좋을 때 빚",
+      "author": null,
+      "summary": "정부의 201조 원대 미래기금이 급증하는 국가채무에도 여윳돈을 늘리는 것은 비효율적이며, 성장동력 확충에 집중해야 한다고 주장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b03a49e88eeb",
+      "category": "editorial",
+      "source": "동아일보 사설",
+      "region": "kr",
+      "title": "[사설]실질임금 줄고 AI발 채용 위축까지… 더 내몰리는 20대",
+      "link": "https://www.donga.com/news/Opinion/article/all/20261206/135152193/2",
+      "publishedAt": "2026-12-06T14:24:00.000Z",
+      "description": "최근 5년간 물가 상승분을 반영한 근로자의 연령대별 임금 중 20대만 뒷걸음질 친 것으로 나타났다. 한국경제인협회가 이달 6일 국가데이터처 통계를 분석해 발표한 결과를 보면, 20대 근로자의 월 실질임금은 2021년 206만7000원에서 올해 203만4000원으로 1.6% 줄었다. 같은 기간 30대는 0.7%, 40대는 5.9%, 50대는 7.3% 올랐다. 20대 근로자의 비정규직 비중은 5년 새 40%에서 43.8%로 높아져 모든 연령대 가운데 상승 폭이 가장 컸다. 청년들이 선호하는 양질의 일자리를 얻기가 그만큼 어려워진 것이다. 숙박·음식점업 종사 비율이 3.6%포인트 높아지는 동안 제조업 종사 비율은 2.3%포인트 떨어졌다. 상대적으로 임금이 낮은 업종으로 청년이 밀려나고 있다는 분석이 나온다. 더 큰 문제는 인공지능(AI) 확산으로 이 같은 상황이 악화될 가능성이 크다는 점이다. 최근 한국경영자총협회가 근로자 100인 이상 기업을 조사했더니 대기업의 49.5%가 “AI",
+      "author": null,
+      "summary": "최근 5년간 20대만 실질임금이 감소하고 비정규직이 증가하며 저임금 업종으로 밀려나는 가운데, AI 확산으로 청년 고용 위기가 더욱 심화될 것으로 우려했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "3edd50b0ea23",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "우리는 제인 오스틴에서 모든 재미를 빼앗고 있다",
+      "link": "https://www.nytimes.com/2026/12/06/opinion/pride-and-prejudice-jane-austen.html",
+      "publishedAt": "2026-12-06T14:00:06.000Z",
+      "description": "Part of the novelist’s singular genius was combining romance with humor. But in the recent screen adaptations of her work, we get only one or the other.",
+      "author": "Constance Grady",
+      "summary": "제인 오스틴의 작품 영화화 과정에서 로맨스와 유머를 결합하는 원작의 특징을 잃어버리고 있다고 비판했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "4221f43ea029",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "접근 불가능하면 싼 신용도 도움이 되지 않는다",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/06/how-10-percent-credit-card-interest-rate-cap-would-hurt-americans/",
+      "publishedAt": "2026-12-06T13:29:36.000Z",
+      "description": "Congress should decline Trump’s and Warren’s credit card scheme.",
+      "author": "Editorial Board",
+      "summary": "트럼프-워렌의 신용카드 제도는 접근성이 낮아 소용이 없으므로, 의회가 거절해야 한다고 주장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "63772d5c3ec1",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "약해진 트럼프와 의심스러운 산업계: 젠슨 황의 경우",
+      "link": "https://www.nytimes.com/video/opinion/100000011324014/jensen-huang-a-weakened-trump-and-a-suspect-industry.html",
+      "publishedAt": "2026-12-06T12:47:44.000Z",
+      "description": "Jensen Huang, the chief executive of Nvidia, sat through a bipartisan grilling from senators this week. On “The Opinions,” the columnist Carlos Lozada argues that the scandal presents Republicans with a convenient moment to rediscover their oversight powers. “Republicans are looking for a way to distance themselves from Trump, and the timing of this particular scandal therefore kind of works out for them,” he says.",
+      "author": null,
+      "summary": "엔비디아 CEO 젠슨 황의 의회 질의 스캔들이 공화당에게 트럼프와의 거리두기와 감시권 회복의 기회가 되고 있다고 분석했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "efb4edcc8b6f",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[NGO 현장]민주정의 실패, 지금 필요한 건",
+      "link": "https://www.khan.co.kr/article/202612062012015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-06T11:12:01.000Z",
+      "description": "폴리비오스는 정체(政體)가 순환한다고 보았다. 군주정, 귀족정, 민주정이 차례로 이어지는데 순환의 원인은 통치자의 타락이다. 이성에 따른 규범과 제도가 ‘동물적 충동’에 압도되면 타락한다. 군주가 폭정을 일으키면 이를 견디지 못한 소수가 귀족정을 세우고, 이들이 과두정으로 전락하면 인민이 스스로 통치하는 민주정을 세운다. 그러나 이상적인 정체인 민주정도 타···",
+      "author": "김건우 참여연대 정책기획국 선임간사",
+      "summary": "폴리비오스의 정체 순환론을 인용하며 통치자의 타락으로 인한 정부형태 변화를 설명하고, 현재 민주정의 위기를 지적했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "279d4e57a94a",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[엄기호의 악당과 위선자]눈치와 염치",
+      "link": "https://www.khan.co.kr/article/202612062012005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-06T11:12:00.000Z",
+      "description": "먼저 분명히 이야기하고 시작하겠다. 조희대 대법원장에 대한 탄핵에 반대‘했’다. 많은 법조인이 탄핵에 반대하는 여러 이유에 거의 전적으로 공감한다. 나아가 지금 내란 청산을 위해서도 집권 세력의 정치가 온 힘을 쏟아야 하는 의제는 따로 있다고 생각하기 때문이다. 이 의제를 찾고 추진하기 위해 정치의 임무는 시민들의 마음을 헤아리고 삶을 지키는 데 있다. 그···",
+      "author": "엄기호 청강문화산업대 교수",
+      "summary": "조희대 대법원장 탄핵에 반대하며, 현재 정치의 중요한 과제는 시민의 마음을 헤아리고 삶을 지키는 데 있다고 주장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "f577a937e197",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[고영의 문헌 속 '밥상']과자, 감각, 시대, 옥춘당",
+      "link": "https://www.khan.co.kr/article/202612062011005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-06T11:11:00.000Z",
+      "description": "1897년 음력 11월3일 이태용 부부의 회혼례가 열렸다. 부부가 함께 예순 돌 결혼기념일을 맞았다는 말이다. 요즘 말로 ‘금강혼식’이다. 오늘날에도 쉽지 않은 노릇 아닌가. 더구나 이태용 형제는 이태용 아래로 철용, 근용, 막내 진용까지 사형제였다. 의례와 잔치를 감당할 만한 형편이었다. 이날을 위해 양지머리와 갈비는 팔구십 짝, 달걀은 오륙천 개가 마련···",
+      "author": "고영 음식문화연구자",
+      "summary": "1897년 이태용 부부의 회혼례 사례를 통해 당시 음식문화의 의미와 의례 문화를 조명했다.",
+      "summarySource": "llm"
+    }
+  ],
+  "summarizedAt": "2026-12-07T03:05:47.084Z",
+  "summaryStats": {
+    "llm": 50,
+    "fallback": 0,
+    "model": "claude-haiku-4-5"
+  }
+}
