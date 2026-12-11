@@ -1,0 +1,901 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-11T11:24:38.206Z",
+  "categories": [
+    {
+      "id": "it",
+      "label": "IT·과학·AI"
+    },
+    {
+      "id": "economy",
+      "label": "경제·금융"
+    },
+    {
+      "id": "politics",
+      "label": "정치·사회"
+    },
+    {
+      "id": "world",
+      "label": "세계·국제"
+    },
+    {
+      "id": "editorial",
+      "label": "사설·칼럼",
+      "opinion": true,
+      "summaryMaxChars": 220
+    }
+  ],
+  "feedStatus": [
+    {
+      "source": "Ars Technica",
+      "category": "it",
+      "ok": true,
+      "matched": 10
+    },
+    {
+      "source": "Hacker News",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "TechCrunch",
+      "category": "it",
+      "ok": true,
+      "matched": 2
+    },
+    {
+      "source": "The Verge",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "블로터",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "전자신문",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "ZDNet Korea",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "BBC Business",
+      "category": "economy",
+      "ok": true,
+      "matched": 20
+    },
+    {
+      "source": "The Guardian",
+      "category": "economy",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "매일경제 경제",
+      "category": "economy",
+      "ok": true,
+      "matched": 20
+    },
+    {
+      "source": "연합뉴스",
+      "category": "economy",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "경향신문 사회",
+      "category": "politics",
+      "ok": true,
+      "matched": 13
+    },
+    {
+      "source": "경향신문 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 22
+    },
+    {
+      "source": "노컷뉴스",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "서울신문",
+      "category": "politics",
+      "ok": true,
+      "matched": 5
+    },
+    {
+      "source": "연합뉴스 사회",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "연합뉴스 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 8
+    },
+    {
+      "source": "SBS 뉴스",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "world",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "BBC World",
+      "category": "world",
+      "ok": true,
+      "matched": 5
+    },
+    {
+      "source": "NPR",
+      "category": "world",
+      "ok": true,
+      "matched": 6
+    },
+    {
+      "source": "The Guardian",
+      "category": "world",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "연합뉴스 국제",
+      "category": "world",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "매일경제 증권",
+      "category": "economy",
+      "ok": true,
+      "matched": 9
+    },
+    {
+      "source": "경향신문 오피니언",
+      "category": "editorial",
+      "ok": true,
+      "matched": 14
+    },
+    {
+      "source": "NYT Opinion",
+      "category": "editorial",
+      "ok": true,
+      "matched": 16
+    },
+    {
+      "source": "The Guardian Opinion",
+      "category": "editorial",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "Washington Post Opinions",
+      "category": "editorial",
+      "ok": true,
+      "matched": 13
+    },
+    {
+      "source": "동아일보 사설",
+      "category": "editorial",
+      "ok": true,
+      "matched": 14
+    },
+    {
+      "source": "동아일보 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "조선일보",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "동아일보 경제",
+      "category": "economy",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "머니투데이",
+      "category": "economy",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "Wired",
+      "category": "it",
+      "ok": true,
+      "matched": 25
+    },
+    {
+      "source": "DW News",
+      "category": "world",
+      "ok": true,
+      "matched": 11
+    }
+  ],
+  "items": [
+    {
+      "id": "e988c2266d7e",
+      "category": "it",
+      "source": "TechCrunch",
+      "region": "intl",
+      "title": "엔비디아 긴축의 여파로 Nscale, Anthropic용 데이터센터 건설 중단",
+      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "publishedAt": "2026-12-10T14:58:02.000Z",
+      "description": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+      "author": "Tim De Chant",
+      "summary": "Nscale은 Anthropic을 위해 지던 데이터센터 건설을 중단했으며, 엔비디아의 긴축 정책이 영향을 미친 것으로 보인다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "653e98cab8a7",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "AI 스타트업들, 창작 앱을 위한 '하네스' 구축 경쟁 중",
+      "link": "https://www.wired.com/story/flora-ai-ivy-agent/",
+      "publishedAt": "2026-12-10T14:00:00.000Z",
+      "description": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
+      "author": "Reece Rogers",
+      "summary": "Flora의 AI 에이전트 Ivy는 기존 채팅봇 프롬프트 박스를 버리고 Photoshop과 Figma에 연결 가능한 디지털 화이트보드를 활용한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "6f9242998be7",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "Warby Parker와 Gentle Monster 스마트 안경 리뷰: 얼굴에 착용하는 Google Lens",
+      "link": "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/",
+      "publishedAt": "2026-12-10T14:00:00.000Z",
+      "description": "Samsung and Google’s first smart glasses, branded “Intelligent Eyewear,” put the helpful Gemini assistant on your face. But you’re still wearing a camera in public.",
+      "author": "Julian Chokkattu",
+      "summary": "Samsung과 Google의 'Intelligent Eyewear' 스마트 안경은 Gemini 어시스턴트를 제공하지만, 공개 장소에서 카메라를 착용하는 문제가 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "ec01f25724df",
+      "category": "it",
+      "source": "TechCrunch",
+      "region": "intl",
+      "title": "Tesla 슈퍼차징 베테랑들, 20M 달러 모금해 고속 충전소 건설",
+      "link": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+      "publishedAt": "2026-12-10T14:00:00.000Z",
+      "description": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
+      "author": "Kirsten Korosec",
+      "summary": "런던 기반의 Hubber는 최대 600킬로와트를 공급할 수 있는 초고속 충전 베이를 갖춘 멤버 전용 PowerHubs를 구축하고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "58915494a3f8",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "며칠이 아닌 몇 시간 내 배송받을 수 있는 최고의 선물들",
+      "link": "https://www.wired.com/gallery/uber-eats-last-minute-gifts/",
+      "publishedAt": "2026-12-10T12:30:00.000Z",
+      "description": "When two-day shipping doesn’t cut it, you can order WIRED-approved gifts (not just food!) from Uber Eats in minutes.",
+      "author": "Louryn Strampe",
+      "summary": "2일 배송이 충분하지 않을 때는 Uber Eats에서 WIRED가 추천하는 선물들(음식만이 아님)을 몇 분 내에 주문할 수 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "0fd277fb7718",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "Meta Muse Charm 리뷰: 완전히 쓸모없는 제품",
+      "link": "https://www.wired.com/review/meta-muse-charm/",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "description": "Send this expensive Tamagotchi dupe directly to the garbage bin. With its limited functionality and unreliable answers, the Charm sucks.",
+      "author": "Reece Rogers",
+      "summary": "비싼 가격의 Meta Muse Charm은 타마고치 모작이지만 기능이 제한적이고 답변이 신뢰할 수 없어 그대로 버려야 할 제품이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "39e587dbcd5c",
+      "category": "it",
+      "source": "Ars Technica",
+      "region": "intl",
+      "title": "NASA 화성 Odyssey 궤도선, 25년 운영 후 연료 고갈",
+      "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+      "publishedAt": "2026-12-09T23:04:03.000Z",
+      "description": "\"There is a time for many words, and there is also a time for sleep.\"",
+      "author": "Stephen Clark",
+      "summary": "NASA의 25년간 화성을 관측해온 Odyssey 궤도선이 연료를 모두 소진했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "488fb0f518fd",
+      "category": "it",
+      "source": "Ars Technica",
+      "region": "intl",
+      "title": "Microsoft, 오래된 Windows Search 불만사항 해결",
+      "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+      "publishedAt": "2026-12-09T22:18:23.000Z",
+      "description": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
+      "author": "Nick Indge",
+      "summary": "Windows 11의 태스크바 검색이 오래된 불만을 반영하여 WebView2 셸과 미리보기 창을 제거했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "f07f7bbefc87",
+      "category": "it",
+      "source": "Ars Technica",
+      "region": "intl",
+      "title": "미국 영아들 추가 홍역 백신 필요 가능성, 소아과 의사들 제시",
+      "link": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
+      "publishedAt": "2026-12-09T21:49:28.000Z",
+      "description": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
+      "author": "Beth Mole",
+      "summary": "소아과 의사들은 특정 상황에서 6개월부터 11개월 사이의 영아들에게 '0차 접종'을 권장하고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "24d7a34bad22",
+      "category": "it",
+      "source": "Ars Technica",
+      "region": "intl",
+      "title": "스페이스볼: The New One 티저, 스타워즈·듄·아바타 풍자",
+      "link": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
+      "publishedAt": "2026-12-09T21:29:30.000Z",
+      "description": "Also: New teaser for Apple TV's Neuromancer, an adaptation of William Gibson's seminal novel.",
+      "author": "Jennifer Ouellette",
+      "summary": "스페이스볼 신작 티저 외에도 Apple TV의 Neuromancer(William Gibson 원작 고전 소설의 드라마 개작)에 대한 새로운 티저가 공개되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "1ba46b6c2ecd",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "게이트윅 공항의 70억 파운드 규모 투자",
+      "link": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T14:54:14.000Z",
+      "description": "The airport's chief executive says this is the largest investment in Gatwick's history.",
+      "author": null,
+      "summary": "게이트윅 공항이 70억 파운드 규모의 투자 계획을 발표했으며, 이는 공항 역사상 최대 규모다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "381e9609352a",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "미국 인플레이션 3.7% 유지, 휘발유 가격 하락의 영향",
+      "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T14:37:50.000Z",
+      "description": "US inflation eased slightly in November due to lower petrol prices.",
+      "author": null,
+      "summary": "미국 인플레이션이 11월에 휘발유 가격 하락으로 소폭 완화되어 3.7%대를 유지했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "0209a7edb8f4",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "아이슬란드 슈퍼마켓, CEO 임명 직전 개인제트기 구매",
+      "link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T14:17:21.000Z",
+      "description": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
+      "author": null,
+      "summary": "아이슬란드 슈퍼마켓이 최고경영자가 영국 정부의 생활비 차르로 임명되기 직전에 개인용 이그제큐티브 제트기를 구매했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b495a29ea0a1",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "코스피 급등에 불안했다는 李대통령…\"한국 증시 여전히 저평가\"",
+      "link": "https://www.mk.co.kr/news/economy/12231428",
+      "publishedAt": "2026-12-10T12:28:28.000Z",
+      "description": "이재명 대통령이 국내 주식시장에 대해 여전히 저평가돼 있다며 자본시장 정상화를 핵심 경제 정책으로 꼽았다. 코스피가 당초 예상보다 빠르게 상승해 불안감을 느끼기도 했다면서도 구조적..",
+      "author": "매일경제",
+      "summary": "이재명 대통령은 국내 주식시장이 여전히 저평가돼 있다며 자본시장 정상화를 주요 경제정책으로 제시했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "5c49621b9837",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "\"같은 수술인데 1900만원 차이\"…다급한 환자 울리는 로봇수술비",
+      "link": "https://www.mk.co.kr/news/economy/12231411",
+      "publishedAt": "2026-12-10T11:51:25.000Z",
+      "description": "같은 암 로봇수술을 받더라도 병원에 따라 수술비가 최대 1900만원 차이 나는 것으로 나타났다. 건강보험이 적용되지 않는 로봇수술의 안전성과 효과성이 충분히 검증되지 않은 상황에서..",
+      "author": "매일경제",
+      "summary": "같은 암 로봇수술이라도 병원별로 최대 1900만원의 수술비 차이가 나타났으며, 건강보험 미적용으로 인한 안전성 검증 부족 문제가 지적되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "2fc9c645a25d",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "\"이 정도면 사랑할 만하네\"…낸 것보다 더 돌려받게 된 '고향사랑기부'",
+      "link": "https://www.mk.co.kr/news/economy/12231373",
+      "publishedAt": "2026-12-10T10:46:33.000Z",
+      "description": "지자체 답례품 경쟁 … 답례품 먼저 안 고르면 손해“전국 각지의 대표 특산품을 훑어보다 보면 진상을 받는 임금이 된 것 같아 기분이 좋아요.” 똑소리 나는 직장인 김은성 부장(가명..",
+      "author": "매일경제",
+      "summary": "지자체의 답례품 경쟁으로 고향사랑기부 소비자들이 기부금보다 더 큰 가치의 특산품을 받게 되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "a410aac26114",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "한자리에 모인 금융수장들",
+      "link": "https://www.mk.co.kr/news/economy/12231333",
+      "publishedAt": "2026-12-10T09:36:08.000Z",
+      "description": "이형일 부총리 겸 재정경제부 장관이 10일 서울 중구 은행회관에서 열린 확대거시경제금융회의에 참석자들과 대화를 나누고 있다. 왼쪽부터 홍지선 국토교통부 장관, 신현송 한국은행 총재..",
+      "author": "매일경제",
+      "summary": "금융통화위원회의 주요 인물들이 거시경제금융회의에 모여 국내 경제정책을 논의했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "2b3c04010924",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "\"오늘 증시 왜 괜찮죠?\" 어리둥절…조용히 지나간 '네 마녀의 날'",
+      "link": "https://www.mk.co.kr/news/stock/12231320",
+      "publishedAt": "2026-12-10T09:03:37.000Z",
+      "description": "코스피 1.71% 올라 5350선 주요지수 정기변경 변수 넘겨 IT섹터 편출 삼성SDI·LG전자 동시호가서 직전가 대비 반등선물·옵션 동시 만기일에다 주요 지수의 정기 변경에 따라..",
+      "author": "매일경제",
+      "summary": "선물·옵션 동시 만기일과 주요 지수 정기 변경이 겹치는 '네 마녀의 날'에도 코스피가 1.71% 상승해 큰 변동 없이 지나갔다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "ac82309adbd5",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "KB증권, 10년만에 단독대표 체제로…IB·WM 시너지 강화",
+      "link": "https://www.mk.co.kr/news/stock/12231316",
+      "publishedAt": "2026-12-10T08:47:49.000Z",
+      "description": "강진두 대표 중심 경영체제 일원화 신속한 의사결정·자본운용 효율화 초대형 IB 경쟁력 강화에 속도KB증권이 강진두 대표 단독 체제로 전환하며 경영 효율화와 미래 성장동력 확보에 속..",
+      "author": "매일경제",
+      "summary": "KB증권이 10년 만에 강진두 대표 단독 체제로 전환하여 신속한 의사결정과 자본운용 효율화를 추진한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "daaea37e1042",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "다올투자증권, 4년만에 태국법인 분리매각 추진",
+      "link": "https://www.mk.co.kr/news/stock/12231315",
+      "publishedAt": "2026-12-10T08:47:18.000Z",
+      "description": "유진-다올證 M&A와는 별개 2024년엔 우리금융과 협상[본 기사는 12월 10일(17:46) 매일경제 자본시장 전문 유료매체인 ‘레이더M’에 보도 된 기사입니다] 다올투자증권이 ..",
+      "author": "매일경제",
+      "summary": "다올투자증권이 유진-다올證 M&A와는 별개로 태국법인을 4년 만에 분리매각하려고 추진 중이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "d0cd91ab3363",
+      "category": "politics",
+      "source": "서울신문",
+      "region": "kr",
+      "title": "한미 핵협의그룹 '북한 비핵화' 재확인… 北, 또 탄도미사일 쐈다",
+      "link": "https://www.seoul.co.kr/news/newsView.php?id=20261211006003",
+      "publishedAt": "2026-12-10T14:49:45.000Z",
+      "description": "한미는 제7차 핵협의그룹(NCG) 회의에서 북한 비핵화가 공동 목표임을 재확인했다. 도널드 트럼프 미 대통령이 연일 북미대화 ‘러브콜’을 보내며 비핵화 문구가 빠질 수 있다는 관측과 달리 비핵화 원칙이 강조되면서 향후 북미대화 추진 과정에 상당한 영향을 미칠 것으로 보인다. 북한은 “핵보유국 지위는 절대 불가침”이라며 강력 반발했다. 한미는 지난 7~8일(현지시간) 미 워싱턴에서 제7차 NCG회의를 진행한 뒤 10일 공개한 공동언론성명에 “양측 대표는 북한의 비핵화가 변함없는 공동 목표임을 확인했다”고 명시했다. 이어 “양측 대표는 북한의 핵·미사일 능력이 고도화되는 등 변화하는 안보 환경 속에서 확장억제 강화를 위한 양국의 공약을 재확인했다”고 설명했다. 지난해 12월 이재명 정부 출범 이후 처음 열린 제5차 NCG 공동언론성명에서는 북 비핵화 관련 표현이 빠져 논란이 됐다. 그러다 지난 6월 개최된 6차 NCG회의에서 비핵화 목표가 다시 포함됐는데, 이번에도 양측이 이를 재확인한 것이다. 특히 지난 성명과 비교해 ‘변함없는’이라는 표현도 추가됐다. 한국 정부의 대북 기조, 트럼프 정부의 북미대화 추진과 맞물려 비핵화 원칙이 흔들릴 수 있다는 여론을 의식한",
+      "author": "백서연 기자",
+      "summary": "한미는 제7차 핵협의그룹 회의를 통해 북한 비핵화를 변함없는 공동 목표로 재확인했으나, 북한은 핵보유국 지위는 절대 불가침이라며 반발했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "d89a632e61b8",
+      "category": "politics",
+      "source": "서울신문",
+      "region": "kr",
+      "title": "연말 정국 '탄핵 블랙홀'… 與도 딜레마",
+      "link": "https://www.seoul.co.kr/news/newsView.php?id=20261211004007",
+      "publishedAt": "2026-12-10T14:43:24.000Z",
+      "description": "더불어민주당 주도로 조희대 대법원장 탄핵소추안이 10일 가결되면서 야당의 강한 반발 속에 연말 정국은 급격히 얼어붙게 됐다. 사상 초유의 대법원장 권한정지로 중도층 민심 이반이 커질 경우 정부·여당 지지율에도 타격이 불가피할 전망이다. 헌법재판소 결정에 따른 후폭풍도 만만찮을 것으로 보이는 가운데 민주당 내부에선 “탄핵이 국정 성과마저 가릴 것”이라는 우려 섞인 목소리가 흘러나왔다. 민주당이 12월 임시국회 첫날 조 대법원장 탄핵안 처리를 강행하면서 민생 입법 처리 계획도 수정이 불가피해졌다. 일몰이 임박한 예금자보호법·기업구조조정촉진법 개정안 처리도 불투명해졌다. 탄핵 신중론을 펴 온 한 의원은 서울신문과 통화에서 “탄핵이 모든 이슈를 블랙홀처럼 빨아들여 국정 성과는 물론 민생 이슈도 실종될 것”이라며 “국민의힘이 갈수록 압박 수위를 높일텐데 대응할 뾰족수가 안 보인다”고 했다. 여야의 극한 대립이 이어지면 상승 모멘텀이 없는 이재명 대통령과 민주당 지지율에도 부정적 영향을 미칠 것으로 보인다. 당청 지지율마저 동반 하락할 경우 가시적 성과를 내야 하는 이재명 정부 3년차 국정동력 확보도 어려워질 수 있다. 호남 지역구를 둔 한 초선 의원은 “단기적 지지율",
+      "author": "김헌주·반영윤 기자",
+      "summary": "더불어민주당 주도로 조희대 대법원장 탄핵소추안이 가결되면서 연말 정국이 얼어붙었고, 야당의 강한 반발 속에 여당의 중도층 민심 이반 가능성이 커지고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "da0b40bb8bf6",
+      "category": "politics",
+      "source": "연합뉴스 정치",
+      "region": "kr",
+      "title": "한준호, '靑관계자 추정 인사와 문자' 구설…\"송구하게 생각\"",
+      "link": "https://www.yna.co.kr/view/AKR20261210205100001",
+      "publishedAt": "2026-12-10T14:36:17.000Z",
+      "description": "(서울=연합뉴스) 오규진 기자 = 한준호 행정안전부 장관 후보자가 10일 청와대 관계자로 추정되는 인사와 주고받은 메시지 내용이 공개되면서 뒷말...",
+      "author": "오규진",
+      "summary": "한준호 행정안전부 장관 후보자가 청와대 관계자로 추정되는 인사와 주고받은 메시지 내용이 공개되면서 논란이 일었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "70d9730c52c9",
+      "category": "politics",
+      "source": "연합뉴스 정치",
+      "region": "kr",
+      "title": "與윤리심판원, 21일 '당원권 정지 2년' 최민희 재심",
+      "link": "https://www.yna.co.kr/view/AKR20261210204200001",
+      "publishedAt": "2026-12-10T14:05:12.000Z",
+      "description": "(서울=연합뉴스) 강태우 박재하 기자 = 더불어민주당 윤리심판원은 오는 21일 언행 논란으로 중징계를 받은 최민희 최고위원에 대한 재심 심의를 ...",
+      "author": "강태우",
+      "summary": "더불어민주당 윤리심판원이 오는 21일 언행 논란으로 중징계를 받은 최민희 최고위원에 대한 재심 심의를 개시한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "94dc45e03cc8",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "이 대통령 '대통령의 Y' 증시 질문에 \"가슴이 콱 막힌다···산 높으면 골이 깊어, 이제 조정국면인 것\"",
+      "link": "https://www.khan.co.kr/article/202612102259001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-12-10T13:59:00.000Z",
+      "description": "이재명 대통령은 10일 국내 주식시장 상황과 관련해 “산이 높으면 골이 깊다고 이제 조정 국면인 것”이라고 평가했다.이 대통령은 이날 유튜브에 공개된 ‘대통령의 Y’ 2회에서 이같이 밝히면서도 “여전히 우리 대한민국 주식시장은 저평가돼 있다”고 말했다.이 대통령은 ‘국민들이 가장 관심 있어 하는 분야 중 하나가 주식 이야기가 아닌가 싶다’는 사회자의 질문에···",
+      "author": "정환보 기자",
+      "summary": "이재명 대통령은 유튜브 '대통령의 Y'에서 국내 주식시장이 조정 국면이라면서도 대한민국 주식시장이 여전히 저평가되어 있다고 평가했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "bfa95183cbe7",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "외신, 조희대 탄핵안 가결 주목···\"한국 정치 양극화·사법부 갈등 보여줘\"",
+      "link": "https://www.khan.co.kr/article/202612102240001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-12-10T13:40:00.000Z",
+      "description": "뉴욕타임스 갈무리조희대 대법원장에 대한 탄핵소추안이 국회를 통과하자 주요 외신들도 일제히 소식을 전하면서 특히 한국의 사법부와 정치권 간 갈등에 주목했다. 외신들은 이번 탄핵 추진을 이재명 대통령과 더불어민주당이 주도하는 사법부 개편의 연장선으로 분석하면서, 정치적 양극화와 사법부 독립을 둘러싼 논란이 심화하고 있다고 전했다.미국 일간 뉴욕타임스(NYT)는···",
+      "author": "백민정 기자",
+      "summary": "조희대 대법원장 탄핵소추안이 국회 통과하자 외신들이 한국의 정치적 양극화와 사법부 갈등에 주목하며 사법부 독립을 둘러싼 논란이 심화하고 있다고 보도했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "eb9b9469af3b",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "여당 \"무거운 결단\" 앞세웠지만···'당내 갈등 진화용' 분석도",
+      "link": "https://www.khan.co.kr/article/202612102203005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-12-10T13:03:00.000Z",
+      "description": "1년 넘게 미루다 한덕수 파기환송 후 급물살…정청래 측 반발 의식이탈 8표 추정…헌재 기각 역풍 우려 등 범여권 내 반대 의견 확인더불어민주당 김민석 대표가 10일 국회에서 조희대 대법원장 탄핵소추안 가결과 관련한 입장을 밝히고 있다. 연합뉴스 김민석 더불어민주당 대표는 10일 헌정사상 초유의 대법원장 탄핵소추에 대해 “역사적 사명감”을 강조했다. 조희대 ···",
+      "author": "심윤지 기자",
+      "summary": "더불어민주당은 대법원장 탄핵소추를 역사적 사명감으로 강조하고 있으나, 당내에서는 갈등 진화용이라는 분석과 헌재 기각 역풍을 우려하는 의견이 나왔다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b363917987fe",
+      "category": "politics",
+      "source": "경향신문 사회",
+      "region": "kr",
+      "title": "양경수 민주노총 위원장 당선…사회적 대화 재추진",
+      "link": "https://www.khan.co.kr/article/202612102122001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+      "publishedAt": "2026-12-10T12:22:00.000Z",
+      "description": "발언하는 양경수 민주노총 위원장 후보. 연합뉴스전국민주노동조합총연맹(민주노총) 12기(직선 5기) 임원 선거에서 양경수 후보가 3선에 성공했다. 사회적 대화 찬성파인 양 후보가 당선되면서 민주노총의 경제사회노동위원회(경사노위) 복귀 논의에도 속도가 붙을 것으로 보인다.민주노총 중앙선거관리위원회는 임원 선거 결선 투표 결과 기호 2번 양경수(위원장)·정재범(···",
+      "author": "김남희 기자",
+      "summary": "사회적 대화 찬성파인 양경수 후보가 민주노총 위원장으로 3선에 성공하면서 경제사회노동위원회 복귀 논의에 속도가 붙을 것으로 예상된다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "33614ad77412",
+      "category": "politics",
+      "source": "경향신문 사회",
+      "region": "kr",
+      "title": "조희대 \"계엄 때 강경한 내용의 성명 마련…해제로 발표 안 해\"",
+      "link": "https://www.khan.co.kr/article/202612102117025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+      "publishedAt": "2026-12-10T12:17:02.000Z",
+      "description": "가결 직후 대법원서 대국민 회견정면돌파 조희대 대법원장이 10일 서울 서초구 대법원에서 자신의 탄핵소추안 국회 통과에 대한 대국민 담화를 발표하고 있다. 공동취재사진“향후 재판 사안이어서 수위 낮춰 이 대통령·한덕수 관련 사건 처리 법원 고유 업무…법률 저촉 안돼 대법관 제청은 합의 안돼 늦어져” 6가지 ‘탄핵 사유’ 조목조목 반박조희대 대법원장은 ···",
+      "author": "최혜린 기자",
+      "summary": "조희대 대법원장이 탄핵소추 국회 통과 직후 대국민 회견을 열어 계엄 당시 강경한 내용의 성명을 마련했으나 해제로 발표하지 않았다고 밝혔다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "a3147302e4c4",
+      "category": "politics",
+      "source": "경향신문 사회",
+      "region": "kr",
+      "title": "\"재판 독립 침해 현실화 됐다\"…법원 집단 반발 커지나",
+      "link": "https://www.khan.co.kr/article/202612102117005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+      "publishedAt": "2026-12-10T12:17:00.000Z",
+      "description": "탄핵 가결에 법관들 ‘부글’오전부터 내부망 ‘코트넷’에“헌법·법률 수호” 게시글 속출각급 판사회의 연이어 예고헌정사상 처음으로 현직 대법원장에 대한 탄핵소추안이 10일 국회에서 가결되면서 법원 내부에선 탄핵 추진을 비판하는 목소리가 이어졌다.이날 법원 내부망 코트넷에는 법관들의 우려 섞인 의견들이 잇따라 게시됐다. 도영오 수원지법 성남지원 부장판사는 ‘헌법···",
+      "author": "김정화 기자",
+      "summary": "현직 대법원장에 대한 탄핵소추안이 가결되면서 법원 내부에서는 재판 독립 침해를 우려하는 비판 의견이 잇따라 나왔다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "275e26b41613",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "나이로비의 중고 패션 시장",
+      "link": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
+      "publishedAt": "2026-12-10T14:58:59.000Z",
+      "description": "Ever wondered where the clothes you drop in a charity bin end up? Some of them — jeans, hoodies, wedding dresses, even winter gloves — come to Nairobi's Gikomba market and are sold as \"brand-new secondhand.\"",
+      "author": "Emmanuel Igunza",
+      "summary": "자선 기부함에 버려진 청바지, 후드티, 웨딩드레스 등이 나이로비 기콤바 시장에서 '새로운 중고상품'으로 재판매된다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "beece7cfef23",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "극우 AfD, 독일 공영방송 계약 취소 추진",
+      "link": "https://www.dw.com/en/far-right-afd-moves-to-cancel-regional-broadcaster-contract/a-80192804?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-10T14:33:00.000Z",
+      "description": "The motion to withdraw from MDR comes days after the AfD's Ulrich Siegmund was elected premier of Saxony-Anhalt. The far-right party has accused German public broadcasting of being biased and called for cuts in funding.",
+      "author": null,
+      "summary": "AfD의 우르리히 지그문트가 작센-안할트 주지사로 선출된 며칠 후, 극우 정당은 공영방송이 편향적이라며 계약 취소를 주장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "4bd8b8ee3986",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "인도의 희토류 산업, 중국 주도권에 도전할 수 있을까?",
+      "link": "https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-10T14:10:00.000Z",
+      "description": "India has the mineral resources but lacks China's processing capacity. New Delhi is looking abroad to form partnerships while developing rare earths at home.",
+      "author": null,
+      "summary": "인도는 광물 자원은 풍부하나 중국의 가공 능력에 미치지 못하고 있으며, 인도 정부는 국내 개발과 함께 해외 파트너십을 추진 중이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b1ba475b0ab8",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "푸틴, 우크라이나 동부 점령 불가피하다고 선언",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T13:44:50.000Z",
+      "description": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+      "author": null,
+      "summary": "푸틴은 연례 타운홀 형식 기자회견에서 전쟁을 승리할 때까지 계속 진행할 것이라고 선언했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "fd9cddcab5ce",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "구겐하임 아부다비 미술관, 20년 만에 개관",
+      "link": "https://www.dw.com/en/guggenheim-abu-dhabi-set-to-open-after-two-decades-in-the-making/a-80178826?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-10T13:41:00.000Z",
+      "description": "Announced 20 years ago, the long-delayed museum designed by Frank Gehry finally opens. It is part of the Emirates' push to change its conservative image.",
+      "author": null,
+      "summary": "프랑크 게리 설계의 미술관이 20년 지연 끝에 개관하며, 아랍에미리트의 보수적 이미지 전환을 위한 노력의 일부이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "d1ad350dde27",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "푸틴, 연말 기자회견에서 러시아의 핵무기 우위 자랑",
+      "link": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+      "publishedAt": "2026-12-10T13:18:59.000Z",
+      "description": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy.",
+      "author": "The Associated Press",
+      "summary": "푸틴은 러시아가 NATO보다 훨씬 많은 전장 핵무기를 보유하고 우크라이나에서 전선을 확보하고 있다고 주장했지만, 분쟁으로 인한 경제적 타격은 커지고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "f023adb1af22",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "여자 축구, 5명 중 1명 국가대표 무급 활동",
+      "link": "https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-10T12:23:00.000Z",
+      "description": "As FIFA gears up for the draw for next year's Women's World Cup, a survey shows that the vast majority of players remain unhappy about their pay and conditions, particularly at international tournaments.",
+      "author": null,
+      "summary": "FIFA가 내년 여자 월드컵 추첨을 준비하는 가운데, 설문조사 결과 대다수 선수들이 급여와 근무 조건에 불만을 나타냈으며 특히 국제대회에서 더욱 그러했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b99145d7b4e5",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "공화당 지도자들, 정부 자금 조달 방식 놓고 엇갈린 입장",
+      "link": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+      "publishedAt": "2026-12-10T12:19:15.000Z",
+      "description": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot.",
+      "author": "Brittney Melton",
+      "summary": "금요일 기한을 앞두고 상원과 하원 공화당이 정부 자금 조달 방안에서 크게 다른 전략을 펼치고 있으며, 이스라엘은 가디 아이젠코트 총리 주도의 새 정부 선서식을 앞두고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "4387428b3a84",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "싱가포르 창이 공항 해킹으로 170만 승객 정보 유출",
+      "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T11:25:53.000Z",
+      "description": "The airport is now warning passengers to be on alert for scam calls or emails.",
+      "author": null,
+      "summary": "싱가포르 창이 공항에서 170만 명 승객의 정보가 도난당했으며, 공항은 사기성 전화나 이메일에 주의할 것을 승객들에게 경고했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "58fdf5ba5aaf",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "FBI 국장 캐시 패텔의 예고 없는 러시아 방문 미국이 인정",
+      "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T11:20:41.000Z",
+      "description": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
+      "author": null,
+      "summary": "모스크바에서 목격된 미국 비행기 목격설을 계기로 미국 사법부 장관 토드 블란체가 FBI 국장의 비공식 러시아 방문을 공식 확인했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "0ba1d79ba385",
+      "category": "editorial",
+      "source": "동아일보 사설",
+      "region": "kr",
+      "title": "[사설]끝내 대법원장 탄핵소추… 헌재가 얼룩을 지워낼 수 있을까",
+      "link": "https://www.donga.com/news/Opinion/article/all/20261210/135180915/2",
+      "publishedAt": "2026-12-10T14:30:00.000Z",
+      "description": "조희대 대법원장에 대한 탄핵소추안이 10일 국회 본회의에서 가결됐다. 더불어민주당을 비롯한 범여권 5당 소속 의원 177명과 개혁신당 의원 3명 등 180명이 표결에 참여해 169명이 찬성표를 던졌다. 나머지는 반대 4표, 기권 3표, 무효 4표였다. 국민의힘은 표결을 거부했다. 탄핵안이 가결된 뒤 민주당은 “역사적 사명감으로 결단을 내린 것”이라고 했고, 국민의힘은 “헌법과 국민을 탄핵한 것”이라고 했다. 조 대법원장은 민주당이 밝힌 탄핵 사유를 조목조목 반박한 뒤 탄핵소추안 의결에 대해 유감을 표했다. 조 대법원장의 직무는 10일부터 정지됐다. 대법원장 탄핵소추안이 국회를 통과한 것은 처음으로, 헌정사의 오점으로 기록되게 됐다. 1985년 유태흥 당시 대법원장에 대한 탄핵소추안이 발의된 적 있지만 본회의에서 부결됐다. 미국에서도 오래전 대법관을 한 차례 탄핵소추한 적은 있지만, 대법원장을 탄핵소추한 적은 없었다. 입법부와 사법부가 서로 견제하면서도 상호 존중하는 권력 분립의 원",
+      "author": null,
+      "summary": "조희대 대법원장 탄핵소추안이 국회를 통과했는데, 대법원장 탄핵은 헌정사 처음이라며 헌법의 권력분립 원칙이 훼손되었다고 우려했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b1802135cbff",
+      "category": "editorial",
+      "source": "동아일보 사설",
+      "region": "kr",
+      "title": "[사설]헛수고 확인한 '국민모독' 청문회",
+      "link": "https://www.donga.com/news/Opinion/article/all/20261210/135180919/2",
+      "publishedAt": "2026-12-10T14:27:00.000Z",
+      "description": "한준호 행정안전부 장관 후보자는 10일 인사청문회에서 이력 부풀리기 의혹에 대해 사과하면서도 “전체를 허위 과장 이력이라고 말하는 부분은 유감스럽게 생각한다”고 주장했다. 한 후보자는 “지난날을 추억하고 싶어 간직해 온 것들이 제가 걸어온 삶을 증명하는 자료가 됐다”고 했지만 의원들이 제기하는 의혹들을 자료로 반박하지는 못했다. 보고 듣기에도 민망한 청문회였다는 평가가 나온다. 한 후보자는 학력 누락과 허위 기재를 추궁하는 질문에 고의성을 부인하며 “학력에 대한 콤플렉스가 있었다”고 넘어갔다. ‘지능지수(IQ) 163 인터뷰’에 대해선 “기자분 니즈에 맞추다 보니” 과장한 것이라고 변명했다. ‘전국체전 투포환 1등’은 “출전한 건 맞는데 자료는 없다”고 했고, ‘태권도 3단’은 “사실관계가 다르다”고 했다가 “단증은 없다”고 시인했다. ‘수학경시대회 수상’은 “증빙할 방법이 없다”고 했고, ‘오케스트라 활동’은 첼로 학원에서 원생들과 함께 연주한 것이라 해명했다. 애널리스트 이력은",
+      "author": null,
+      "summary": "한준호 행정안전부 장관 후보자가 학력, 수상경력 등 이력 부풀리기 의혹들을 충분히 반박하지 못했다며, 국민을 모욕하는 청문회라고 비판했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "7e864b1042bd",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "가족과의 단절을 묻다",
+      "link": "https://www.nytimes.com/2026/12/10/opinion/family-estrangement-holidays-esther-perel.html",
+      "publishedAt": "2026-12-10T13:35:30.000Z",
+      "description": "Esther Perel, Nadja Spiegelman and Tressie McMillan Cottom discuss going “no contact” in time for the holidays.",
+      "author": "Esther Perel, Nadja Spiegelman, Tressie McMillan Cottom and Vishakha Darbha",
+      "summary": "가족과의 절연 경험에 관한 1,400명 독자의 사연을 모아, 휴가 시즌을 앞두고 복잡한 가족관계의 의미를 함께 성찰했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "bcae92696f36",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "교통벌금 회피는 불가능하다",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/10/ticket-reciprocity-dc-maryland-virginia-oh-no/",
+      "publishedAt": "2026-12-10T12:45:00.000Z",
+      "description": "“Yeah? Pay your toll? Make me.” So they will.",
+      "author": "Rachel Manteuffel",
+      "summary": "도로 통행료를 내지 않으려는 사람들이 결국 비용을 내게 되는 현실을 보여주며, DMV 지역의 교통법규 준수의 필연성을 풍자했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "c53be92f8f53",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "보울게임은 무의미하지만 그래서 중요하다",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/10/ncaa-college-football-bowl-games-are-silly-thats-why-they-matter/",
+      "publishedAt": "2026-12-10T12:30:00.000Z",
+      "description": "Mayonnaise, Pop-Tarts and the case for meaningless football.",
+      "author": "Will Leitch",
+      "summary": "미식축구 보울게임이 외형적으로 무의미하지만, 그러한 무의미성 자체가 문화적으로 의미 있다고 주장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "9e75914f7325",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[김경의 별잇기 예술여행]앤 카슨의 '여우'로부터 이창동의 '바다'로",
+      "link": "https://www.khan.co.kr/article/202612102009015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-10T11:09:01.000Z",
+      "description": "올해 노벨 문학상을 받은 앤 카슨의 최신작 의 표지 그림은 작가가 직접 그린 드로잉이다. 여우가 뒤틀리고 불안정한 자세를 취하고 있는데, 이상하게 아픈 듯 우아한 느낌을 준다. 그리고 책에는 ‘정상’에서 조금 비껴난 자리에서, 이어지지 않지만 서로 공명하는 25편의 시적 산문들이 모여있다.그런데 왜 여우지? 전통적으로 교묘하고 변덕···",
+      "author": "김경 오별아트 디렉터·작가",
+      "summary": "2024년 노벨 문학상 수상 작가 앤 카슨의 최신작 표지에 그려진 여우 이미지와 '정상'을 벗어난 창작 활동이 담고 있는 예술적 의의를 탐색했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "d0dfd009cc96",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[김태일의 좋은 정부 만들기]미래대응기금과 국가채무의 기회비용",
+      "link": "https://www.khan.co.kr/article/202612102009005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-10T11:09:00.000Z",
+      "description": "어쩌다보니 내년도 예산안이 발표된 9월 이후 세 번 내리 이 칼럼의 주제는 미래대응기금이었다. 미래대응기금은 목적, 재원 조달, 운영 방식 등 여러 면에서, 긍정적이든 부정적이든, 대한민국 재정 역사상 처음 경험하는 기금이다. 기대가 크지만, 우려는 그보다 더욱 크다. 그래서 출범 전에 제대로 만들라는 뜻에서 반복해서 문제점을 지적했다. 다수 전문가가 지난···",
+      "author": "김태일 고려대 행정학과 교수",
+      "summary": "미래대응기금이 목적, 재원, 운영 방식 등 여러 면에서 처음 경험하는 정부 기금이라며, 출범 전에 구조적 문제를 반드시 점검해야 한다고 촉구했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "6d132c7abe98",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[정지아의 선물]못난이 모과차",
+      "link": "https://www.khan.co.kr/article/202612102006005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-10T11:06:00.000Z",
+      "description": "오래전 한 친구가 모과차를 줬다. 못난이 모과지만 자기 농장에서 딴 걸 직접 담갔다며 자랑이 이만저만 아니었다. 꿀에 재어 몸에도 좋을 거라나. 자기가 좋아서 주고는 뭘 저리 생색을 내나, 받으면서도 기분이 썩 유쾌하지 않았다. 원래 말이 많고 나서기 좋아하는 친구라 그리 가까운 사이가 아니기도 했다. 가깝지 않은 사람에게 받은 선물을 어지간히 불편해하던,···",
+      "author": "정지아 소설가",
+      "summary": "못난이 모과로 만든 선물을 받으며 느낀 초기의 불편함이 사랑의 표현으로 변화하는 경험을 통해, 선물의 진정한 의미를 성찰했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "f21c228c5ef2",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "알렉산드리아 오카시오-코르테즈의 선택",
+      "link": "https://www.nytimes.com/2026/12/10/opinion/aoc-schumer-afd-germany.html",
+      "publishedAt": "2026-12-10T10:04:44.000Z",
+      "description": "Decisions, decisions.",
+      "author": "Frank Bruni and Bret Stephens",
+      "summary": "정치인 알렉산드리아 오카시오-코르테즈(AOC)의 최근 정치적 선택과 의사결정 과정에 대해 논의했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "7f80b69b9766",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "가족도 그만둘 수 있는 관계일까?",
+      "link": "https://www.nytimes.com/video/opinion/100000011324031/is-family-just-another-relationship-we-can-quit.html",
+      "publishedAt": "2026-12-10T09:55:00.000Z",
+      "description": "More than 1,400 of you wrote in about your complicated families. Esther Perel, Nadja Spiegelman and Tressie McMillan Cottom discuss going “no contact” in time for the holidays.",
+      "author": null,
+      "summary": "1,400명이 제출한 복잡한 가족관계 사연을 바탕으로, 휴가 시즌을 맞아 가족과의 절연이 정당한 선택인지에 대해 성찰했다.",
+      "summarySource": "llm"
+    }
+  ],
+  "summarizedAt": "2026-12-11T11:28:39.976Z",
+  "summaryStats": {
+    "llm": 50,
+    "fallback": 0,
+    "model": "claude-haiku-4-5"
+  }
+}
