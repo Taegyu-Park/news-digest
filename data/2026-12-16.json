@@ -1,0 +1,901 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-17T02:03:36.057Z",
+  "categories": [
+    {
+      "id": "it",
+      "label": "IT·과학·AI"
+    },
+    {
+      "id": "economy",
+      "label": "경제·금융"
+    },
+    {
+      "id": "politics",
+      "label": "정치·사회"
+    },
+    {
+      "id": "world",
+      "label": "세계·국제"
+    },
+    {
+      "id": "editorial",
+      "label": "사설·칼럼",
+      "opinion": true,
+      "summaryMaxChars": 220
+    }
+  ],
+  "feedStatus": [
+    {
+      "source": "Ars Technica",
+      "category": "it",
+      "ok": true,
+      "matched": 9
+    },
+    {
+      "source": "Hacker News",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "TechCrunch",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "The Verge",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "블로터",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "전자신문",
+      "category": "it",
+      "ok": true,
+      "matched": 9
+    },
+    {
+      "source": "ZDNet Korea",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "BBC Business",
+      "category": "economy",
+      "ok": true,
+      "matched": 15
+    },
+    {
+      "source": "The Guardian",
+      "category": "economy",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "매일경제 경제",
+      "category": "economy",
+      "ok": true,
+      "matched": 36
+    },
+    {
+      "source": "연합뉴스",
+      "category": "economy",
+      "ok": true,
+      "matched": 27
+    },
+    {
+      "source": "경향신문 사회",
+      "category": "politics",
+      "ok": true,
+      "matched": 34
+    },
+    {
+      "source": "경향신문 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 30
+    },
+    {
+      "source": "노컷뉴스",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "서울신문",
+      "category": "politics",
+      "ok": true,
+      "matched": 9
+    },
+    {
+      "source": "연합뉴스 사회",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "연합뉴스 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 72
+    },
+    {
+      "source": "SBS 뉴스",
+      "category": "politics",
+      "ok": true,
+      "matched": 3
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "world",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "BBC World",
+      "category": "world",
+      "ok": true,
+      "matched": 12
+    },
+    {
+      "source": "NPR",
+      "category": "world",
+      "ok": true,
+      "matched": 5
+    },
+    {
+      "source": "The Guardian",
+      "category": "world",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "연합뉴스 국제",
+      "category": "world",
+      "ok": true,
+      "matched": 22
+    },
+    {
+      "source": "매일경제 증권",
+      "category": "economy",
+      "ok": true,
+      "matched": 30
+    },
+    {
+      "source": "경향신문 오피니언",
+      "category": "editorial",
+      "ok": true,
+      "matched": 15
+    },
+    {
+      "source": "NYT Opinion",
+      "category": "editorial",
+      "ok": true,
+      "matched": 12
+    },
+    {
+      "source": "The Guardian Opinion",
+      "category": "editorial",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "Washington Post Opinions",
+      "category": "editorial",
+      "ok": true,
+      "matched": 13
+    },
+    {
+      "source": "동아일보 사설",
+      "category": "editorial",
+      "ok": true,
+      "matched": 13
+    },
+    {
+      "source": "동아일보 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 21
+    },
+    {
+      "source": "조선일보",
+      "category": "politics",
+      "ok": true,
+      "matched": 6
+    },
+    {
+      "source": "동아일보 경제",
+      "category": "economy",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "머니투데이",
+      "category": "economy",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "Wired",
+      "category": "it",
+      "ok": true,
+      "matched": 30
+    },
+    {
+      "source": "DW News",
+      "category": "world",
+      "ok": true,
+      "matched": 13
+    }
+  ],
+  "items": [
+    {
+      "id": "af7e9de724f6",
+      "category": "it",
+      "source": "Ars Technica",
+      "region": "intl",
+      "title": "우주탐사 전문 스타트업, 군사용 우주산업 열풍 속 수익성 추구",
+      "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+      "publishedAt": "2026-12-16T14:43:16.000Z",
+      "description": "Can one build a profitable space company whose primary purpose is space exploration?",
+      "author": "Eric Berger",
+      "summary": "대다수 우주 기업이 군사용 사업으로 전환하는 흐름 속에서 순수 우주탐사를 주목적으로 삼는 스타트업이 수익성을 갖춘 비즈니스 모델을 구성할 수 있는지가 관건이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "46e10fc029ed",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "희귀질환 치료비 보험 적용 투쟁, 트럼프 행정부에서 힘을 얻다",
+      "link": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/",
+      "publishedAt": "2026-12-16T13:57:42.000Z",
+      "description": "Families pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and in the Trump administration. But the help only goes so far.",
+      "author": "Bram Sable-Smith, KFF Health News",
+      "summary": "진단이 어려운 희귀질환의 보험 적용을 위해 싸우는 가족들이 트럼프 행정부와 각 주의회에서 지지를 받고 있으나 실질적 지원은 제한적인 상황이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "2f0671697510",
+      "category": "it",
+      "source": "전자신문",
+      "region": "kr",
+      "title": "파쇄기에 넣은 문서 4건…'신형 GPT'가 20분 만에 복원",
+      "link": "https://www.etnews.com/20261216000222",
+      "publishedAt": "2026-12-16T13:30:00.000Z",
+      "description": "챗GPT에 탑재된 인공지능(AI) 모델이 수백 조각으로 파쇄된 문서를 단 20분 만에 복원해 화제입니다. 지난 15일(현지시간) 오픈AI 로봇팀 출신인 미국 스탠퍼드대생 타이스 시모니언은 엑스(X)에 관련 실험 영상을 공개했습니다. 시모니언은 종이를 가로세로로 잘게 자르는 교차 절단식 파쇄기에 문서 4건을 넣었습니다. 실험에 사용된 파쇄기는 보안 등급 P-4로 A4 용지 한 장을 약 400조각으로 자르는 수준입니다. 이후 종잇조각을 펼쳐 놓고",
+      "author": "이창민",
+      "summary": "최신 ChatGPT 모델이 P-4 등급 파쇄기로 400조각 이상 세운 문서를 20분 내에 완전히 복원해내 AI의 이미지 인식 능력이 대폭 향상됐음을 입증했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "cae0bbd1e356",
+      "category": "it",
+      "source": "Ars Technica",
+      "region": "intl",
+      "title": "Airbnb와 싸운 남성, ChatGPT 사용이 화근이 되다",
+      "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "publishedAt": "2026-12-16T12:15:53.000Z",
+      "description": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+      "author": "Cyrus Farivar",
+      "summary": "Airbnb와의 분쟁에서 ChatGPT의 도움을 받은 캔자스의 한 남성이 AI 사용 자체로 인한 법적 제재 위험에 직면했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "79883c5c8e19",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "제네바, 1년 연구로 약학용 코카인 담배 공급 시작",
+      "link": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "description": "The Swiss city will allow people to use e-cigarettes containing pharmaceutical-grade cocaine under supervision as part of a yearlong study.",
+      "author": "Mattha Busby",
+      "summary": "스위스 제네바시가 중독자들을 대상으로 의료감시 아래 의약품 등급의 코카인을 담은 전자담배 사용을 1년간 시범 운영한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "aefcec1b9081",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "메타의 대규모 데이터센터 프로젝트, 순탄치 않은 출발",
+      "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+      "publishedAt": "2026-12-16T11:45:00.000Z",
+      "description": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.",
+      "author": "Paresh Dave",
+      "summary": "내부 문서에 따르면 메타가 2026년 컴퓨팅 용량 목표를 미달할 가능성이 있으며, 아마존 출신 경영진 대량 영입으로 직원 불안이 가중되고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "6dcb9b057645",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "최고의 디지털 노트북 도구 비교 평가",
+      "link": "https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/",
+      "publishedAt": "2026-12-16T11:33:00.000Z",
+      "description": "These nifty tools combine the ease of jotting notes by hand with the power of saving them digitally.",
+      "author": "Nena Farrell",
+      "summary": "손글씨 필기의 편의성과 디지털 저장의 강력함을 결합한 각종 디지털 노트북 도구들을 실제 테스트하여 추천했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "d492b5e9abd3",
+      "category": "it",
+      "source": "전자신문",
+      "region": "kr",
+      "title": "청담르엘 배달 갈등에 배민도 나섰다…관리사무소에 협조 요청",
+      "link": "https://www.etnews.com/20261216000427",
+      "publishedAt": "2026-12-16T09:01:04.000Z",
+      "description": "서울 강남구 청담르엘아파트의 배달 오토바이 출입 제한을 둘러싼 갈등이 격화하자 배달의민족(배민)도 사태 해결에 나섰다. 업계에선 플랫폼의 대응만으로는 한계가 있어 입주민과 라이더, 정부가 함께 상생안을 마련하는 게 중요하다고 보고 있다. 16일 업계에 따르면 배민 물류 서비스를 전담하는 우아한청년들은 이날 청담르엘아파트 관리사무소에 배달 환경 개선을 위한 협조를 요청했다. 한 배달 라이더가 출입 제한에 항의하며 해당 아파트 앞에서 분신을 시도한",
+      "author": "현대인",
+      "summary": "강남 청담르엘아파트의 배달 출입 제한 갈등이 심화되자, 배민의 물류 자회사가 관리사무소에 개선 협조를 요청했으며 업계는 입주민·라이더·정부의 함께 상생안이 필요하다고 지적했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "3e3f2e014c0d",
+      "category": "it",
+      "source": "전자신문",
+      "region": "kr",
+      "title": "'3배 수익률' 1등 ETF만 믿었는데…1억 넣은 개미들은 반토막 났다",
+      "link": "https://www.etnews.com/20261216000421",
+      "publishedAt": "2026-12-16T08:40:30.000Z",
+      "description": "올해 상반기 국내 상장지수펀드(ETF) 시장에서 가장 높은 성적을 거뒀던 상품에 6개월 전 1억원을 투자했다면 현재 남은 돈은 5000만원에도 못 미치는 것으로 나타났다. ETF가 여러 종목에 투자하는 방식으로 위험을 분산할 수 있다는 인식이 강하지만, 특정 업종이나 테마에 집중된 상품은 개별 주식과 마찬가지로 큰 폭의 손실을 입을 수 있다는 점이 드러났다. 16일 한국거래소에 따르면 레버리지·인버스형을 제외한 국내 ETF 중 올해 상반기(1~",
+      "author": "이원지",
+      "summary": "올해 상반기 최고 수익률 ETF에 1억원을 투자한 개인투자자들이 현재 반 이상의 손실을 입은 것으로 나타났으며, 특정 업종 집중 상품은 개별 주식만큼 위험할 수 있음이 드러났다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "33bebbd34f65",
+      "category": "it",
+      "source": "Ars Technica",
+      "region": "intl",
+      "title": "FDA, 미검증 다중암 혈액검사 승인…전문가 우려",
+      "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+      "publishedAt": "2026-12-15T23:33:33.000Z",
+      "description": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
+      "author": "Beth Mole",
+      "summary": "미국 FDA가 여러 암을 진단하는 800달러짜리 혈액검사를 승인했으나, 전문가들은 거짓 양성 위험으로 인한 불필요한 공포와 거짓 음성으로 인한 치명적 결과를 우려하고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "232398099b8c",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "트래블로지, 노숙자 숙박 거부 비판",
+      "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T14:12:01.000Z",
+      "description": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
+      "author": null,
+      "summary": "예산 호텔 체인 트래블로지가 복합적인 필요를 가진 노숙자들이 호텔 환경에 적합하지 않다는 이유로 숙박 예약을 거부하기로 결정했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "0fc6912ff7f8",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "올해의 푹신한 장난감, 크리스마스 판매 붐 기대",
+      "link": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T12:59:23.000Z",
+      "description": "Rising household bills have put more pressure on the cost of living, so are shoppers in Northern Ireland spending less?",
+      "author": null,
+      "summary": "가정 에너지 비용 상승으로 생활비 부담이 가중되는 상황에서 북아일랜드 소비자들의 지출 감소 추세를 살펴보는 내용이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "34b25bb1880f",
+      "category": "economy",
+      "source": "연합뉴스",
+      "region": "kr",
+      "title": "금양그린파워 \"강동그린에너지 주식 108억원에 취득\"",
+      "link": "https://www.yna.co.kr/view/AKR20261216170500008",
+      "publishedAt": "2026-12-16T12:00:28.000Z",
+      "description": "(서울=연합뉴스) 코스닥 상장사 금양그린파워[282720]는 수소연료전지 관련 사업 업체 강동그린에너지의 주식 16만주를 108억원에 취득한다고...",
+      "author": "증권부",
+      "summary": "코스닥 상장사 금양그린파워가 수소연료전지 관련 사업 업체 강동그린에너지의 주식을 108억원에 취득했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "4a512865316c",
+      "category": "economy",
+      "source": "연합뉴스",
+      "region": "kr",
+      "title": "HD현대마린솔루션 \"싱가포르 주식 3천379억원에 추가취득\"",
+      "link": "https://www.yna.co.kr/view/AKR20261216169100008",
+      "publishedAt": "2026-12-16T12:00:02.000Z",
+      "description": "(서울=연합뉴스) 코스피 상장사 HD현대마린솔루션[443060]은 싱가포르의 투자 및 지주회사 관련 사업 자회사(HD Hyundai Marine...",
+      "author": "증권부",
+      "summary": "코스피 상장사 HD현대마린솔루션이 싱가포르의 투자 및 지주회사 자회사 주식을 3천379억원에 추가 취득했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "4e71d04ef551",
+      "category": "economy",
+      "source": "연합뉴스",
+      "region": "kr",
+      "title": "박홍근 \"당 분열 매우 우려…국민 삶 개선 관점서 평가 받아야\"",
+      "link": "https://www.yna.co.kr/view/AKR20261216183900002",
+      "publishedAt": "2026-12-16T11:51:16.000Z",
+      "description": "(세종=연합뉴스) 안채원 기자 = 박홍근 기획예산처 장관은 16일 최근 더불어민주당 내부 갈등 상황과 관련해 \"문재인 대통령도 노무현 대통령도,...",
+      "author": "안채원",
+      "summary": "박홍근 기획예산처 장관이 더불어민주당의 내부 갈등을 우려하며 정당의 평가는 국민 삶 개선 관점에서 이루어져야 한다고 밝혔다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "8d2e2cff71f4",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "\"북한도 아닌데, 고향 못갑니다\"…시군구 56% 인구소멸위험",
+      "link": "https://www.mk.co.kr/news/economy/12235993",
+      "publishedAt": "2026-12-16T10:46:16.000Z",
+      "description": "산업연, K-지방소멸지수 발표 15년간 소멸위험 탈출 2곳뿐전국 시군구 절반 이상이 지방소멸 위험에 처한 것으로 나타났다. 15년 전 소멸위험 지역으로 분류됐던 75곳 가운데 위기..",
+      "author": "매일경제",
+      "summary": "한국산업연구원이 발표한 K-지방소멸지수에 따르면 전국 시군구의 56%가 인구소멸 위험에 처했으며 15년 전 위험 지역 75곳 중 2곳만 탈출했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "83f73744cf4d",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "\"200만닉스 와도 본전 택도 없습니다\"…레버리지 개미 '전원손실'",
+      "link": "https://www.mk.co.kr/news/stock/12235953",
+      "publishedAt": "2026-12-16T09:00:13.000Z",
+      "description": "NH투자·토스증권 투자자 수익률 분석 가격 2만원대서 5천원대 최근 6개월새 80% 떨어져 변동장에 ‘음의 복리’ 커져 주가 대비 낙폭 2배 넘어 거래량 줄며 괴리율 확대삼성전자와..",
+      "author": "매일경제",
+      "summary": "개미투자자들이 레버리지 상품에 투자한 삼성전자 등이 6개월간 80% 하락하면서 200만 원 투자도 본전을 못 찾는 사태가 발생했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "feb5f878ff6f",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "하이닉스 자사주 매입 약발 끝…18일 日 금리인상도 추가 악재 [머니닥터 시장진단]",
+      "link": "https://www.mk.co.kr/news/stock/12235951",
+      "publishedAt": "2026-12-16T08:59:19.000Z",
+      "description": "최재원의 마켓워치코스피가 15일 이달 들어 처음으로 장중 5000선 아래로 하락했다. 인공지능(AI) 산업의 자금 조달 우려와 경기 침체 가능성이 맞물린 상황에서 SK하이닉스의 자..",
+      "author": "매일경제",
+      "summary": "코스피가 이달 처음 5000선 아래로 내려앉았으며 인공지능 산업의 자금 조달 우려와 경기 침체 가능성이 맞물린 상황에서 하이닉스의 자사주 매입 효과가 약화되고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "9377110dca22",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "돈 주고도 석유 못 사는 날 온다…日 40%·韓 10% 이 숫자가 위험한 이유 [딥 머니 토크]",
+      "link": "https://www.mk.co.kr/news/economy/12235944",
+      "publishedAt": "2026-12-16T08:52:48.000Z",
+      "description": "‘석유 없는 지구’ 저자 양수영 전 한국석유공사 대표 인터뷰“유전에서 석유를 뽑아 올리는 건 지구상에서 가장 위험한 일이다. 우리가 좋아서 하는 게 아니라, 달리 방법이 없어서 하..",
+      "author": "매일경제",
+      "summary": "양수영 전 한국석유공사 대표가 인터뷰에서 석유 채굴이 지구상 가장 위험한 작업이며 대체 방법이 없어서 계속되고 있다고 설명했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "bbb8d6e13a52",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "\"한은 지방이전땐 국가 대외신인도 악영향\"",
+      "link": "https://www.mk.co.kr/news/economy/12235917",
+      "publishedAt": "2026-12-16T08:40:25.000Z",
+      "description": "신현송 한국은행 총재가 한은 본점이 지방으로 이전하면 중앙은행 제도의 신뢰가 훼손되고, 대외신인도에 부정적 영향을 미칠 수 있다는 의견을 밝혔다. 정부의 2차 공공기관 이전 발표를..",
+      "author": "매일경제",
+      "summary": "신현송 한국은행 총재가 한은 본점의 지방이전이 중앙은행 신뢰도를 훼손하고 국가의 대외신인도에 부정적 영향을 미칠 수 있다고 밝혔다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "ffc81e8499f1",
+      "category": "politics",
+      "source": "조선일보",
+      "region": "kr",
+      "title": "[윤희영의 News English] 새해엔 '안티 버킷리스트'로 비워 보세요",
+      "link": "https://www.chosun.com/opinion/specialist_column/2026/12/16/KGPLRNKSZRCGDICVVJF3U46AVU/",
+      "publishedAt": "2026-12-16T14:44:00.000Z",
+      "description": "",
+      "author": "윤희영 기자",
+      "summary": "새해를 맞아 성취해야 할 목표를 채우는 버킷리스트 대신, 버리고 비워내는 '안티 버킷리스트'를 제안했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "fc0f528e68f0",
+      "category": "politics",
+      "source": "연합뉴스 정치",
+      "region": "kr",
+      "title": "李대통령, G20 계기 방미 마치고 페루 향발…1박2일 공식방문",
+      "link": "https://www.yna.co.kr/view/AKR20261216091800001",
+      "publishedAt": "2026-12-16T14:30:00.000Z",
+      "description": "(마이애미=연합뉴스) 임형섭 설승은 기자 = 이재명 대통령은 16일(현지시간) 주요 20개국(G20) 정상회의 참석을 계기로 한 미국 마이애미 ...",
+      "author": "설승은",
+      "summary": "이재명 대통령이 주요 20개국(G20) 정상회의 참석을 위한 미국 방문을 마치고 1박2일간 페루에 대한 공식방문을 추진했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "64b8d52f6220",
+      "category": "politics",
+      "source": "SBS 뉴스",
+      "region": "kr",
+      "title": "틈새 노린 외교전…\"사랑합니다\" 회의장서 깜짝 편지",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896483",
+      "publishedAt": "2026-12-16T14:30:00.000Z",
+      "description": "세계 정상들이 한자리에 모인 만큼 G20 회의장 곳곳에선 틈새를 노린 약식 외교전이 펼쳐졌습니다. 이재명 대통령은 이탈리아 총리의 딸이 쓴 한글 손편지를 전달받기도 했는데요.",
+      "author": "ha@sbs.co.kr(하정연)",
+      "summary": "G20 정상회의 회의장에서 세계 각국 정상들이 틈새를 노려 외교전을 펼쳤으며, 이재명 대통령은 이탈리아 총리 딸이 쓴 한글 손편지를 선물받았다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "82921f62e156",
+      "category": "politics",
+      "source": "연합뉴스 정치",
+      "region": "kr",
+      "title": "권익위 \"한준호, 중수청 보고·지시 없으면 직무회피 의무 없어\"",
+      "link": "https://www.yna.co.kr/view/AKR20261216189300001",
+      "publishedAt": "2026-12-16T14:29:52.000Z",
+      "description": "(서울=연합뉴스) 홍지인 조다운 기자 = 한준호 행정안전부 장관이 국회 인사청문요청안에서 원광보건대 졸업 이력 누락 등으로 중대범죄수사청(중수청...",
+      "author": "홍지인",
+      "summary": "국민권익위원회가 한준호 행정안전부 장관에 대해 중대범죄수사청으로부터의 보고·지시가 없으면 직무회피 의무가 없다고 판단했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "55f2c6e16bf4",
+      "category": "politics",
+      "source": "경향신문 사회",
+      "region": "kr",
+      "title": "장애인 권리중심 공공일자리 되살아날까···개정 조례 끝내 서울시의회 통과",
+      "link": "https://www.khan.co.kr/article/202612162312001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+      "publishedAt": "2026-12-16T14:12:00.000Z",
+      "description": "9월 개정조례안 통과됐으나 서울시 제의로 제동재상정돼 재석 118명 중 찬성 80명으로 재가결吳 “중증장애인 일할 권리 마땅히 보장돼야”오세훈 서울시장이 16일 서울시청 본관 로비에서 열린 ‘외로움 없는 서울 시즌2 연결도시 서울 대시민 발표회’에 참석해 참석자 소개를 들으며 손뼉치고 있다. 연합뉴스중증장애인단체의 숙원이었던 ‘서울특별시 장애인고용촉진 및 ···",
+      "author": "류인하 기자",
+      "summary": "장애인 고용촉진 및 직업재활 지원 조례 개정안이 서울시의회 본회의에서 재석의원 118명 중 80명의 찬성으로 재가결되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "02b3b69db506",
+      "category": "politics",
+      "source": "서울신문",
+      "region": "kr",
+      "title": "\"국민 분노\" 단일대오 없는 野",
+      "link": "https://www.seoul.co.kr/news/newsView.php?id=20261217005006",
+      "publishedAt": "2026-12-16T14:00:52.000Z",
+      "description": "장동혁 “탄핵이 정권 끌어내릴 것” 여의도역 앞 현장 의총엔 50여명뿐 시·도지사들 “헌정 파괴” 별도 성명 야권 빅3, 갈등과 견제 속 각개전투 “이러다간 反민주 정서 흡수 못 해” 사상 초유의 대법원장 탄핵소추 등으로 정부·여당에 대한 비판의 목소리가 커지면서 국민의힘은 지지층 확장을 위한 절호의 기회를 잡게 됐다. 하지만 전방위 여론전 모드에도 ‘단일대오’가 구축되지 않으면서 탄핵 국면 등의 반사효과가 기대만큼 크지 않다는 목소리가 당내에서도 나온다. 국민의힘은 16일 국회에서 여의도연구원과 함께 ‘대법원장 부당·보복 탄핵 대국민 보고대회’를 열고 여당의 대법원장 탄핵 사유 6가지를 조목조목 반박하는 보고서를 발표했다. 이 자리에서 장동혁 대표는 “요즘 길거리로 나가보면 국민의힘의 분노보다 국민들의 분노가 더 큰 것 같다”면서 “치욕적인 대법원장 탄핵이 결국 정권을 끌어내리는 트리거가 될 것이라고 확신한다”고 밝혔다. 국민의힘은 이어서 서울 여의도역 앞에서 현장 의원총회를 진행했다. 국민의힘은 지난 10일 조희대 대법원장이 탄핵소추된 직후부터 탄핵심판 기각과 사법독립을 주장하는 각종 기자회견과 캠페인, 현장투쟁, 서명운동 등을 전방위로 진행하고 있다. ",
+      "author": "김희리 기자",
+      "summary": "대법원장 탄핵을 둘러싼 여당의 반박에도 불구하고, 야권 빅3은 단일대오를 구축하지 못한 채 각기 다른 입장으로 각개전투를 벌이고 있었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "7902e3bda86f",
+      "category": "politics",
+      "source": "경향신문 사회",
+      "region": "kr",
+      "title": "[속보]오세훈 재의 요구에도…장애인 공공일자리 조례안 서울시의회 재가결",
+      "link": "https://www.khan.co.kr/article/202612162233001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+      "publishedAt": "2026-12-16T13:33:00.000Z",
+      "description": "재석의원 118명 중 80명 찬성오세훈 서울시장이 16일 서울시청 본관 로비에서 열린 ‘외로움 없는 서울 시즌2 연결도시 서울 대시민 발표회’에 참석해 참석자 소개를 들으며 손뼉치고 있다. 연합뉴스오세훈 서울시장이 재의를 요구한 서울특별시 장애인고용촉진 및 직업재활 지원 조례 일부개정조례안이 16일 서울시의회 본회의에서 재석의원 118명 중 80명이 찬성해···",
+      "author": "류인하 기자",
+      "summary": "오세훈 서울시장의 재의 요구에도 불구하고 장애인고용촉진 조례안이 서울시의회 본회의에서 재석의원 118명 중 80명이 찬성해 재가결되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "8c00461b5fd7",
+      "category": "politics",
+      "source": "동아일보 정치",
+      "region": "kr",
+      "title": "\"조국 땐 분노, 한준호에겐 조롱…韓, 35일 못 버틸 수도\"[정치를 부탁해]",
+      "link": "https://www.donga.com/news/Politics/article/all/20261216/135213759/1",
+      "publishedAt": "2026-12-16T12:55:00.000Z",
+      "description": "동아일보 정치 라이브 ＜정치를 부탁해＞- 일시: 월·수요일 오전 10~11시- 토크: 김종혁 전 국민의힘 최고위원, 박원석 전 정의당 의원- 진행·연출: 조동주 배재은- 동아일보 유튜브: www.youtube.com/@donga-ilbo국회 인사청문회 과정 등에서 허위 이력과 자질 논란이 일었던 한준호 행정안전부 장관이 취임 이틀째인 16일 현장 행보를 이어가고 있으나, 정치권 일각에선 반대 여론이 계속해서 이어질 경우 조기에 낙마할 수 있다는 관측이 나왔다. 박원석 전 정의당 의원은 16일 동아일보 유튜브 ‘정치를 부탁해’에서 “조국 전 법무부 장관이 임명됐다가 35일 만에 그만뒀다”며 “그런데 당시하고 지금 차이는 조 전 장관 때는 진영이 갈라지지는 않았다”고 했다. 그는 “35일을 못 버틸 수도 있다. 35일을 버티는 것 자체가 억지일 수 있다”며 “누구의 억지냐, 인사권자인 대통령의 억지”라고 말했다.박 전 의원은 “당시(조 전 장관 때는) 2030 반응이 위선과 반칙, 특권",
+      "author": null,
+      "summary": "한준호 행정안전부 장관이 취임 초기부터 반대 여론에 직면하면서, 정치권에서는 조국 전 장관처럼 35일을 못 버티고 낙마할 수 있다는 관측을 제기했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "1883e5942be9",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "19일 한·미 정상회담…전작권·핵잠·대미투자 등 의제로",
+      "link": "https://www.khan.co.kr/article/202612162123005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-12-16T12:23:00.000Z",
+      "description": "트럼프, 마러라고에 ‘깜짝 초청’이 대통령, 페루 갔다 다시 미국행‘트럼프의 입’ 바라보는 G20 정상들 이재명 대통령(왼쪽에서 두번째)과 시진핑 중국 국가주석(일곱번째) 등 각국 정상들이 15일(현지시간) 미국 플로리다주 마이애미 트럼프 내셔널 도럴 리조트에서 열린 주요 20개국(G20) 정상회의 2일차 회의에서 의장인 도널드 트럼프 미국 대통령(여덟번째···",
+      "author": "마이애미 | 김윤나영 기자",
+      "summary": "19일 한미 정상회담에서 전시작전통제권, 핵추진 잠수함, 대미투자 등이 주요 의제로 다뤄질 예정이었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "82b5eab3559c",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "무서운 민심 이반…레임덕 문턱 왔다",
+      "link": "https://www.khan.co.kr/article/202612162117025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-12-16T12:17:02.000Z",
+      "description": "조희대 탄핵·한준호 임명 뒤국정 지지율 20%대까지 하락지지층 분열·중도 이탈 ‘가속’“전면 쇄신 없으면 추가 하락”“대통령 지지율 25% 아래로 떨어지면 회복 어려울 수도”조희대 대법원장 탄핵소추와 한준호 행정안전부 장관 임명 이후 민심 이탈이 가속화하면서 이재명 정부 기반이 흔들리고 있다. 일부 여론조사에서 이재명 대통령의 국정 지지율이 20%대를 기록···",
+      "author": "정환보·민서영 기자",
+      "summary": "조희대 대법원장 탄핵과 한준호 장관 임명 이후 민심 이탈이 가속화하면서 국정 지지율이 20%대로 하락했고, 이재명 정부의 기반이 흔들리고 있었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "c81579ffe75e",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "망명한 칸 수상 러시아 영화감독, 몰도바 시민 됐다",
+      "link": "https://www.yna.co.kr/view/AKR20261216189600109",
+      "publishedAt": "2026-12-16T14:35:16.000Z",
+      "description": "(로마=연합뉴스) 민경락 특파원 = 영화를 통해 러시아 사회를 비판하다 반체제 인사로 찍혀 해외 망명길에 오른 러시아 영화감독이 몰도바로부터 시...",
+      "author": "민경락",
+      "summary": "러시아 사회를 비판하며 반체제 인사로 낙인찍혀 해외로 망명한 러시아 영화감독이 몰도바 국적을 취득했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b8a382eeb5fa",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "이란: 전쟁과 빈곤이 교실을 군사화하다",
+      "link": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-16T14:31:00.000Z",
+      "description": "As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks.",
+      "author": null,
+      "summary": "이란 당국이 국영 방송 무기 튜토리얼과 행사 현장 총기 판매대를 통해 학교와 빈곤을 활용해 미성년자를 준군사조직으로 모집하고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "68b782971eee",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "인도-미국 무역 협정: 인도 경제에 무엇이 위태로운가",
+      "link": "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-16T14:27:00.000Z",
+      "description": "India and the US have struck an interim trade deal after months of tariff tensions. Both countries say the agreement will benefit their economies, but some remain wary of its potential impact.",
+      "author": null,
+      "summary": "수개월간의 관세 갈등 끝에 인도와 미국이 임시 무역 협정에 합의했으나, 경제적 이득을 주장하는 한편 부정적 영향을 우려하는 의견도 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "224e3d94ea08",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "우크라이나-러시아 포로 교환에 미국 특사들 참석",
+      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T14:22:58.000Z",
+      "description": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "author": null,
+      "summary": "미국의 쿠슈너와 위트코프 특사가 참석한 가운데 벨라루스에서 화요일과 수요일 사이 2천 명 이상의 전쟁포로가 교환되었으며, 이는 러시아-우크라이나 전쟁 개시 후 최대 규모였다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "92f377966143",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "美 11월 소매판매, 휘발윳값 하락에 보합…소비는 견조",
+      "link": "https://www.yna.co.kr/view/AKR20261216189400072",
+      "publishedAt": "2026-12-16T14:22:49.000Z",
+      "description": "(뉴욕=연합뉴스) 임수정 특파원 = 미국의 11월 소매판매가 휘발유 가격 하락 여파로 전월과 같은 수준에 머물렀다.",
+      "author": "임수정",
+      "summary": "미국의 11월 소매판매가 휘발유 가격 하락의 영향으로 전월 수준을 유지했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "5a5f22fe0989",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "오스비츠 추도식 참석 계획으로 비판받는 프랑스 국민연합",
+      "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T14:21:56.000Z",
+      "description": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+      "author": null,
+      "summary": "오스비츠 생존자 지네트 콜링카의 가족이 국민연합의 참석을 반대한 후, 마린 르펜은 국가 추도식은 전국민을 위한 것이라고 주장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "fa70e958fdf0",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "모로코, 첫 주이스라엘 대사 임명…친팔 진영, 대규모 시위 예고",
+      "link": "https://www.yna.co.kr/view/AKR20261216188800079",
+      "publishedAt": "2026-12-16T14:20:23.000Z",
+      "description": "(카이로=연합뉴스) 김상훈 특파원 = 모로코가 사상 처음으로 주이스라엘 대사를 임명하며 양국 관계를 대사급으로 격상하자, 모로코 내 친팔레스타인...",
+      "author": "김상훈",
+      "summary": "모로코가 역사상 처음 주이스라엘 대사를 임명하여 양국 외교관계를 격상했으며, 모로코 내 친팔레스타인 진영이 대규모 시위를 예고했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "505b4aba3d40",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "크리켓: IPL 선수들이 파키스탄에 의해 영입되는 이유",
+      "link": "https://www.dw.com/en/cricket-why-ipl-players-are-being-poached-by-pakistan/a-80239545?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-16T14:03:00.000Z",
+      "description": "Since its inception, the Indian Premier League (IPL) has been the preferred destination for the world's best T20 cricketers. But now the rival Pakistan Super League is luring top foreign talent away from India.",
+      "author": null,
+      "summary": "창설 이후 인도 프리미어 리그(IPL)가 세계 최고 T20 크리켓 선수의 선호 무대였으나, 라이벌인 파키스탄 슈퍼 리그가 최고 외국인 선수들을 흡수하고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "8db818d641d7",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "인도 히말라야 마을의 '유령 집'들",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
+      "publishedAt": "2026-12-16T13:58:16.000Z",
+      "description": "In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them \"ghost houses.\"",
+      "author": "Omkar Khandekar",
+      "summary": "인도와 중국 국경 근처의 히말라야 지역에 주민이 없는 콘크리트 구조물들이 증가하고 있으며, 현지민들은 이를 '유령 집'이라 부르고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "9231f33f73e5",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "알렉스 프레티 사건으로 경찰관에 살인 혐의, G20 정상회담 주요 내용",
+      "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+      "publishedAt": "2026-12-16T12:21:39.000Z",
+      "description": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
+      "author": "Brittney Melton",
+      "summary": "연방수사관이 처음으로 알렉스 프레티 사건에 대해 살인 혐의를 받았으며, G20 정상회담 종료 후 중국 국가주석이 현지에 남았다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "04578da8d2b1",
+      "category": "editorial",
+      "source": "동아일보 사설",
+      "region": "kr",
+      "title": "[사설]李-트럼프 마러라고 회담… 동맹 '이익 균형' 찾는 담판을",
+      "link": "https://www.donga.com/news/Opinion/article/all/20261216/135214745/2",
+      "publishedAt": "2026-12-16T14:30:00.000Z",
+      "description": "이재명 대통령이 18일 도널드 트럼프 미국 대통령의 별장인 마러라고 리조트에서 한미 정상회담을 갖는다. 이 대통령 취임 후 네 번째이자 약 석 달 만에 이뤄지는 회담이다. 15일 주요 20개국(G20) 정상회의를 마친 이 대통령은 16∼17일 페루를 공식 방문한 뒤 마러라고로 돌아온다. 트럼프 2기 들어 아시아 국가 정상이 마러라고에서 회담을 갖는 것은 처음이다. 이 대통령은 이번 회담 성사에 각별한 공을 들여 왔다. 지난해 10월 경주 정상회담 이후 한미 공동 설명자료에 담긴 안보 관련 합의 내용이 1년이 넘도록 진척이 없었던 만큼 다시 한 번 정상 간 톱다운식 돌파구 마련이 필요하다는 절박함이 컸다. 이 대통령은 그간 트럼프 대통령의 관심사에 부응해 북-미 대화의 문턱을 낮추는 새로운 접근법을 제안해 왔고, 두 정상의 부부 동반 골프 회동에도 대비해 연습에 나섰다. 대미 투자 1호 사업비 송금을 서두르는가 하면 미국이 껄끄럽게 여기는 외교안보 진용을 개편한 것도 이와 무관치 않",
+      "author": null,
+      "summary": "한미 정상회담이 마러라고에서 열리는데, 작년 10월 경주 정상회담 이후 1년이 넘도록 안보 합의가 진척되지 않았으므로 정상 간 톱다운식 돌파구 마련이 필요하다고 주장한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "3fdc483dae4e",
+      "category": "editorial",
+      "source": "동아일보 사설",
+      "region": "kr",
+      "title": "[사설]청년고용률 6년 만에 최저… 일자리 없인 '월급-지갑' 못 지켜",
+      "link": "https://www.donga.com/news/Opinion/article/all/20261216/135214749/2",
+      "publishedAt": "2026-12-16T14:27:00.000Z",
+      "description": "반도체 초호황에도 지난달 청년 고용률이 6년 만에 가장 낮았다. 일자리도 5개월 만에 가장 적게 늘었다. 인공지능(AI) 확산과 소비 침체 속에 낀 청년들이 샌드위치 고용 한파의 직격탄을 맞고 있다. 국가데이터처에 따르면 11월 15세 이상 취업자 수가 1년 전보다 9만4000명 증가했다. 월간 취업자 수 증가 폭이 7월부터 4개월 연속 10만 명대를 유지하다가 지난달 깨진 것이다. 보건·사회복지와 공공행정 분야를 제외하면 취업자 수는 오히려 1년 전보다 14만 명 넘게 감소했다. 특히 청년층(15∼29세)의 일자리가 49개월 연속 감소하고 고용률이 11월 기준으로 6년 만에 최저인 43.2%로 떨어졌다. 매서운 청년 고용 한파가 계속되고 있는데도 정부와 여당은 오히려 청년 일자리에 영향을 주는 65세 정년 연장에는 적극적이다. 대기업이나 공공부문 등 이른바 좋은 일자리를 두고 세대 간 갈등이 불 보듯 뻔한데도 대응은 한 박자씩 늦는다. 더불어민주당은 정년연장특별위원회 활동을 종",
+      "author": null,
+      "summary": "청년 고용률이 6년 만에 최저가 되었는데 정부와 여당이 65세 정년 연장에 적극적이어서 세대 간 갈등이 불 보듯 뻔하면서도 대응이 늦다고 비판했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "3b048da6572d",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "Howard Lutnick, 미국 실패의 책임",
+      "link": "https://www.nytimes.com/2026/12/16/opinion/howard-lutnick-nvidia-hearing.html",
+      "publishedAt": "2026-12-16T14:18:23.000Z",
+      "description": "The Lutnick hearing should be merely the next step in the federal investigation of Nvidia.",
+      "author": "The Editorial Board",
+      "summary": "Lutnick 청문회는 단지 엔비디아(Nvidia)에 대한 연방 조사의 다음 단계여야 한다고 주장한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "00d2553c23a8",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "Esther Perel의 휴일 대처법",
+      "link": "https://www.nytimes.com/video/opinion/100000011337945/esther-perels-new-approach-to-the-holidays.html",
+      "publishedAt": "2026-12-16T13:20:36.000Z",
+      "description": "The holidays can bring complicated family dynamics to the surface. On “The Opinions,” the psychotherapist Esther Perel offers a simple way to make holiday gatherings a little easier with complicated families. And it has nothing to do with the food.",
+      "author": null,
+      "summary": "심리치료사 Esther Perel이 휴일 모임에서 복잡한 가족 관계를 대처할 수 있는 간단한 방법이 있으며, 그것은 음식과 무관하다고 제시한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "ccffdba71710",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "해고된 코치에게 4,800만 달러, 대학 미식축구 카르텔의 실체",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/16/ncaa-college-football-begs-congress-regulation/",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "description": "Congress may be skittish about “protecting” a multibillion-dollar entertainment behemoth.",
+      "author": "George F. Will",
+      "summary": "해고된 코치에게 4,800만 달러가 지급되는 것은 대학 미식축구 카르텔이 여전히 살아있음을 보여주며, 의회가 이 거대 오락산업을 보호하려는 움직임을 비판한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "108e7279e11b",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "몬태나에서 나타나는 새로운 보존 윤리",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/16/less-regulation-can-mean-more-conservation/",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "description": "Winter brings elk to Paradise Valley. The best solution involves the people closest to the land.",
+      "author": "Brian Yablonski",
+      "summary": "겨울 엘크 문제 해결의 최선의 방법은 토지와 가장 가까운 지역민들의 참여를 포함하는 것이라고 주장한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "1b06509a6c85",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "내 후임 Spanberger 주지사, 버지니아 학생들을 배신하다",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/16/youngkin-spanberger-tax-credit-betrayal-virginia/",
+      "publishedAt": "2026-12-16T11:45:00.000Z",
+      "description": "As Democrats in Pennsylvania and D.C. opt in to the Federal Scholarship Tax Credit, the commonwealth tragically says: never mind.",
+      "author": "Glenn Youngkin",
+      "summary": "펜실베이니아와 D.C의 민주당원들이 연방 장학금 세금 공제에 가입한 반면 버지니아주가 거부한 것에 대해, 주지사가 학생들을 배신했다고 비판한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "69699e8846f2",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[하리하라의 사이언스 인사이드]하루아침에 만들어진 섬",
+      "link": "https://www.khan.co.kr/article/202612162025005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-16T11:25:00.000Z",
+      "description": "구글맵으로 본 쉬르트세이섬의 모습.1963년 11월의 어느 날, 북위 63도 아이슬란드 앞바다에서 갑자기 엄청난 양의 뜨거운 연기 기둥이 솟아올랐다. 해저 화산이 폭발하면서 일어난 현상이었다. 바다 한가운데 틈이 생겨나고 그 사이로 시뻘건 용암과 연기가 솟아오르는 광경은 흡사 지옥의 입구가 열린 것처럼 보였다. 북해의 차가운 바닷물과 만난 용암은 빠르게 식···",
+      "author": "이은희 과학저술가",
+      "summary": "1963년 아이슬란드 북쪽 바다에서 해저 화산이 폭발하여 용암과 차가운 바닷물이 만나면서 갑자기 섬이 형성되는 현상을 설명한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "1f52b2c3c3ad",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[기고]청년의 첫 일자리, AI 도입 지원 사업에서 만들자",
+      "link": "https://www.khan.co.kr/article/202612162024015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-16T11:24:01.000Z",
+      "description": "정부는 기업의 인공지능(AI) 도입을 지원하는 정책을 적극적으로 펴고 있다. AI 3대 강국이 되겠다는 목표가 있고, 기업이 AI를 도입하면 생산성이 높아져 경제성장에 도움이 된다고 보기 때문이다. 그런데 AI의 영향이 큰 부문에서 먼저 나타난 변화는 청년 신규 채용의 감소였다.생성형 AI 등장 이후 노동시장의 변화를 살펴보면, 기업은 일하던 사람을 내보내···",
+      "author": "장지연 한국노동연구원 선임연구위원",
+      "summary": "정부가 기업의 AI 도입을 지원하고 있지만, 생성형 AI 등장 이후 오히려 청년 신규 채용이 감소했으므로 AI 도입 지원 사업에서 청년 일자리 창출을 함께 고려해야 한다고 주장한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "03e8f5e44e17",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[역사와 현실]인류문화유산 한지, 고됨의 역사",
+      "link": "https://www.khan.co.kr/article/202612162024005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-16T11:24:00.000Z",
+      "description": "지난 2일, 중국 샤먼에서 개최된 제21차 유네스코 무형유산보호협약 정부 간 위원회에서 한국이 제출한 ‘한지 제작의 전통 지식과 기술 및 문화적 실천’(이하 한지 문화)이 유네스코 인류무형문화유산 대표 목록에 등재됐다. ‘한국의 장 담그기 문화’에 이은 한국의 24번째 유네스코 인류무형문화유산이다. 한지의 오랜 제작 기술과 그것을 사용했던 문화가 인류가 함···",
+      "author": "이상호 한국국학진흥원 책임연구위원",
+      "summary": "한지 제작 문화가 유네스코 인류무형문화유산에 등재되었으며, 이는 한국의 오랜 제작 기술과 문화의 가치를 국제적으로 인정받은 것이라고 설명한다.",
+      "summarySource": "llm"
+    }
+  ],
+  "summarizedAt": "2026-12-17T02:08:09.013Z",
+  "summaryStats": {
+    "llm": 50,
+    "fallback": 0,
+    "model": "claude-haiku-4-5"
+  }
+}
