@@ -1,0 +1,901 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-20T00:30:07.053Z",
+  "categories": [
+    {
+      "id": "it",
+      "label": "IT·과학·AI"
+    },
+    {
+      "id": "economy",
+      "label": "경제·금융"
+    },
+    {
+      "id": "politics",
+      "label": "정치·사회"
+    },
+    {
+      "id": "world",
+      "label": "세계·국제"
+    },
+    {
+      "id": "editorial",
+      "label": "사설·칼럼",
+      "opinion": true,
+      "summaryMaxChars": 220
+    }
+  ],
+  "feedStatus": [
+    {
+      "source": "Ars Technica",
+      "category": "it",
+      "ok": true,
+      "matched": 15
+    },
+    {
+      "source": "Hacker News",
+      "category": "it",
+      "ok": true,
+      "matched": 4
+    },
+    {
+      "source": "TechCrunch",
+      "category": "it",
+      "ok": true,
+      "matched": 9
+    },
+    {
+      "source": "The Verge",
+      "category": "it",
+      "ok": true,
+      "matched": 7
+    },
+    {
+      "source": "블로터",
+      "category": "it",
+      "ok": true,
+      "matched": 40
+    },
+    {
+      "source": "전자신문",
+      "category": "it",
+      "ok": true,
+      "matched": 22
+    },
+    {
+      "source": "ZDNet Korea",
+      "category": "it",
+      "ok": true,
+      "matched": 25
+    },
+    {
+      "source": "BBC Business",
+      "category": "economy",
+      "ok": true,
+      "matched": 7
+    },
+    {
+      "source": "The Guardian",
+      "category": "economy",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "매일경제 경제",
+      "category": "economy",
+      "ok": true,
+      "matched": 9
+    },
+    {
+      "source": "연합뉴스",
+      "category": "economy",
+      "ok": true,
+      "matched": 24
+    },
+    {
+      "source": "경향신문 사회",
+      "category": "politics",
+      "ok": true,
+      "matched": 17
+    },
+    {
+      "source": "경향신문 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 23
+    },
+    {
+      "source": "노컷뉴스",
+      "category": "politics",
+      "ok": true,
+      "matched": 6
+    },
+    {
+      "source": "서울신문",
+      "category": "politics",
+      "ok": true,
+      "matched": 1
+    },
+    {
+      "source": "연합뉴스 사회",
+      "category": "politics",
+      "ok": true,
+      "matched": 38
+    },
+    {
+      "source": "연합뉴스 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 71
+    },
+    {
+      "source": "SBS 뉴스",
+      "category": "politics",
+      "ok": true,
+      "matched": 24
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "world",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "BBC World",
+      "category": "world",
+      "ok": true,
+      "matched": 12
+    },
+    {
+      "source": "NPR",
+      "category": "world",
+      "ok": true,
+      "matched": 2
+    },
+    {
+      "source": "The Guardian",
+      "category": "world",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "연합뉴스 국제",
+      "category": "world",
+      "ok": true,
+      "matched": 94
+    },
+    {
+      "source": "매일경제 증권",
+      "category": "economy",
+      "ok": true,
+      "matched": 6
+    },
+    {
+      "source": "경향신문 오피니언",
+      "category": "editorial",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "NYT Opinion",
+      "category": "editorial",
+      "ok": true,
+      "matched": 24
+    },
+    {
+      "source": "The Guardian Opinion",
+      "category": "editorial",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "Washington Post Opinions",
+      "category": "editorial",
+      "ok": true,
+      "matched": 12
+    },
+    {
+      "source": "동아일보 사설",
+      "category": "editorial",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "동아일보 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 39
+    },
+    {
+      "source": "조선일보",
+      "category": "politics",
+      "ok": true,
+      "matched": 11
+    },
+    {
+      "source": "동아일보 경제",
+      "category": "economy",
+      "ok": true,
+      "matched": 20
+    },
+    {
+      "source": "머니투데이",
+      "category": "economy",
+      "ok": true,
+      "matched": 42
+    },
+    {
+      "source": "Wired",
+      "category": "it",
+      "ok": true,
+      "matched": 13
+    },
+    {
+      "source": "DW News",
+      "category": "world",
+      "ok": true,
+      "matched": 9
+    }
+  ],
+  "items": [
+    {
+      "id": "5d2209092211",
+      "category": "it",
+      "source": "Hacker News",
+      "region": "intl",
+      "title": "시각장애인이 보는 코드의 모습",
+      "link": "https://quin.fyi/posts/what-code-looks-like.html",
+      "publishedAt": "2026-12-19T14:10:05.000Z",
+      "description": "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 171 # Comments: 24",
+      "author": "mwcampbell",
+      "summary": "시각장애인 개발자가 코드를 어떻게 접근하고 작업하는지 그들의 관점에서 소개한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "a010d3af36df",
+      "category": "it",
+      "source": "블로터",
+      "region": "kr",
+      "title": "고객이 쓸수록 비용 늘어나는 AI…SW기업의 딜레마",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=681702",
+      "publishedAt": "2026-12-19T14:00:02.000Z",
+      "description": "소프트웨어(SW) 기업들이 인공지능(AI) 기능을 제품에 탑재하면서 수익성 확보를 위해 요금체계 개편에 나서고 있다. 기존에는 한 번 개발한 제품을 여러 고객에게 판매할수록 수익성이 높아졌지만 생성형 AI를 접목하면서 고객이 제품을 사용할 때마다 추가 비용이 발생하기 때문이다.특히 사람의 개입 없이 업무를 수행하는 AI 에이전트가 확산하면서 사용자 수를 기준으로 구독료를 책정해 온 SW기업들의 고민이 깊어지고 있다. 고객사가 AI를 활용해 적은 인력으로 더 많은 업무를 처리할수록 SW기업은 구독료 수입이 줄고 서비스 운영 비용은 늘",
+      "author": "강준혁 기자",
+      "summary": "소프트웨어 기업들이 생성형 AI를 탑재하면서 고객 사용량에 따른 추가 비용 발생 문제에 직면했다. AI 에이전트 확산으로 사용자 수 기준 구독료 체계의 수익성이 위협받고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "7b0b00907489",
+      "category": "it",
+      "source": "The Verge",
+      "region": "intl",
+      "title": "AI가 GTA VI를 만들 수 없는 이유",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "publishedAt": "2026-12-19T14:00:00.000Z",
+      "description": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it feel as if a human designer anticipated your every action and created a little moment to reward you for exploring and experimenting. It's a testament to the powers of human ingenuity and creativity. Yet those working in the realm of AI seem to think that the technology is capable of re-creating it",
+      "author": null,
+      "summary": "GTA VI는 인간 개발자의 창의성과 세밀한 디자인으로 만들어진 최대 규모 게임이며, AI는 이러한 예상 가능하고 세밀한 사용자 경험을 재현할 수 없다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "4d2eb6b9ce81",
+      "category": "it",
+      "source": "ZDNet Korea",
+      "region": "kr",
+      "title": "이글루, '자율형 SOC' 구현 에이전틱 AI 플랫폼 시제품 개발",
+      "link": "https://zdnet.co.kr/view/?no=20261219224040",
+      "publishedAt": "2026-12-19T13:40:40.000Z",
+      "description": "[지디넷코리아]이글루코퍼레이션이 사이버보안 에이전틱 AI 플랫폼 ‘에어 웍스(AiR works)’를 개발하고 사업화에 나선다.인공지능(AI) 기반 보안 운영·분석 플랫폼 기업 이글루코퍼레이션(대표 이득춘)은 한국인터넷진흥원(KISA) ‘2026년 AI 보안 유망기업 육성 지원사업’ 과제를 통해 ‘자율형 보안운영센터(Autonomous SOC, 이하 자율형 SOC) 구현을 위한 에이전틱(Agentic) AI 플랫폼’ 시제품 개발을 마쳤다고 19일 밝혔다.최근 AI를 악용한 사이버 공격이 고도화하고 보안 이벤트가 급증하면서, 수동·규칙 중심의 기존 보안 체계로는 늘어나는 경보와 반복 분석 업무를 감당하기 어려워졌다. 여기에 보안 인력 부족까지 겹치며 보안 현장의 대응 부담이 가중되고 있다. 이에 AI 에이전트가 위협 탐지·분석·판단·대응을 수행하는 ‘에이전틱 SOC(Agentic SOC)’로 보안 운영 방식을 전환할 필요성이 커졌다.이글루코퍼레이션은 이번 과제를 통해 조직에 필요한 AI 에이전트를 직접 생성·관리할 수 있는 'AiR works' 시제품 개발을 마쳤다. 단일 환경에서 조직 특성에 맞는 AI 에이전트를 구성하고, 에이전트 간 협업으로 보안 업무를 단",
+      "author": "방은주 기자",
+      "summary": "이글루코퍼레이션이 에이전틱 AI 플랫폼 'AiR works' 시제품 개발을 완료했다. 조직 특성에 맞는 AI 에이전트를 생성·관리하여 위협 탐지부터 대응까지 자동화하는 자율형 보안운영센터를 구현한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "7431747a420b",
+      "category": "it",
+      "source": "전자신문",
+      "region": "kr",
+      "title": "8.5m 캣타워에 1800평 정원까지…'고양이 박물관' 등장",
+      "link": "https://www.etnews.com/20261217000493",
+      "publishedAt": "2026-12-19T13:30:00.000Z",
+      "description": "벨기에에 초대형 고양이 박물관이 등장했습니다. 지난달 12일 브뤼셀 인근 아세에 문을 연 '캣랜드'는 약 1200평 규모로 22개의 테마 전시실을 갖췄습니다. 이 박물관은 고대 이집트의 고양이 미라부터 인터넷 밈으로 유명해진 고양이까지 시대별 고양이의 역사를 살펴볼 수 있습니다. 높이 8.5m의 초대형 캣타워가 설치됐으며, 약 1800평 규모의 야외 정원에서는 고양이들과 직접 교감할 수 있습니다. 현재 이곳에는 구조된 고양이 34마리가 생활하고",
+      "author": "이창민",
+      "summary": "벨기에 아세에 오픈한 '캣랜드' 박물관은 약 1200평 규모로 고대 이집트부터 현대까지 고양이의 역사를 22개 전시실에서 보여준다. 높이 8.5미터의 캣타워와 1800평 정원에서 34마리의 구조된 고양이들을 볼 수 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "67243090313b",
+      "category": "it",
+      "source": "ZDNet Korea",
+      "region": "kr",
+      "title": "휴네시온, AI 파운데이션 기반 의료 네트워크 위협탐지 플랫폼 공동 개발",
+      "link": "https://zdnet.co.kr/view/?no=20261219220316",
+      "publishedAt": "2026-12-19T13:03:16.000Z",
+      "description": "[지디넷코리아]정보보안 전문기업 휴네시온(대표 정동섭)은 차의과학대학교, 미소정보기술과 함께 AI 파운데이션 모델 기반 위협탐지와 생성형 AI 지원 기술을 결합한 의료 네트워크 위협탐지 플랫폼을 공동 개발하고 실제 병원 환경에서 실증에 성공했다고 18일 밝혔다.이번 성과는 과학기술정보통신부와 정보통신기획평가원(IITP) 지원을 받아 8년간 수행한 AIM 연구과제 일환이다. AIM은 인공지능을 기반으로 다양한 보안정보를 분석하고 사이버 위협을 지능적으로 탐지하고 대응할 수 있는 차세대 보안 프레임워크 개발을 목표로 하는 연구과제다.연구 컨소시엄은 실제 의료 네트워크 데이터를 기반으로 정형 데이터 분석에 특화된 AI 파운데이션 모델인 TabICL을 활용해 위협탐지 기술을 개발했다. 기존에 정의된 탐지 규칙에 대한 의존도를 낮추고 데이터 분석을 통해 위협 패턴을 식별하도록 설계했으며, 생성형 AI를 활용해 탐지된 위협에 대한 대응 방안을 보안 담당자에게 안내하도록 구현했다.연구 컨소시엄은 최종 단계에서 분당차병원과 강남차병원을 대상으로 의료 네트워크 보안 위협 모니터링을 수행했다. 특히 실증 과정에서 일부 의료기기 인터페이스와 관련된 보안 위협을 탐지하고 이를 신",
+      "author": "방은주 기자",
+      "summary": "휴네시온이 AI 파운데이션 모델 TabICL을 활용한 의료 네트워크 위협탐지 플랫폼을 공동 개발했다. 기존 탐지 규칙 의존도를 낮추고 생성형 AI로 대응 방안을 안내하는 기술을 구현하여 병원에서 실증에 성공했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "0efcbabbd7f8",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "국경 통제 데이터 유출 사건의 진짜 문제",
+      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "publishedAt": "2026-12-19T13:00:00.000Z",
+      "description": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+      "author": "Lily Hay Newman, Matt Burgess",
+      "summary": "여행 데이터 대규모 유출 사건으로 여러 국가가 조사를 개시했으나 영향받은 개인들은 개인정보 유출 위험에 대한 알림을 받지 못했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b627f01b12ce",
+      "category": "it",
+      "source": "블로터",
+      "region": "kr",
+      "title": "강스템, 오스카 비만약 병용개발 검토…구조개선 가치 입증 과제",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=681886",
+      "publishedAt": "2026-12-19T12:29:00.000Z",
+      "description": "강스템바이오텍이 무릎 골관절염 치료제 '오스카'의 협력 대상을 비만치료제 개발사로 넓히는 방안을 살펴보고 있다. 비만치료제로 체중을 줄여 관절 부담을 낮추고 오스카로 손상된 연골의 회복을 돕는 '병용 구상'이다. 올해 임상2a상에서는 통증·관절 기능 개선과 일부 관절 구조 지표의 변화를 확인했다. 비만 환자군에서 두 약물을 함께 썼을 때 얻는 추가 치료 효과를 입증하는 것이 과제다. 내년 1분기에는 미국 규제당국과 임상 설계 및 평가 지표도 논의한다. 비만약 경쟁 속 병용 기회 모색19일 업계에 따르면 강스템바이오텍은 오스카의 해외",
+      "author": "이승준 기자",
+      "summary": "강스템바이오텍이 골관절염 치료제 '오스카'와 비만치료제의 병용 개발을 검토 중이다. 체중 감소로 관절 부담을 줄인 후 오스카로 손상된 연골 회복을 돕는 치료법을 개발하려 하며 올해 임상에서 긍정적 결과를 얻었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "99610d5858b0",
+      "category": "it",
+      "source": "Ars Technica",
+      "region": "intl",
+      "title": "트럼프, 석유·가스 산업 메탄 규제 완화 추진",
+      "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "publishedAt": "2026-12-19T12:15:32.000Z",
+      "description": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "author": "Dylan Baddour, Inside Climate News",
+      "summary": "트럼프 행정부가 유전 기반시설의 메탄 배출 규제를 완화하려 한다. 이는 환경 규제를 둘러싼 오랜 논쟁을 종료하려는 시도이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "4be900d8dfa9",
+      "category": "it",
+      "source": "TechCrunch",
+      "region": "intl",
+      "title": "보안 담당자들의 심각한 우려",
+      "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "publishedAt": "2026-12-19T02:45:00.000Z",
+      "description": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "author": "Zack Whittaker",
+      "summary": "AI 기반 사이버 공격의 급증으로 CISO들이 심각한 우려를 하고 있으며, 사이버범죄자와 국가 차원의 공격에 대응할 능력을 불안해하고 있다. 일부는 최악의 위협이 아직 오지 않았다고 예측한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "7c074ab39141",
+      "category": "economy",
+      "source": "머니투데이",
+      "region": "kr",
+      "title": "이경실 \"전 남편이 명품 반대…코트 가격 속이고 몰래 입어, 억울\"",
+      "link": "https://www.mt.co.kr/entertainment/2026/12/19/2026121923241357458",
+      "publishedAt": "2026-12-19T14:52:21.000Z",
+      "description": "개그우먼 이경실이 명품 구입을 반대했던 전남편 몰래 값비싼 옷을 산 뒤 몰래 입은 기억을 털어놨다. 19일 방송된 MBN 예능 프로그램 '속풀이쇼 동치미'에서는 '부부쩐쟁 여보, 내 돈에 간섭하지 마'라는 주제로 이야기를 나눴다. 이날 방송에서 MC 이현이는 \"배우자 몰래 물건 샀다가 들킨 적 있냐\"고 물었다. 이에 이경실은 \"지금 결혼 생활에선 그런 건 없다\"며 \"예전엔 내가 어렸고, 몰랐고 내가 바보였다\"며 전남편과의 결혼 생활 중에 있었던 일을 떠올렸다. 이경실은 \"30대 중반이 내 전성기였다\"며 \"그때쯤이면 결혼 생활도 멋도 알고 명품에 눈에 뜰 때다. 그런 사치욕에 눈을 뜨려고 하는데 전 남편이 이걸 못하게 했다\"고 털어놨다....",
+      "author": null,
+      "summary": "개그우먼 이경실이 명품 구입을 반대하던 전남편 몰래 고급 옷을 사서 입었던 경험을 예능 프로그램에서 공개했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "2bc4b46f6754",
+      "category": "economy",
+      "source": "머니투데이",
+      "region": "kr",
+      "title": "\"윤남노 인증 맛집\" 사람 바글바글...'그 사인' AI로 만든 가짜였다",
+      "link": "https://www.mt.co.kr/entertainment/2026/12/19/2026121922404255503",
+      "publishedAt": "2026-12-19T14:04:16.000Z",
+      "description": "셰프 윤남노가 한 번도 방문한 적 없는 식당에 자신의 사인이 걸려 있었던 황당한 경험을 털어놨다. 19일 방송된 JTBC 예능 프로그램 '아는 형님'에는 셰프 윤남노, 윤나라, 박은영이 출연했다. 이날 방송에서 윤남노는 유명해진 뒤 겪은 일화를 전했다. 윤남노는 \"충남 천안의 횟집이었는데, 지인이 사진을 찍어 보내며 '형, 여기 와봤어?'라고 하더라. 최근 천안에 간 적이 없는데 내 사인이 걸려있더라\"라고 말했다. 이어 \"'여기 형 때문에 손님이 바글바글하다. 장난 아니다'라고 하더라. 알고 보니 AI(인공지능)로 돌려서 '매운탕이 너무 맛있어요'라고 써놨더라\"라고 설명했다....",
+      "author": null,
+      "summary": "셰프 윤남노가 방문한 적 없는 천안의 한 횟집에 AI로 위조된 자신의 사인이 붙어 있었던 사실을 예능 프로그램에서 밝혔다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "f48da1f74e22",
+      "category": "economy",
+      "source": "동아일보 경제",
+      "region": "kr",
+      "title": "1255회 로또 1등 각 20억씩…자동 10명·수동 4명",
+      "link": "https://www.donga.com/news/Economy/article/all/20261219/135230404/1",
+      "publishedAt": "2026-12-19T12:23:19.000Z",
+      "description": "19일 제1255회 동행복권 로또 추첨 결과 4, 14, 16, 23, 31, 45가 1등 당첨 번호로 결정됐다. 2등 보너스 번호는 27이다.6개 번호를 모두 맞춘 1등 당첨자는 14명이다. 각각 20억3866만849원을 받는다. 5개 번호와 보너스 번호를 맞춘 2등은 73명으로 당첨금은 6516만2676원이다.5개 번호를 맞춘 3등 3266명은 각각 145만6484원을 받는다. 4개 번호를 맞춘 4등 당첨자 16만5982명은 5만원씩, 3개 번호를 맞춘 5등 당첨자 260만4574명은 5000원씩 가져간다.1등 당첨자 14명 중 자동 선택은 10명이다. 판매점은 ▲삼월쇼핑(부산 부산진구 가야대로784번길 33) ▲부일카서비스(부산 동구 자성로133번길 35) ▲대박천하마트(인천 부평구 굴포로 48) ▲동성슈퍼(울산 울주군 북문1길 7 101호) ▲럭키복권(경기 평택시 서동대로 1207 1층) ▲파주조인(경기 파주시 혜음로 1138-1 101호) ▲로또 복권방(경기 양주시 칠",
+      "author": null,
+      "summary": "제1255회 로또 1등 당첨자 14명이 각각 약 20억3866만 원씩 획득했으며, 이 중 자동 선택이 10명이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "d7266bb3f8ec",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "2주 남은 병오년…'KDB생명 매각', '중앙피앤아이·홀딩스 회생' 성과 낼까 [M&A복덕방]",
+      "link": "https://www.mk.co.kr/news/stock/12238426",
+      "publishedAt": "2026-12-19T10:52:20.000Z",
+      "description": "올해를 2주 남긴 다음주 인수·합병(M&A) 시장에서는 중앙그룹 회생 계열사 두 곳의 회생계획안 제출이 예정돼 있다. 중앙피앤아이와 중앙홀딩스는 오는 22일까지 서울회생법원에 회생..",
+      "author": "매일경제",
+      "summary": "중앙그룹의 회생 계열사인 중앙피앤아이와 중앙홀딩스가 오는 22일까지 서울회생법원에 회생계획안을 제출할 예정이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "7a866f68266b",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "\"원전도 무탄소\"라던 정부…전기차 보조금 우대선 '쏙' 뺐다",
+      "link": "https://www.mk.co.kr/news/economy/12238413",
+      "publishedAt": "2026-12-19T09:20:36.000Z",
+      "description": "무탄소발전 연계 국비 차등 검토 재생에너지 호남이 영남의 1.7배 원전 포함시 영남이 호남의 2.3배정부가 내년부터 재생에너지 생산이 많은 지역에 전기차 구매 보조금을 더 주기로 ..",
+      "author": "매일경제",
+      "summary": "정부가 내년부터 재생에너지 생산이 많은 지역에 전기차 구매 보조금을 차등 지급하기로 결정했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b5416d5a4385",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "소매 협회 \"늦은 크리스마스 쇼핑 증가 필수\"",
+      "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T09:01:46.000Z",
+      "description": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+      "author": null,
+      "summary": "스코틀랜드 소매 협회가 연말 쇼핑 급증이 필수적이라며, 생활비 위기로 인한 판매 부진 극복을 강조했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "03b4c3183ca0",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "\"이게 맞나요?\"…은행권 쏟아지는 AI비서 전화, AI상담원이 받을 준비",
+      "link": "https://www.mk.co.kr/news/economy/12238404",
+      "publishedAt": "2026-12-19T08:54:39.000Z",
+      "description": "[금융라운지] AI전화 한달새 2천건↑ AI콜봇 기술개발 나서 신한銀 상담시간 제한 자체 가이드라인 마련은행 콜센터에 인공지능(AI) 비서가 대신 걸어오는 전화가 쏟아지면서 금융권..",
+      "author": "매일경제",
+      "summary": "은행권에 AI 비서가 거는 전화가 한 달에 2000건 이상 쌓이면서, 금융권이 AI 콜봇으로 대응하는 기술 개발에 나섰다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "7d9380c6cc17",
+      "category": "economy",
+      "source": "연합뉴스",
+      "region": "kr",
+      "title": "한은 노조, 정부·여당에 \"지방 이전 공개 토론 촉구\"",
+      "link": "https://www.yna.co.kr/view/AKR20261219050600002",
+      "publishedAt": "2026-12-19T07:28:44.000Z",
+      "description": "(서울=연합뉴스) 한지훈 기자 = 한국은행 노동조합은 19일 정부와 여당을 향해 \"다음 주 중앙은행 지방 이전을 발표하기 전에 노조와 공개 토론...",
+      "author": "한지훈",
+      "summary": "한국은행 노동조합이 중앙은행의 지방 이전을 발표하기 전에 노조와의 공개 토론을 촉구했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "6c71a132c2a7",
+      "category": "economy",
+      "source": "연합뉴스",
+      "region": "kr",
+      "title": "도공, 여주휴게소 청년창업 매장에 '사라다빵'…공개 경연 선정",
+      "link": "https://www.yna.co.kr/view/AKR20261219049900053",
+      "publishedAt": "2026-12-19T07:18:11.000Z",
+      "description": "(김천=연합뉴스) 윤관식 기자 = 한국도로공사는 여주휴게소 청년창업 매장 공개 경연을 통해 입점 업체를 선정했다고 19일 밝혔다.",
+      "author": "윤관식",
+      "summary": "한국도로공사가 여주휴게소 청년창업 매장 공개 경연을 통해 '사라다빵'을 운영할 입점 업체로 선정했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "27ecfdb42ce0",
+      "category": "economy",
+      "source": "동아일보 경제",
+      "region": "kr",
+      "title": "서울대 텝스 개인정보 유출…홈페이지 일시 폐쇄, 시험 접수 연장",
+      "link": "https://www.donga.com/news/Society/article/all/20261219/135230011/1",
+      "publishedAt": "2026-12-19T03:27:00.000Z",
+      "description": "서울대 주관 공인영어시험인 텝스(TEPS)가 개인정보 유출 사고를 인지하고 홈페이지를 일시적으로 폐쇄했다.서울대 텝스관리위원회는 19일 공식 블로그를 통해 유출 사고를 알리며 “개인정보를 안전하게 보호하지 못해 심려와 불편을 끼쳐 드린 점을 깊이 사과드린다”고 밝혔다.이번에 유출된 항목으로는 아이다와 성명, 생년월일, 휴대전화번호, 내부 관리용 고유번호 등이 포함됐다.관리위원회에 따르면 지난 14일부터 16일까지 개인정보가 유출됐으며 위원회 측은 17일 오후 3시께야 유출 사실을 인지한 것으로 나타났다.이에 위원회 측은 “추가 피해 방지를 위해 해당 웹서비스의 내외부 접근을 즉시 차단했다”며 “현재 원인 분석 및 보안 보완 조치를 진행 중”이라고 설명했다.이와 함께 개인정보 유출이 확인된 회원에 대해선 개별 메시지로 안내 및 사과하는 한편, 다음달 9일에 예정된 제414회 정기시험에 대해서도 27일까지 정기 접수 기간을 늘리기로 했다.위원회 측은 “서비스 이용에 불편과 걱",
+      "author": null,
+      "summary": "서울대 텝스(TEPS)가 14~16일 아이디·성명·생년월일 등 개인정보 유출 사고를 겪고 홈페이지를 폐쇄했으며, 정기시험 접수 기간을 27일까지 연장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "caed8d3e6078",
+      "category": "politics",
+      "source": "SBS 뉴스",
+      "region": "kr",
+      "title": "\"한국, 돈 많이 벌어\"…더 큰 청구서 내민 트럼프",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900903",
+      "publishedAt": "2026-12-19T14:03:00.000Z",
+      "description": "보신 것처럼, 트럼프 대통령은 한미동맹의 핵심인 주한미군 철수까지 거론하면서 무역 적자를 해소를 압박하고 있습니다. 이미 우리가 투자한다고 발표된 규모만 해도 상당한데, 더 큰 청구서를 내민 겁니다.이어서 전연남 기자입니다.",
+      "author": "yeonnam@sbs.co.kr(전연남)",
+      "summary": "트럼프가 주한미군 철수를 거론하며 한국의 무역 적자 해소를 압박하고 더 큰 청구서를 제시했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "fb4b40cca515",
+      "category": "politics",
+      "source": "연합뉴스 정치",
+      "region": "kr",
+      "title": "[한미정상회담] 李대통령 \"한반도 평화 위한 피스메이커 역할 뒷받침\"",
+      "link": "https://www.yna.co.kr/view/AKR20261219061400001",
+      "publishedAt": "2026-12-19T13:52:28.000Z",
+      "description": "(서울=연합뉴스) 최주성 기자 = 이재명 대통령은 19일 열린 한미정상회담에 대해 \"한반도 평화를 위한 트럼프 대통령님의 꾸준한 관심과 노력에 ...",
+      "author": "최주성",
+      "summary": "이재명 대통령이 한미정상회담에서 한반도 평화를 위한 트럼프 대통령의 꾸준한 관심과 노력을 평가했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "8b679f059089",
+      "category": "politics",
+      "source": "연합뉴스 사회",
+      "region": "kr",
+      "title": "제주도산지에 대설주의보",
+      "link": "https://www.yna.co.kr/view/AKR20261219061000527",
+      "publishedAt": "2026-12-19T13:00:13.000Z",
+      "description": "(제주=연합뉴스) 기상청은 19일 오후 9시 55분을 기해 제주도산지에 대설주의보를 발효한다고 밝혔다.",
+      "author": "기상뉴스",
+      "summary": "기상청이 19일 오후 9시 55분을 기해 제주도산지에 대설주의보를 발효했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "29ff4ccc8430",
+      "category": "politics",
+      "source": "노컷뉴스",
+      "region": "kr",
+      "title": "예순아홉에 떠난 연극계 거장 윤석화 1주기",
+      "link": "https://www.nocutnews.co.kr/news/6624383",
+      "publishedAt": "2026-12-19T12:48:42.000Z",
+      "description": "한국 연극과 뮤지컬계에 선명한 족적을 남긴 배우 윤석화가 오늘(19일) 1주기를 맞았다. 윤석화는 지난해 12월 19일 오전 10시쯤 서울 서대문구 신촌세브란스병원에서 유족이 지켜보는 가운데 세상을 떠났다. 2022년 악성 뇌종양 수술을 받고 투병하던 중이었다. 향년 69세. 1956년 서울에서 태어난 윤석화는 1975년 연극 '꿀맛'으로 데뷔한 후 '아가씨와 건달들' '토요일밤의 열기' '브로드웨이 42번가' '신의 아그네스' '윤석화의 시간이 흐를수록' '베니스의 상인' '윤석화의 사랑은 계속됩니다 - 엄마로 살아보니까' '나는 너다' '윤석화의 먼 그대' '마스터 클래스' '햄릿' '세 여자 이야기 - 강릉' '딸에게 보내는 편지' '해롤드와 모드' '자화상' 등 다수 작품으로 무대에 올랐다. 한국 뮤지컬의 상징적인 존재로 꼽히는 '명성황후'에서 초대 명성황후 역할을 맡아 눈길을 끌었다. 드라마 '불새' '우리가 만난 기적' '날 녹여주오' '우수무당 가두심'과 영화 '레테의 연가' '돌아온 영웅 홍길동' '봄, 눈' 등에도 출연했다. 특히 만화영화 '홍길동 95'에서는 차돌바위 역할을 맡은 것뿐 아니라 기획과 각본 등 제작에도 참여했다. 경영난을 겪던",
+      "author": null,
+      "summary": "한국 연극과 뮤지컬계의 거장 윤석화 배우가 지난해 12월 19일 향년 69세로 타계했으며, 뮤지컬 '명성황후'를 비롯해 많은 작품으로 한국 뮤지컬의 상징적 존재로 꼽혔다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "e8f1c62d4f0a",
+      "category": "politics",
+      "source": "연합뉴스 정치",
+      "region": "kr",
+      "title": "국힘, 대구 국토대장정·서울 시민문화제…탄핵반대 주말 여론전(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261219033701001",
+      "publishedAt": "2026-12-19T12:40:55.000Z",
+      "description": "(서울=연합뉴스) 박형빈 기자 = 국민의힘은 주말인 19일 조희대 대법원장 탄핵을 규탄하는 국토대장정 출정식과 시민문화제를 대구와 서울에서 잇달...",
+      "author": "박형빈",
+      "summary": "국민의힘이 조희대 대법원장 탄핵을 규탄하는 국토대장정 출정식과 시민문화제를 대구와 서울에서 개최했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "6cc96a5082bb",
+      "category": "politics",
+      "source": "경향신문 사회",
+      "region": "kr",
+      "title": "로또 1등 당첨번호 '4, 14, 16, 23, 31, 45'···보너스 '27'",
+      "link": "https://www.khan.co.kr/article/202612192041001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+      "publishedAt": "2026-12-19T11:41:00.000Z",
+      "description": "로또 추첨 결과.제1255회 로또복권 1등 당첨번호는 ‘4, 14, 16, 23, 31, 45’로 정해졌다. 2등 보너스 번호는 ‘27’이다.19일 로또복권 운영사 동행복권에 따르면 6개 번호를 모두 맞힌 1등은 14명으로 각각 20억3866만849원을 받는다.번호 5개와 보너스 번호를 맞힌 2등은 73명으로 1인당 6516만2676원, 번호 5개를 맞힌 ···",
+      "author": "윤기은 기자",
+      "summary": "제1255회 로또복권 1등 당첨번호는 4, 14, 16, 23, 31, 45이고 보너스 번호는 27로, 14명이 각각 약 20억 3866만 원을 받는다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "9db1f83a512e",
+      "category": "politics",
+      "source": "조선일보",
+      "region": "kr",
+      "title": "서수연♥이필모, 자식 농사 대박 터졌다··· 아들 바이올린 콩쿠르 2위",
+      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/19/GEZWCMTDGM4TKYJYMZRWEOLCHE/",
+      "publishedAt": "2026-12-19T11:16:00.000Z",
+      "description": "[OSEN=오세진 기자] CEO 서수연이 남편 이필모와 함께 특별한 나들이에 나섰다. 바로 큰 아들 담호의 콩쿠르에 참석한 것이다.19일 서수연은 자신의 소셜 계정에 오랜만에 온 가족의 모습을 담은 사진을 공개했다. 이날 서수연은 비둘기빛 컬러의 퍼 코트를 입어 차분하면서도 우아한 느낌을 자아냈다.서우연은 \"이담호 첫 콩쿠르. 작년에 취미로 시작한 바이올린",
+      "author": "OSEN",
+      "summary": "CEO 서수연의 아들 이담호가 작년에 취미로 시작한 바이올린 콩쿠르에서 2위를 차지했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "5ce11ed60205",
+      "category": "politics",
+      "source": "동아일보 정치",
+      "region": "kr",
+      "title": "시국선언 넘어 광장으로 나오는 학생들…與 우려가 현실로",
+      "link": "https://www.donga.com/news/Politics/article/all/20261219/135230355/2",
+      "publishedAt": "2026-12-19T10:10:00.000Z",
+      "description": "조희대 대법원장 탄핵소추를 규탄하는 대학가 목소리가 시국선언을 넘어 학생총회로 이어지고 있다. 고려대 학생총회가 조 대법원장 탄핵소추를 규탄하는 입장을 새벽 시간대 공식 의결한 것을 기점으로 서울 주요 대학들의 집단행동이 본격화하면서 조 대법원장 탄핵 사태의 분수령이 될 것이란 전망이 나온다. 이번 탄핵을 강행했던 더불어민주당 등 범여권이 우려했던 상황이 현실화 됐다는 평가도 나온다.● 고려대서 시작…연세대-서울대 잇달아 소집19일 연세대 총학생회에 따르면 연세대 중앙운영위원회(중운위)는 22일 0시 연세대 신촌캠퍼스 중앙도서관 앞 잔디광장에서 학생총회를 소집한다. 중운위원 3분의 2 이상의 요구로 ‘대법원장 탄핵소추안 가결에 대한 학생사회 규탄 결의’ 안건이 상정된 것으로 알려졌다. 중운위원 19명은 학생총회 소집 및 안건 상정 공고문에 이름을 올렸다. 개의 정족수는 재적 학생의 10분의 1(약 3000명) 이상이다. 서울대에서는 18일 진행된 전체학생총회 소집을 위한 연서명",
+      "author": null,
+      "summary": "조희대 대법원장 탄핵을 규탄하는 대학가의 움직임이 시국선언을 넘어 학생총회로 확대되었으며, 고려대에 이어 연세대와 서울대에서도 집단행동이 본격화했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "6865a6ea1bc1",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "한동훈 \"저질 민주주의에 민주공화국 헌정 체계 무너져\" ···도심서 조희대 탄핵 찬반 집회",
+      "link": "https://www.khan.co.kr/article/202612191828001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-12-19T09:28:00.000Z",
+      "description": "19일 서울 여의도 국회 본청 앞 계단에서 열린 시국선언 만민공동회에서 무소속 한동훈 의원이 발언하고 있다. 연합뉴스조희대 대법원장 탄핵소추안이 국회에서 가결된 뒤 두 번째 주말인 19일 서울 도심 곳곳에서 탄핵 찬반 집회가 이어졌다.시민단체 사법파괴저지국민행동은 이날 오후 2시 서울 영등포구 국회의사당 본청 앞 계단에서 ‘민주공화정을 지키는 시국선언 만민···",
+      "author": "윤기은 기자",
+      "summary": "조희대 대법원장 탄핵안 가결 후 두 번째 주말인 19일 서울 도심 곳곳에서 탄핵을 반대하는 집회들이 개최됐다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "726117e4082c",
+      "category": "politics",
+      "source": "서울신문",
+      "region": "kr",
+      "title": "李대통령, 트럼프에 '맞춤형' 황금빛 드라이버 선물…멜라니아에겐 봉황 장식 비녀",
+      "link": "https://www.seoul.co.kr/news/newsView.php?id=20261219500021",
+      "publishedAt": "2026-12-19T04:56:45.000Z",
+      "description": "이재명 대통령은 18일(현지시간) 미국 플로리다주 웨스트팜비치 마러라고 리조트에서 열린 4차 한미 정상회담을 기념해 도널드 트럼프 미국 대통령에게 특별히 맞춤형으로 제작된 골프채와 공, 모자 등 국산 골프용품을 선물했다. 청와대는 “이재명 정부 출범 이후 ‘한미동맹의 황금기’를 열자는 의미를 담아 선물해온 금빛 거북선 모형, 신라 금관 모형에 이어 선택된 황금빛 드라이버에는 ‘45, 47대 미국 대통령 도널드 트럼프’를 각인했다”고 설명했다. 골프공은 2022년 미국 세계기록위원회(World Record Committee, WRC)에서 ‘세계 최장 비거리 골프공’이라는 타이틀을 얻은 제품으로, 장타자인 트럼프 대통령의 선호와 취향을 고려했다고 한다. 골프공은 태극기와 성조기, 백악관 휘장과 45＆47대 미국 대통령이라는 문구 등으로 디자인됐다. 트럼프 대통령을 위한 골프 모자는 ‘The Golden Alliance, USA-ROK(황금빛 동맹, 미국-한국)’ 문구에, 태극기와 성조기의 공통색을 활용해 만들어졌다. 이번 선물은 2026 대한골프협회 국가대표 공식 후원사이자 2026 아이치·나고야 아시안게임에서 국가대표 선수단 용품을 지원했던 국산 브랜드(코오롱",
+      "author": "마이애미 김진아 기자",
+      "summary": "이재명 대통령이 한미 정상회담을 기념해 트럼프 대통령에게 한글 각인이 된 맞춤형 황금빛 드라이버와 골프공, 모자 등을 선물했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "52335cfd9735",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "밀레이, 트럼프와 회동 불발…美 사흘 더 머물렀지만 빈손 귀국",
+      "link": "https://www.yna.co.kr/view/AKR20261219061500009",
+      "publishedAt": "2026-12-19T14:47:26.000Z",
+      "description": "(부에노스아이레스=연합뉴스) 김선정 통신원 = 하비에르 밀레이 아르헨티나 대통령이 주요 20개국(G20) 정상회의 참석을 위해 미국 마이애미를 ...",
+      "author": "김선정",
+      "summary": "아르헨티나 하비에르 밀레이 대통령이 미국 마이애미 방문 중 트럼프 대통령과의 회동을 성사시키지 못한 채 귀국했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "3c0d751925a5",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "아르헨 실업률 8.3%…밀레이 긴축정책에 산업·기업 붕괴 가속",
+      "link": "https://www.yna.co.kr/view/AKR20261219061100009",
+      "publishedAt": "2026-12-19T14:36:46.000Z",
+      "description": "(부에노스아이레스=연합뉴스) 김선정 통신원 = '남미의 트럼프' 하비에르 밀레이 아르헨티나 대통령의 긴축정책 여파로 기업 폐업과 산업 위축이 이...",
+      "author": "김선정",
+      "summary": "밀레이 아르헨티나 대통령의 긴축정책으로 실업률이 8.3%에 달하면서 기업 폐업과 산업 위축이 가속화되고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "9b4e6c73415d",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "베를린 성탄마켓 테러 모의 IS 추종자 체포",
+      "link": "https://www.yna.co.kr/view/AKR20261219061700082",
+      "publishedAt": "2026-12-19T14:35:36.000Z",
+      "description": "(베를린=연합뉴스) 김계연 특파원 = 독일 베를린 등지의 크리스마스 마켓을 겨냥해 테러를 계획했다고 의심받는 이슬람국가(IS) 추종자가 체포됐다...",
+      "author": "김계연",
+      "summary": "독일 베를린의 크리스마스 마켓에 대한 테러를 계획한 혐의로 이슬람국가(IS) 추종자가 체포되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "ee3f754a4e16",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "윌리엄 왕자의 환경상 어스샷상이 2027년 시드니에서 개최된다",
+      "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T13:01:23.000Z",
+      "description": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "author": null,
+      "summary": "웨일스의 왕자 윌리엄이 2027년 시드니에서 환경상 어스샷상(Earthshot Prize)이 개최될 것이라며 호주가 지구 문제의 최전선에 있다고 밝혔다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "accd87424c00",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "듄 배급사, 의상 디자이너 발언 논란으로 중국 시사회 취소 후 사과",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T12:37:58.000Z",
+      "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "author": null,
+      "summary": "영화 '듄'의 배급사가 의상 디자이너의 발언으로 중국 시사회가 취소되고 여러 도시 영화관이 선예매를 중단한 사건에 대해 사과했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "a92187d4257e",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "니제르 마하미드 아랍인 대량 추방으로 대규모 난민 발생",
+      "link": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-19T12:34:00.000Z",
+      "description": "The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persist.",
+      "author": null,
+      "summary": "니제르에서 마하미드 아랍인들이 대량 추방되어 나이지리아와 차드에 걸쳐 수천 명이 대규모 이주하면서 정체성과 보안 문제가 대두되고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "c0041fb74425",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "남편 사별 미망인들이 친족의 재산 약탈로 고통받다",
+      "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+      "publishedAt": "2026-12-19T11:58:09.000Z",
+      "description": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
+      "author": "Sophie Neiman",
+      "summary": "케냐를 포함한 많은 국가에서 남편을 잃은 미망인들이 재산 몰수 등의 부정의를 겪고 있으며 그들의 권리 보호 캠페인이 진행 중이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "8d482fff0427",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "베를린, 크리스마스 마켓 테러 공격 10주년 추도",
+      "link": "https://www.dw.com/en/germany-news-berlin-marks-10-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-19T10:48:00.000Z",
+      "description": "Germany is honoring the victims of a terror attack on Christmas revelers 10 years ago. Chancellor Friedrich Merz says it \"left deep wounds.\" DW has more.",
+      "author": null,
+      "summary": "독일이 10년 전 크리스마스 마켓 테러 공격으로 인한 피해자들을 추도하면서 총리 프리드리히 메르츠는 이것이 깊은 상처를 남겼다고 밝혔다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "ac590891a5b0",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "미국, 수천 명의 소말리아 난민 추방 가능성 제시",
+      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T07:27:23.000Z",
+      "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "author": null,
+      "summary": "미국 국무부가 소말리아 난민들이 미국에 '지속적인 테러 위협'을 초래한다고 주장하며 수천 명의 추방을 추진할 수 있음을 시사했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "2d2a1d8b0acb",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "이탈리아 신세대 평화운동가들, 유럽 재무장에 맞서 양심적 병역거부 촉구",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
+      "publishedAt": "2026-12-18T23:51:57.000Z",
+      "description": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
+      "author": "Megan Williams",
+      "summary": "유럽이 러시아의 우크라이나 침공에 대응해 재무장하는 가운데 이탈리아의 신세대 평화운동가들은 징병 거부와 양심적 병역거부를 촉구하고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "0ae86e8e9d84",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "미국의 손실은 세계 기후의 이득",
+      "link": "https://www.nytimes.com/video/opinion/100000011344061/americas-loss-is-the-worlds-climate-gain.html",
+      "publishedAt": "2026-12-19T14:20:59.000Z",
+      "description": "Ten years ago, the United States saw clean energy as a huge profit-making opportunity. But that enthusiasm faded once China won the race, argues David Wallace-Wells on “The Opinions.” Even if we didn’t win, he says, we should be celebrating China’s E.V. and solar achievements — because they’re a huge gain for the world.",
+      "author": null,
+      "summary": "미국이 청정에너지 경쟁에서 중국에 뒤졌지만, 세계 전체의 기후를 위해 중국의 전기차와 태양광 산업 성과를 축하해야 한다고 주장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "72cb735cb729",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "기후변화 공포 마케팅이 작동하지 않는다면 무엇이 답일까",
+      "link": "https://www.nytimes.com/2026/12/17/opinion/climate-change-politics-democrats.html",
+      "publishedAt": "2026-12-19T13:32:13.000Z",
+      "description": "We stopped talking about climate change. Politics can — and should — fix that.",
+      "author": "Astra Taylor, David Wallace-Wells and Derek Arthur",
+      "summary": "기후변화에 대한 공포감 조성이 사람들의 행동 변화를 유도하지 못했으므로, 정치가 나서서 기후변화 담론을 되살리고 실질적 행동을 촉구해야 한다고 주장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "affb7b428519",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "미국 자본주의의 부식되는 기초",
+      "link": "https://www.nytimes.com/2026/12/18/opinion/nvidia-capitalism-corporation-scandal.html",
+      "publishedAt": "2026-12-19T13:28:47.000Z",
+      "description": "Nvidia’s stumbles is accelerating a loss of American faith in corporations and capitalism itself.",
+      "author": "Suzanne Nossel",
+      "summary": "엔비디아 같은 대형 기업의 경영 위기가 미국인들의 기업과 자본주의 체제 자체에 대한 신뢰를 잠식하고 있다고 비판했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "6485ee1bc6e5",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "밥 우드워드의 비밀들",
+      "link": "https://www.nytimes.com/2026/12/19/opinion/bob-woodward-secrets.html",
+      "publishedAt": "2026-12-19T13:25:21.000Z",
+      "description": "They all dish to Bob Woodward, perhaps because they fear everyone else is dishing to Bob Woodward.",
+      "author": "Carlos Lozada",
+      "summary": "정치인들이 모두 저널리스트 밥 우드워드에게 비공개로 정보를 넘기는 이유는 다른 모든 정치인도 그렇게 하고 있을 거라는 두려움 때문이라고 지적했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "70178bd75022",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "트럼프와 그의 판사들 사이에 선 사람",
+      "link": "https://www.nytimes.com/2026/12/19/opinion/sheldon-whitehouse-senate-judiciary.html",
+      "publishedAt": "2026-12-19T13:24:32.000Z",
+      "description": "The Senate has the last word on judges. Sheldon Whitehouse appears to be itching to exercise his authority.",
+      "author": "Jeffrey Toobin",
+      "summary": "연방 판사 임명에 대한 최종 권한을 가진 상원이 있으며, 특히 Sheldon Whitehouse 의원이 이 권한을 적극적으로 행사할 준비를 하고 있다고 지적했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "4278b7309a98",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "AI가 이미 안전장치를 벗어났을 수도 있다",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/19/ai-may-already-have-jumped-its-guardrails/",
+      "publishedAt": "2026-12-19T13:09:25.000Z",
+      "description": "The encryption that guards markets and nuclear codes is starting to look fragile.",
+      "author": "David Ignatius",
+      "summary": "인공지능의 고도화로 인해 국제 금융시장과 핵무기 코드 등을 보호하는 암호화 기술의 안전성이 심각한 위협을 받고 있다고 우려했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "988095bf587c",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "아이들이 정말 원하는 장난감들",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/19/edith-pritchett-cartoon-children-toy-preferences-holiday-gifting/",
+      "publishedAt": "2026-12-19T12:30:00.000Z",
+      "description": "Why the robodog?",
+      "author": "Edith Pritchett",
+      "summary": "로봇개(robodog)가 현대 아이들의 선호 장난감으로 부상하는 현상의 의미를 질문하고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "994877e4f2bf",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "정부를 집어삼킨 포트홀",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/19/big-government-meets-its-limits-down-under/",
+      "publishedAt": "2026-12-19T12:15:00.000Z",
+      "description": "Australia’s most heavily taxed state delivers a lesson in the limits of big government.",
+      "author": "Editorial Board",
+      "summary": "호주의 가장 높은 세금을 거두는 주에서 도로 포트홀 같은 기본 인프라 관리마저 미흡한 사례를 들며 대규모 정부의 한계를 비판했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "320b0f335c22",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "유럽이 트럼프가 원한 우크라이나 정책을 펼쳤는데 이제 그가 불만인가",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/19/europes-growing-military-independence-changes-ukraine-dynamics/",
+      "publishedAt": "2026-12-19T10:45:00.000Z",
+      "description": "Washington’s leverage diminishes as Europe assumes more responsibility for its security.",
+      "author": "Editorial Board",
+      "summary": "유럽이 우크라이나 방어에 더 큰 책임을 맡으면서 미국의 외교적 영향력이 감소하고 있으며, 이는 워싱턴의 대유럽 협상력 약화를 보여준다고 지적했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "6744636405a2",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "웨스 무어와 조시 셰이피로, 학생 지원 문제로 갈라서다",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/18/wes-moore-josh-shapiro-diverge-federal-scholarship-tax-credits/",
+      "publishedAt": "2026-12-18T22:30:20.000Z",
+      "description": "Five fellow Democratic governors, and the D.C. mayor, refute Moore’s excuses in Maryland.",
+      "author": "Editorial Board",
+      "summary": "메릴랜드 주의 학생 지원 정책을 둘러싼 웨스 무어의 변명은 타당하지 않으며, 다른 민주당 주지사 5명과 DC 시장도 이에 반박한다고 주장했다.",
+      "summarySource": "llm"
+    }
+  ],
+  "summarizedAt": "2026-12-20T00:35:16.099Z",
+  "summaryStats": {
+    "llm": 50,
+    "fallback": 0,
+    "model": "claude-haiku-4-5"
+  }
+}
