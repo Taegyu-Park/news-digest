@@ -1,0 +1,902 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-22T03:02:10.036Z",
+  "categories": [
+    {
+      "id": "it",
+      "label": "IT·과학·AI"
+    },
+    {
+      "id": "economy",
+      "label": "경제·금융"
+    },
+    {
+      "id": "politics",
+      "label": "정치·사회"
+    },
+    {
+      "id": "world",
+      "label": "세계·국제"
+    },
+    {
+      "id": "editorial",
+      "label": "사설·칼럼",
+      "opinion": true,
+      "summaryMaxChars": 220
+    }
+  ],
+  "feedStatus": [
+    {
+      "source": "Ars Technica",
+      "category": "it",
+      "ok": true,
+      "matched": 2
+    },
+    {
+      "source": "Hacker News",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "TechCrunch",
+      "category": "it",
+      "ok": true,
+      "matched": 8
+    },
+    {
+      "source": "The Verge",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "블로터",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "전자신문",
+      "category": "it",
+      "ok": false,
+      "error": "fetch failed",
+      "matched": 0
+    },
+    {
+      "source": "ZDNet Korea",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "BBC Business",
+      "category": "economy",
+      "ok": true,
+      "matched": 6
+    },
+    {
+      "source": "The Guardian",
+      "category": "economy",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "매일경제 경제",
+      "category": "economy",
+      "ok": true,
+      "matched": 34
+    },
+    {
+      "source": "연합뉴스",
+      "category": "economy",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "경향신문 사회",
+      "category": "politics",
+      "ok": true,
+      "matched": 34
+    },
+    {
+      "source": "경향신문 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 20
+    },
+    {
+      "source": "노컷뉴스",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "서울신문",
+      "category": "politics",
+      "ok": true,
+      "matched": 12
+    },
+    {
+      "source": "연합뉴스 사회",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "연합뉴스 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 64
+    },
+    {
+      "source": "SBS 뉴스",
+      "category": "politics",
+      "ok": true,
+      "matched": 5
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "world",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "BBC World",
+      "category": "world",
+      "ok": true,
+      "matched": 23
+    },
+    {
+      "source": "NPR",
+      "category": "world",
+      "ok": true,
+      "matched": 3
+    },
+    {
+      "source": "The Guardian",
+      "category": "world",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "연합뉴스 국제",
+      "category": "world",
+      "ok": true,
+      "matched": 34
+    },
+    {
+      "source": "매일경제 증권",
+      "category": "economy",
+      "ok": true,
+      "matched": 35
+    },
+    {
+      "source": "경향신문 오피니언",
+      "category": "editorial",
+      "ok": true,
+      "matched": 14
+    },
+    {
+      "source": "NYT Opinion",
+      "category": "editorial",
+      "ok": true,
+      "matched": 9
+    },
+    {
+      "source": "The Guardian Opinion",
+      "category": "editorial",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "Washington Post Opinions",
+      "category": "editorial",
+      "ok": true,
+      "matched": 8
+    },
+    {
+      "source": "동아일보 사설",
+      "category": "editorial",
+      "ok": true,
+      "matched": 16
+    },
+    {
+      "source": "동아일보 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 22
+    },
+    {
+      "source": "조선일보",
+      "category": "politics",
+      "ok": true,
+      "matched": 8
+    },
+    {
+      "source": "동아일보 경제",
+      "category": "economy",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "머니투데이",
+      "category": "economy",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "Wired",
+      "category": "it",
+      "ok": true,
+      "matched": 11
+    },
+    {
+      "source": "DW News",
+      "category": "world",
+      "ok": true,
+      "matched": 16
+    }
+  ],
+  "items": [
+    {
+      "id": "c304cf275ca6",
+      "category": "it",
+      "source": "TechCrunch",
+      "region": "intl",
+      "title": "AT&T 고객 정보 대량 유출 후 미국 주정부들 5900만 달러 합의금 확보",
+      "link": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+      "publishedAt": "2026-12-21T14:56:40.000Z",
+      "description": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
+      "author": "Zack Whittaker",
+      "summary": "2024년 AT&T의 두 차례 데이터 유출로 수백만 고객 정보가 노출된 후, 미국 43개 주의 사법장관들이 소비자 피해 보상으로 합의금을 확보했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "9d5c7c324c85",
+      "category": "it",
+      "source": "TechCrunch",
+      "region": "intl",
+      "title": "AI 에이전트 Instinct, 아마존 쇼핑 가능하게... 결제는 Alexa 필수",
+      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "publishedAt": "2026-12-21T14:52:36.000Z",
+      "description": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+      "author": "Sarah Perez",
+      "summary": "Amazon과 AI 에이전트 Instinct가 협력해 아마존 쇼핑 브라우징이 가능해졌지만, 최종 결제 완료는 Alexa를 통해야 한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "0f46d47e2b10",
+      "category": "it",
+      "source": "Ars Technica",
+      "region": "intl",
+      "title": "새로운 심장질환 진료 지침, 평생 예방 강조 방향으로 개정",
+      "link": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
+      "publishedAt": "2026-12-21T14:41:07.000Z",
+      "description": "New guidelines place greater emphasis on preventing cardiovascular disease throughout life.",
+      "author": "Sumeet Khetarpal, Azariyas Challa, Joseph Chung",
+      "summary": "새로운 심장질환 진료 지침이 평생에 걸친 심혈관질환 예방을 더욱 강조하는 방향으로 개정됐다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "e83611b2fea1",
+      "category": "it",
+      "source": "TechCrunch",
+      "region": "intl",
+      "title": "OpenAI의 'Perplexity' AI 성능 측정법, 연구자들은 한계 지적",
+      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "publishedAt": "2026-12-21T14:34:10.000Z",
+      "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "author": "Aditya Mehta",
+      "summary": "Perplexity는 최신 AI 모델의 성능을 정확히 측정할 방법을 제시하지만 모든 측면을 완전히 포괄하지는 못한다고 연구자들이 지적했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "12ce2ce351f0",
+      "category": "it",
+      "source": "Ars Technica",
+      "region": "intl",
+      "title": "미국인들 데이터센터 반대 투표 후 2027년 AI 과제 남겨",
+      "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "publishedAt": "2026-12-21T12:00:51.000Z",
+      "description": "Big AI questions loom for 2027 after Americans beat back data centers.",
+      "author": "Ashley Belanger",
+      "summary": "미국인들이 데이터센터 건설 투표에서 반대한 이후 AI의 미래와 관련해 2027년을 향한 중요한 과제들이 남아있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "5cb9dd34ffee",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "영화 'Artificial', AI 업계 지도자들 비판하며 위험성 경고",
+      "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "description": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+      "author": "John Semley",
+      "summary": "영화 'Artificial'는 OpenAI CEO Sam Altman을 비롯한 AI 업계 지도자들을 조롱하면서 그들의 무분별함과 AI의 위험성을 드러낸다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "6bc9224e791e",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "최고의 스마트 체스판 2026: Chessnut, Millennium 등",
+      "link": "https://www.wired.com/story/best-smart-chess-boards/",
+      "publishedAt": "2026-12-21T11:45:00.000Z",
+      "description": "I played the ultimate game of strategy on a variety of smart chess boards to find the best for online and in person matches.",
+      "author": "Simon Hill",
+      "summary": "여러 스마트 체스판을 직접 사용해본 결과를 바탕으로 온라인 및 오프라인 경기에 최적인 제품들을 평가했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "5a1cd20dfdbd",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "동지의 과학과 전 세계 문화권의 다양한 축제",
+      "link": "https://www.wired.com/story/winter-solstice/",
+      "publishedAt": "2026-12-21T11:30:00.000Z",
+      "description": "Here’s what happens on the longest night of the year—in the solar system and across different cultures here on Earth.",
+      "author": "Reece Rogers",
+      "summary": "올해 가장 긴 밤인 동지의 과학적 의미와 전 세계 문화권에서의 다양한 축제 방식을 설명했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "05d1fcb64560",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "부자들은 이제 선거를 돈으로 살 수 없다",
+      "link": "https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "description": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
+      "author": "Tess Owen",
+      "summary": "부유한 미국 기술 리더들이 중간선거에 막대한 자금을 투입했으나 큰 패배를 입었으며, 이는 2028년으로 향하는 정치 변화의 신호로 평가된다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "53b50c02e22b",
+      "category": "it",
+      "source": "TechCrunch",
+      "region": "intl",
+      "title": "인도에서 AI 붐타고 점성술 앱이 데이팅 앱 추월",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "publishedAt": "2026-12-21T01:00:00.000Z",
+      "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "author": "Jagmeet Singh",
+      "summary": "인도에서 1월부터 11월 사이 점성술 앱 다운로드가 100% 이상 증가한 반면 데이팅 앱은 15% 감소했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "85fd9bb32ecf",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "이찬진 \"일부 소규모 ETF 상폐방안 논의…단종레 도입 못막은 것 지금도 후회\"",
+      "link": "https://www.mk.co.kr/news/stock/12239753",
+      "publishedAt": "2026-12-21T12:57:54.000Z",
+      "description": "“거래급감에 상장유지 의미없어져” 내년 1월 금융지주 승계절차 검증금융당국이 소규모 단일종목 레버리지 상장지수펀드(ETF)의 상장폐지 절차를 간소화하는 방안을 논의하고 있다. 지난..",
+      "author": "매일경제",
+      "summary": "금융감독원이 거래량이 급감한 소규모 단일종목 레버리지 ETF의 상장폐지 절차를 간소화하는 방안을 논의 중이며, 이찬진 원장은 단종 레버리지 도입을 막지 못한 것을 후회하고 있다고 밝혔다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "374494424f44",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "\"하루에 순이익 548억씩 냈습니다\"…4대금융 20조 벌어들인 돈줄 어디",
+      "link": "https://www.mk.co.kr/news/economy/12239714",
+      "publishedAt": "2026-12-21T11:57:11.000Z",
+      "description": "지난해 18조원서 12% 늘어 주택담보 등 가계대출 막히자 기업비중 늘려 이자이익 방어 점포·인력 줄여 비용도 효율화 내년 순익 증가율 둔화 전망올해 4대 금융지주(KB·신한·하나..",
+      "author": "매일경제",
+      "summary": "올해 4대 금융지주의 순이익이 지난해보다 12% 증가한 20조원을 기록했으며, 가계대출 규제로 기업대출 비중을 늘리고 비용 효율화를 추진했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "599751df63ef",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "삼전닉스 보유 한국이 경제성과 2위…1위는 짐작도 못한 '이 나라'",
+      "link": "https://www.mk.co.kr/news/world/12239667",
+      "publishedAt": "2026-12-21T11:01:44.000Z",
+      "description": "英 이코노미스트지 선정 韓, AI인프라 투자 붐 특수한국이 영국 시사주간지 이코노미스트가 선정한 올해 가장 뛰어난 경제 성과를 거둔 국가 2위에 올랐다. 인공지능(AI) 인프라스트..",
+      "author": "매일경제",
+      "summary": "한국이 영국 이코노미스트가 선정한 올해 가장 뛰어난 경제성과 국가 2위에 올랐으며, AI 인프라 투자 붐의 특수를 누렸다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "641cb057cd78",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "남동 수도 주주들이 매각 옵션 검토 중",
+      "link": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T10:50:14.000Z",
+      "description": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
+      "author": null,
+      "summary": "남동 수도의 주주들이 회사 매각 등의 선택지를 검토 중이며, 협상이 초기 단계라고 발표했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "459ea58f40e6",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "'민주적 정당'이라는 믿음의 동굴을 나오며 [논설실 Pick]",
+      "link": "https://www.mk.co.kr/news/economy/12239618",
+      "publishedAt": "2026-12-21T09:51:37.000Z",
+      "description": "민주·약자 보호 낡은 믿음에 갇혀 있을 때, 청년들은 숙의의 지혜로 동굴의 어둠을 깼다. 여당은 이들에게 표를 달라고 할 염치 있는가.50대에 접어든 필자에게 민주당은 기대를 ..",
+      "author": "매일경제",
+      "summary": "청년층의 숙의 민주주의가 기존 정당의 '민주적 정당'이라는 낡은 믿음의 동굴에서 깨어났다는 의견을 제시했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "4d529b69dc34",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "서초 아파트 팔고 ETF 산 이찬진 \"10억 이익이었다가 지금 '제로베이스'일듯\"",
+      "link": "https://www.mk.co.kr/news/stock/12239598",
+      "publishedAt": "2026-12-21T08:57:08.000Z",
+      "description": "거래량 추락한 단종레 상폐 가능성 언급 “삼전닉스 변동성, 6~7월보다 더 심해” 가계대출 규제엔 “내년도 총량관리 필요”이찬진 금융감독원장이 삼성전자와 SK하이닉스 단일종목 레버..",
+      "author": "매일경제",
+      "summary": "이찬진 금융감독원장이 단일종목 레버리지 ETF의 거래량 급락으로 10억원의 이익이 소실될 수 있으며, 삼성전자와 SK하이닉스의 변동성이 더 심해졌다고 평가했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "1ff82b05c0e5",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "25년동안 쉬지않고 샀다…韓, 美주식 1천조원 보유",
+      "link": "https://www.mk.co.kr/news/stock/12239591",
+      "publishedAt": "2026-12-21T08:43:59.000Z",
+      "description": "한국 투자자들이 올해까지 25년 연속으로 미국 주식을 순매수하는 대기록을 세우게 됐다. 2002년 시작한 순매수 행렬은 글로벌 금융위기나 코로나19 팬데믹이 발생했을 때도 멈추지 ..",
+      "author": "매일경제",
+      "summary": "한국 투자자들이 2002년부터 올해까지 25년 연속으로 미국 주식을 순매수하여 총 1천조원을 보유하게 되었으며, 금융위기나 팬데믹 시에도 매수를 계속했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "cf7b09005273",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "일학개미들도 보안株 쓸어담아 … 이달 들어 40% 넘게 오른 곳도",
+      "link": "https://www.mk.co.kr/news/stock/12239582",
+      "publishedAt": "2026-12-21T08:43:50.000Z",
+      "description": "국내외에서 해킹 사고가 잇따르고 인공지능(AI) 발전에 따른 기존 암호체계의 안전성 우려가 커지면서 일본 증시에서도 사이버보안 관련주가 급등하고 있다. 일학개미들도 이달 들어 주..",
+      "author": "매일경제",
+      "summary": "국내외 해킹 사고 증가와 AI 발전에 따른 암호체계 안전성 우려로 일본 증시의 사이버보안 관련주가 급등하고 있으며, 개인투자자들도 이달 들어 40% 이상 오른 종목을 매수했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "fe5242bb5e0c",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "논란의 공원주택 판매 수수료, 폐지될 수 있어",
+      "link": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T05:59:06.000Z",
+      "description": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
+      "author": null,
+      "summary": "정부가 공원주택 부문의 10% 판매 수수료 체계를 검토한 결과, 이 수수료 제도가 폐지될 가능성이 있다고 발표했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "a04470370488",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "크리스마스 행사에서 수백 명에게 무료 식사 제공",
+      "link": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T05:49:49.000Z",
+      "description": "A successful festive appeal has ensured 300 people receive Christmas dinner and donated essentials.",
+      "author": null,
+      "summary": "성공적인 휴일 모금 캠페인으로 300명이 크리스마스 저녁 식사와 기부금 지원을 받았다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "8259e29b9d3f",
+      "category": "politics",
+      "source": "서울신문",
+      "region": "kr",
+      "title": "與·법원행정처 정면충돌… \"계엄 회의록 내라\" \"권력남용\"",
+      "link": "https://www.seoul.co.kr/news/newsView.php?id=20261222003002",
+      "publishedAt": "2026-12-21T14:58:12.000Z",
+      "description": "與 “법원서 있었던 일 국민 알아야” 曺 대리인단 측 전관 문제도 지적 노경필 “탄핵 한 축의 요구 안 돼” 與 주도 ‘국감 선서 거부’ 曺 고발 국힘 “민주, 탄핵 사유 입증하라” 더불어민주당 주도로 21일 열린 국회 법제사법위원회의 현안질의에서는 민주당과 법원행정처가 정면충돌했다. 민주당 의원들이 12·3 비상계엄 당시 조희대 대법원장의 대응에 관한 회의 자료 일체를 제출하라고 요구하자 노경필 법원행정처장은 “직권남용”, “권력 남용”이라고 반발했다. 노 처장은 이날 법사위 전체회의에서 김용민 민주당 의원이 대법원에 조 대법원장 해명 관련 서류 제출을 요구하는 안건 추가 상정을 요구하자 작심한 듯 “권력 남용”이라고 지적했다. 노 처장은 “탄핵 심판의 한 당사자가 탄핵 심판 절차에 의하지 아니하고 탄핵 심판정이 아닌 곳에서 국회 권력에 의해서 자료 제출 요구하는 것은 권력 남용”이라며 “탄핵 심판 절차에 의해서 (헌법재판소에) 자료 제출이 돼야 한다”고 강조했다. 노 처장은 “이미 탄핵 심판이 시작되었기 때문에 모든 내용은 탄핵 심판정에서 밝혀져야 된다”고도 했다. 그러나 당연직 국회 탄핵소추위원인 서영교 법사위원장은 “법원에서 있었던 일들은 법사위에서 ",
+      "author": "강윤혁·김주연 기자",
+      "summary": "민주당이 비상계엄 당시 조희대 대법원장의 대응 회의 자료를 요구하자, 법원행정처는 이를 \"권력 남용\"이라며 반발하고 탄핵 심판 절차를 통해 제출해야 한다고 주장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "2cf55bbc3d0a",
+      "category": "politics",
+      "source": "경향신문 사회",
+      "region": "kr",
+      "title": "'이 대통령 모교' 중앙대, 학생총회 열고 '조희대 탄핵 규탄' 가결···찬성률 89.9%",
+      "link": "https://www.khan.co.kr/article/202612212355001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+      "publishedAt": "2026-12-21T14:55:00.000Z",
+      "description": "21일 서울 동작구 중앙대학교에서 열린 학생총회에서 학생들이 ‘국회의 조희대 대법원장 탄핵소추안 가결에 대한 규탄 결의에 관한 건’에 대해 표결하고 있다. 해당 안건은 참석자 2천803명 중 찬성 2천521표, 반대는 7표, 기권 275표로 가결됐다. 연합뉴스이재명 대통령 모교인 중앙대 학생들이 13년 만에 학생총회를 열고 국회의 조희대 대법원장 탄핵소추를···",
+      "author": "김찬호 기자",
+      "summary": "이재명 대통령 모교인 중앙대 학생들이 13년 만에 학생총회를 열고 조희대 대법원장 탄핵을 규탄하는 결의안을 가결했으며, 2천 803명 중 2천 521표(89.9%)가 찬성했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "32cd33355853",
+      "category": "politics",
+      "source": "조선일보",
+      "region": "kr",
+      "title": "[조한범의 무극화 시대] 김정은 '新북방정책'에 맞선 우리의 전략",
+      "link": "https://www.chosun.com/opinion/specialist_column/2026/12/21/HQAU4MQP4BB4LJOOV5BED4GMBY/",
+      "publishedAt": "2026-12-21T14:44:00.000Z",
+      "description": "",
+      "author": "조한범 통일연구원 석좌연구위원",
+      "summary": "조한범 통일연구원 석좌연구위원이 김정은의 신(新) 북방정책에 대응하는 한국의 전략을 제시했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "e8e2d5f2c817",
+      "category": "politics",
+      "source": "경향신문 사회",
+      "region": "kr",
+      "title": "자정 직전 정족수 넘겨…부산대 학생총회 개회 '지역 대학 첫 테이프'",
+      "link": "https://www.khan.co.kr/article/202612212327001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+      "publishedAt": "2026-12-21T14:27:00.000Z",
+      "description": "부산 금정구 부산대 장전캠퍼스 넉넉한터에 21일 학생총회 참가를 위한 줄이 길게 늘어서 있다. 김준용 기자조희대 대법원장 탄핵소추안 가결을 규탄하기 위한 학생총회가 21일 부산대학교에서 열렸다. 이날 오후 11시 21분 기준 참석 인원수가 3708명을 기록하며 개회 정족수(3164명)를 넘었다. 학생회 측은 4000명이 넘어서면 정식 개회를 선언할 예정이다···",
+      "author": "김준용 기자",
+      "summary": "부산대학교에서 조희대 대법원장 탄핵을 규탄하는 학생총회가 열렸으며, 참석 인원이 3천 708명으로 정족수를 초과하여 개회했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "d9f4af5163ca",
+      "category": "politics",
+      "source": "연합뉴스 정치",
+      "region": "kr",
+      "title": "13년만 중앙대 학생총회서 曺탄핵소추 규탄 결의안 가결(종합2보)",
+      "link": "https://www.yna.co.kr/view/AKR20261221153352004",
+      "publishedAt": "2026-12-21T14:24:11.000Z",
+      "description": "(서울=연합뉴스) 이민영 기자 = 이재명 대통령의 모교인 중앙대 학생들이 13년 만에 학생총회를 열고 조희대 대법원장 탄핵소추 상황에 대한 규탄...",
+      "author": "이민영",
+      "summary": "중앙대 학생들이 13년 만에 학생총회를 열고 조희대 대법원장 탄핵소추를 규탄하는 결의안을 가결했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "3018e810a654",
+      "category": "politics",
+      "source": "SBS 뉴스",
+      "region": "kr",
+      "title": "기후·에너지 정책을 경제 관점으로 연구…나루정책연구원 출범",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903572",
+      "publishedAt": "2026-12-21T14:21:00.000Z",
+      "description": "▲ 국회의원회관에서 열린 나루정책연구원 출범식기후·에너지 정책을 산업과 경제 관점에서 연구하는 독립 정책연구기관인 나루정책연구원이 처…",
+      "author": "yd@sbs.co.kr(고정현)",
+      "summary": "기후와 에너지 정책을 산업과 경제 관점에서 연구하는 독립 정책연구기관인 나루정책연구원이 출범했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b0ffb7417a35",
+      "category": "politics",
+      "source": "연합뉴스 정치",
+      "region": "kr",
+      "title": "최민희 \"'김민석 민주당'이 내쳐\"…정청래 \"崔 2년이면 金 20년\"(종합2보)",
+      "link": "https://www.yna.co.kr/view/AKR20261221158052001",
+      "publishedAt": "2026-12-21T13:51:32.000Z",
+      "description": "(서울=연합뉴스) 김남권 강태우 오규진 기자 = 더불어민주당 정청래 전 대표는 21일 친청(정청래)계 최민희 최고위원의 당원권 정지 2년 징계가...",
+      "author": "오규진",
+      "summary": "최민희 최고위원이 \"김민석 민주당\"이 자신을 내쫓았다고 주장하고, 정청래 전 대표가 2년 징계의 부당성을 반발했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "fca548813f08",
+      "category": "politics",
+      "source": "동아일보 정치",
+      "region": "kr",
+      "title": "\"與, 용기 내어 탄핵 철회도 방법…'성장통' 발언에 산통 다 깨져\"[정치를 부탁해]",
+      "link": "https://www.donga.com/news/Politics/article/all/20261221/135240005/1",
+      "publishedAt": "2026-12-21T12:45:00.000Z",
+      "description": "동아일보 정치 라이브 ＜정치를 부탁해＞- 일시: 월·수요일 오전 10~11시- 토크: 정광재 동연정치연구소장, 김준일 시사평론가- 진행: 강경석 배재은- 동아일보 유튜브: www.youtube.com/@donga-ilbo조희대 대법원장 탄핵소추를 규탄하는 대학가 목소리가 시국선언을 넘어 학생총회로 번지고 있는 상황을 두고 “(더불어민주당이) 용기 내서 탄핵을 철회하는 것도 하나의 방법”이라는 전문가 제언이 나왔다. 이와 함께 더불어민주당 김민석 대표가 조 대법원장 탄핵소추를 ‘민주주의의 성장통’이라고 말한 것을 겨냥해 “산통 다 깨졌다”는 비판도 이어졌다.김준일 시사평론가는 21일 동아일보 유튜브 ‘정치를 부탁해’에서 “성장통은 이제 민주당이 겪게 생겼다”며 이같이 말했다. 김 대표는 전날 국회에서 연 기자간담회에서 “대법원장 탄핵은 대한민국 민주주의의 성장통”이라며 “민주주의도 사법부도 이 과정을 거쳐 한 단계 더 성장할 것”이라고 했다. 김 평론가는 “제가 보기에는",
+      "author": null,
+      "summary": "조희대 대법원장 탄핵 규탄이 대학가를 넘어 학생총회로 확대되는 가운데, 전문가들은 민주당의 탄핵 철회를 대안으로 제시하고 김민석 대표의 \"성장통\" 발언을 비판했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "3c8e677a78f0",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "최민희 '당원권 정지 2년' 확정…당 내홍 재점화",
+      "link": "https://www.khan.co.kr/article/202612212115025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-12-21T12:15:02.000Z",
+      "description": "민주당 윤리심판원, 재심 신청 기각최고위원직 상실…차기 총선 불가친청계 “정치적 사형 선고” 반발정청래 “나도 표적 될 듯…대비하고 있다”더불어민주당 윤리심판원이 당 최고위원인 최민희 의원(사진)에 대한 당원권 정지 2년의 중징계 처분을 확정했다. 최 의원은 최고위원직을 잃었고 차기 총선 출마도 사실상 불가능해졌다. 친정청래(친청)계가 “정치적 사형 선고”···",
+      "author": "강한들 기자",
+      "summary": "민주당 윤리심판원이 최민희 최고위원에 대한 당원권 정지 2년 징계를 확정했으며, 그는 최고위원직을 잃고 차기 총선 출마도 사실상 불가능해졌다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "4591e9c424d1",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "'트럼프 너머'를 보라",
+      "link": "https://www.khan.co.kr/article/202612212115015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-12-21T12:15:01.000Z",
+      "description": "‘트럼프 청구서 외교’ 한국 정부 대응법…외교 전문가들에게 듣다트럼프 임기 2년밖에 안 남아미 민주당 의회 장악도 ‘변수’조급함보단 중장기적 접근을대미투자 진전시켜 전작권과 거래 고려…의회 등 접촉 늘려 ‘다각 외교’를정부가 안보와 통상을 연계해 경제적 이익을 극대화하려는 도널드 트럼프 미국 대통령의 ‘청구서 외교’에 대응해 한·미관계 전반에 새 접근법을 ···",
+      "author": "김병관 기자·김원진 기자·최민지 기자",
+      "summary": "트럼프 미국 대통령의 \"청구서 외교\"에 대응하기 위해 한국은 중장기적 접근을 하고, 대미 투자 진전과 전작권 거래, 의회 다각 외교를 추진해야 한다고 전문가들은 제시했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "6e24f456cb2c",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "화가 이미영, 뉴욕 개인전 '홀로움'…AI시대에 묻는 '느린 회화'",
+      "link": "https://www.yna.co.kr/view/AKR20261221171800072",
+      "publishedAt": "2026-12-21T14:57:58.000Z",
+      "description": "(뉴욕=연합뉴스) 김연숙 특파원 = 화가 이미영이 오는 23∼29일(현지시간) 미국 뉴욕 코스모스 갤러리에서 개인전 '홀로움'을 연다.",
+      "author": "김연숙",
+      "summary": "화가 이미영이 23일부터 29일까지 뉴욕의 코스모스 갤러리에서 개인전 '홀로움'을 열어 AI 시대에 느린 회화의 의미를 묻는다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "f3e4f90c39c7",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "뉴욕증시, 기술주 강세에 상승 출발",
+      "link": "https://www.yna.co.kr/view/AKR20261221172300009",
+      "publishedAt": "2026-12-21T14:56:27.000Z",
+      "description": "·",
+      "author": "국제뉴스공용1",
+      "summary": "미국 뉴욕 증시가 기술 관련 주식들을 중심으로 한 강한 성과에 힘입어 상승 추세로 출발했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "f88a55fc04ce",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "이탈리아, '세계 최장' 시칠리아 현수교 사업 재추진",
+      "link": "https://www.yna.co.kr/view/AKR20261221170900109",
+      "publishedAt": "2026-12-21T14:37:08.000Z",
+      "description": "(로마=연합뉴스) 민경락 특파원 = 이탈리아 정부가 감사원에 제동이 걸린 세계 최장 시칠리아 현수교 사업에 예산을 다시 배정하며 사업 추진 의지...",
+      "author": "민경락",
+      "summary": "이탈리아 정부가 감사원의 반대에도 불구하고 세계 최장 규모의 시칠리아 현수교 사업에 예산을 재배정하며 추진 의지를 보였다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "fda0cd4aca09",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "아시아의 광산 사고 계속 증가…안전 감시 허술",
+      "link": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-21T13:44:00.000Z",
+      "description": "From India and Pakistan to Indonesia, being a miner often means putting your life on the line. DW looks into safety and oversight issues contributing to the human cost of resource extraction.",
+      "author": null,
+      "summary": "아시아 각국의 광산에서 광업 중 사망하는 사고가 계속 발생하고 있으며, 이는 안전 관리와 감시 체계의 허술함에서 비롯된다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "cce8fc9041d2",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "이란의 명문대학들이 랭킹에서 하락하는 이유",
+      "link": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-21T13:36:00.000Z",
+      "description": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind.",
+      "author": null,
+      "summary": "이란 학자들의 성취가 체제 선전의 주요 수단이었으나, 현재 국가 미래의 불확실성 속에서 이란 대학들이 국제 랭킹에서 하락하고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "a002021a1d1c",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "세르비아 폭발 사건, 유럽 수사자들 원인 규명 협력",
+      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T13:08:30.000Z",
+      "description": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+      "author": null,
+      "summary": "유럽합동사법부(Eurojust)가 세르비아의 폭발 사건에 대해 현지 검찰이 파괴 행위와 드론 공격 의혹을 비교·분석하도록 협력한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "64af615d37f9",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "'에일리언', '터미네이터' 배우 랜스 헨릭슨 86세로 별세",
+      "link": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T13:01:36.000Z",
+      "description": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
+      "author": null,
+      "summary": "영화 '에일리언'과 '터미네이터'로 유명한 미국 배우 랜스 헨릭슨이 86세로 사망했으며, 1977년 스티븐 스필버그의 '미지와의 조우'에도 출연했었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "8a0b86498253",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "에콰도르 해안 도시 집중호우로 19명 사망",
+      "link": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T12:47:35.000Z",
+      "description": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+      "author": null,
+      "summary": "에콰도르의 산 비센테에서 엘니뇨 연관 집중호우로 인한 급류 홍수 발생으로 19명이 사망했으며, 이 중 아동 5명이 포함되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b5aa6025ebe1",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "트럼프, 대만 칩을 '메이드 인 차이나'라고 표현",
+      "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+      "publishedAt": "2026-12-21T12:00:25.000Z",
+      "description": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
+      "author": "The Associated Press",
+      "summary": "트럼프가 대만 반도체를 '메이드 인 차이나'라고 표현해 중국과의 대만 주권 논쟁을 촉발했으며, 대만은 '메이드 인 대만'이라고 반박했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "2be79838da52",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "동태평양 미국군 보트 타격 사건, 3명 생존",
+      "link": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
+      "publishedAt": "2026-12-21T09:51:22.000Z",
+      "description": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
+      "author": "Carrie Kahn",
+      "summary": "동태평양의 소형 보트에 대한 미국 군부의 타격으로 3명이 생존했으며, 트럼프 행정부는 유사한 공격으로 최소 260명의 마약 테러 용의자가 사망했다고 밝혔다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "7a771a8e5379",
+      "category": "editorial",
+      "source": "동아일보 사설",
+      "region": "kr",
+      "title": "[사설]알고리즘 지옥에 갇힌 10대… 중독성 '무한스크롤' 규제해야",
+      "link": "https://www.donga.com/news/Opinion/article/all/20261221/135242601/2",
+      "publishedAt": "2026-12-21T14:30:00.000Z",
+      "description": "10대 청소년기는 어떤 성인이 될지 탐색하고, 독립을 준비하는 시기다. 위험하게 선을 넘기도 하고, 실패할 법한 일에 도전해 보며 스스로 답을 찾아간다. 우리는 10대의 방황을 너그럽게 인내하며 성인이 되기를 기다려 줬다. 그런데 소셜네트워크서비스(SNS)가 등장해 10대의 방황을 먹잇감 삼아 돈을 벌기 시작했다. 동아일보 히어로콘텐츠팀은 9월부터 넉 달간 SNS에 중독돼 날개도 펴보지 못하고 무너진 청소년 36명을 만났다. 의대를 지망하던 윤서(가명·18)는 아이돌 팬클럽 활동을 위해 SNS에 30대 계정으로 가입했다. SNS는 물론 나이를 확인하지 않았다. 끊임없이 뜨는 자해 영상을 보다 우울증을 앓게 됐고 결국 자퇴했다. 장애가 있는 가족이 있다는 이유로 따돌림을 당하던 신희 씨(21)는 SNS가 도피처였다. 하루 20시간씩 화면만 보다가 중고교 6년이 통째로 사라졌다. 도현(가명·18)은 호기심에 ‘바카라’를 입력했다. 현금을 준다는 광고를 눌렀고 도박에 중독됐다. 예린(가",
+      "author": null,
+      "summary": "SNS의 무한스크롤이 청소년을 자해·도박·우울증으로 몰아 인생을 망치고 있으므로 규제가 필요하다고 주장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "0004968f2b38",
+      "category": "editorial",
+      "source": "동아일보 사설",
+      "region": "kr",
+      "title": "[사설]규제-주민 반대 등에 데이터센터 39곳 철회… AI 속도전 될까",
+      "link": "https://www.donga.com/news/Opinion/article/all/20261221/135242605/2",
+      "publishedAt": "2026-12-21T14:27:00.000Z",
+      "description": "미국 마이크로소프트(MS)가 부산에서 추진하고 있는 125MW 규모 인공지능(AI) 데이터센터는 전력계통평가를 넘지 못해 발이 묶였다. 경기 용인에서는 주민 반발을 우려한 지방자치단체의 허가 지연으로 국내 기업이 추진한 데이터센터의 전기 공급 계약이 해지됐다. 정부가 “하루가 늦으면 한 세대가 늦는다”며 AI 데이터센터 투자를 독려했지만, 현장에선 인허가나 주민 반대, 자금난으로 무산되는 사업이 늘고 있다. 한국전력에 따르면 올해 1∼8월 데이터센터용 전기 사용 신청 철회 건수가 39건으로 집계됐다. 지난해 연간 20건에서 거의 갑절로 증가한 것이다. 3년 전 신청분의 경우 절반이 무산됐다. 이 같은 사업 철회는 수도권에 이어 지방에서도 늘어나고 있다. AI 시대의 고속도로로 불리는 AI 데이터센터는 반도체, 피지컬 AI와 함께 정부가 추진하는 3대 메가 프로젝트의 핵심 축이다. 단위 면적당 전력 사용량이 많고 가동 중에 발생하는 열을 식히기 위해 고성능 냉각설비도 필요하다. 전",
+      "author": null,
+      "summary": "정부의 AI 데이터센터 추진에도 불구하고 규제와 주민 반대로 올해 사업 철회가 급증하여 AI 경쟁에서 뒤처질 수 있다고 우려했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "9f54474a0891",
+      "category": "editorial",
+      "source": "동아일보 사설",
+      "region": "kr",
+      "title": "[사설]GTX 삼성역 철근 누락… 모르고 완공했으면 어쩔 뻔했나",
+      "link": "https://www.donga.com/news/Opinion/article/all/20261221/135242603/2",
+      "publishedAt": "2026-12-21T14:24:00.000Z",
+      "description": "수도권 광역급행철도(GTX) A노선 삼성역 복합환승센터의 주철근 누락이 설계, 시공, 감리 전(全) 단계에 걸친 부실 때문인 것으로 나타났다. 지하 5층 기둥 80개에 두 줄로 들어가야 할 주철근이 한 줄만 시공된 경위를 정부합동점검단이 6개월 동안 조사한 결과다. 3년 전 ‘순살 아파트 주차장 붕괴’에 이어 또다시 후진적 부실 시공의 민낯이 드러난 것이다. 설계 단계에선 철근 2개를 써야 할 곳을 철근 1개일 때와 똑같이 점 하나로 표시하고, 철근을 2개씩 묶어 넣어야 한다는 표기도 제대로 하지 않았다. 시공사는 철근의 개수, 굵기, 길이, 연결 방법 등을 담은 작업용 상세 도면을 만들지 않은 채 설계도만 보고 철근을 발주해 공사를 진행했다. 시공 과정의 오류를 걸러내야 할 감리도 형식적 점검에 그쳐 철근 누락을 잡아내지 못했다. 어느 한 곳만 제 역할을 했어도 막을 수 있었던 부실을 모두 놓친 것이다. 철근이 누락된 지하 5층에는 GTX A·C 노선 승강장이 들어설 예정이다.",
+      "author": null,
+      "summary": "GTX 삼성역의 철근 누락이 설계·시공·감리 전 단계의 부실이며, 형식적 감시만으로는 대형 안전사고를 방지할 수 없다고 비판했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "89395cf671d6",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "내가 가장 좋아하는 영화에 일어난 매우 불안한 일",
+      "link": "https://www.nytimes.com/2026/12/21/opinion/the-new-a-few-good-men-cant-handle-the-truth.html",
+      "publishedAt": "2026-12-21T13:44:41.000Z",
+      "description": "It’s about honor.",
+      "author": "Oren Cass",
+      "summary": "영화가 명예라는 주제를 다루고 있으며, 최근의 변화가 불안감을 야기한다고 평가했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "99a50f5b72bc",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "일론 머스크가 싫어도 그의 스페이스X 주식을 사세요",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/21/musk-spacex-trump-accounts-parents-get-off-sidelines/",
+      "publishedAt": "2026-12-21T13:33:04.000Z",
+      "description": "Millions of Trump Accounts are going unclaimed. What gives?",
+      "author": "Patrice Onwuka",
+      "summary": "투자 관점에서 일론 머스크의 스페이스X 주식 취득의 가치를 강조하면서 미청구 자산 문제를 언급했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "9e6b5203ceda",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "기후 연합은 어디로 갔는가",
+      "link": "https://www.nytimes.com/video/opinion/100000011352265/what-happened-to-the-climate-coalition.html",
+      "publishedAt": "2026-12-21T13:17:59.000Z",
+      "description": "The coalition that led to the Inflation Reduction Act of 2022 was an incredibly diverse, powerful and idealistic one, says the Opinion writer David Wallace-Wells on “The Opinions.” But even as the climate crisis has become more acute than ever, that momentum has faded. Can the world come together to find a climate solution again?",
+      "author": null,
+      "summary": "2022년 인플레이션 감축법을 이끈 기후 연합이 다양했지만 기후 위기가 심각해진 현재 그 동력이 약해졌다며 세계적 협력의 필요성을 강조했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "c0315381a737",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "외교관 삶을 사랑했지만 트럼프 때문에 그만뒀다",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/21/why-i-quit-state-department-after-24-years/",
+      "publishedAt": "2026-12-21T12:30:00.000Z",
+      "description": "The State Department is strong-arming countries into accepting deportees who aren't their citizens.",
+      "author": "Rohit Nepal",
+      "summary": "국무부가 자국민이 아닌 사람의 추방 수용을 국가들에 강제하는 정책에 반발하여 외교관 직을 그만뒀다고 주장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "2ef156bfad00",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[생각그림]가지각색",
+      "link": "https://www.khan.co.kr/article/202612212005015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-21T11:05:01.000Z",
+      "description": "종이에 아크릴 오일파스텔 (53×78㎝)가만히 보고 있으면 아주 많은 색들이 보이기 시작합니다. 검정 속에도 빨주노초파남보 다양한 색들이 들어 있고, 사람들의 눈 속에도 말로 표현할 수 없는 가지각색 우주가 펼쳐져 있습니다. 평범한 초록색 나뭇잎 속에도 노랑 파랑 빨강 다양한 색이 어우러져 있고, 비슷하지만 다른 그 초록색 잎들이 모여 숲을 이루고 있습니다···",
+      "author": "김상민 기자",
+      "summary": "단순해 보이는 색상 속에도 다양한 색들이 담겨 있으며, 개인의 내면도 말로 표현할 수 없는 가지각색의 세계를 품고 있다고 표현했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "59e0c5f783a9",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[직설]천룡인 아파트와 천룡인 기업",
+      "link": "https://www.khan.co.kr/article/202612212005005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-21T11:05:00.000Z",
+      "description": "롯데건설은 르엘아파트가 ‘화려하게 보여주지 않으면서 남과 다른 격이 자연스럽게 드러나는 브랜드’라고 설명한다. 숨겨졌던 청담르엘아파트의 격이 15일 라이더의 분신으로 드러났다. 아파트 주민은 배달은 시키면서 오토바이 출입은 막았다. 라이더들은 15분의 거리를 뛰어가야 했다. 라이더유니온이 문제를 제기하자, 아파트 입구에 경비초소를 설치해 노동자들을 감시했다···",
+      "author": "박정훈 민주노총 공공운수 노조 부위원장",
+      "summary": "롯데건설의 르엘아파트가 배달 주문은 받으면서 라이더 출입은 차단하고 감시하는 이중적 태도를 비판했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "a5b43a2edb88",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[하승우의 풀뿌리]지자체 재정은 누구의 돈인가",
+      "link": "https://www.khan.co.kr/article/202612212004015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-21T11:04:01.000Z",
+      "description": "전국의 지방의회에서 내년도 본예산안에 대한 심의가 끝나가고 있다. 55조원이 넘는 가장 많은 예산을 다루는 서울특별시에서도, 2580억원의 가장 적은 예산을 다루는 경상북도 울릉군에서도 심의가 끝났다. 그러면 지자체는 의결된 예산안을 바로 고시하고, 주민들도 확정된 예산서를 볼 수 있다. 지방의회는 주민들을 대표해서 사업과 예산에 대한 심의를 꼼꼼하게 잘했···",
+      "author": "하승우 이후연구소 소장",
+      "summary": "지자체 예산이 주민의 세금이므로 지방의회가 주민을 대표하여 사업과 예산을 철저히 심의해야 한다고 주장했다.",
+      "summarySource": "llm"
+    }
+  ],
+  "summarizedAt": "2026-12-22T03:09:12.436Z",
+  "summaryStats": {
+    "llm": 50,
+    "fallback": 0,
+    "model": "claude-haiku-4-5"
+  }
+}
