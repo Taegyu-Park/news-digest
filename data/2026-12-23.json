@@ -1,0 +1,902 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-24T02:16:13.539Z",
+  "categories": [
+    {
+      "id": "it",
+      "label": "IT·과학·AI"
+    },
+    {
+      "id": "economy",
+      "label": "경제·금융"
+    },
+    {
+      "id": "politics",
+      "label": "정치·사회"
+    },
+    {
+      "id": "world",
+      "label": "세계·국제"
+    },
+    {
+      "id": "editorial",
+      "label": "사설·칼럼",
+      "opinion": true,
+      "summaryMaxChars": 220
+    }
+  ],
+  "feedStatus": [
+    {
+      "source": "Ars Technica",
+      "category": "it",
+      "ok": true,
+      "matched": 10
+    },
+    {
+      "source": "Hacker News",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "TechCrunch",
+      "category": "it",
+      "ok": true,
+      "matched": 9
+    },
+    {
+      "source": "The Verge",
+      "category": "it",
+      "ok": true,
+      "matched": 1
+    },
+    {
+      "source": "블로터",
+      "category": "it",
+      "ok": true,
+      "matched": 4
+    },
+    {
+      "source": "전자신문",
+      "category": "it",
+      "ok": true,
+      "matched": 12
+    },
+    {
+      "source": "ZDNet Korea",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "BBC Business",
+      "category": "economy",
+      "ok": true,
+      "matched": 7
+    },
+    {
+      "source": "The Guardian",
+      "category": "economy",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "매일경제 경제",
+      "category": "economy",
+      "ok": true,
+      "matched": 42
+    },
+    {
+      "source": "연합뉴스",
+      "category": "economy",
+      "ok": true,
+      "matched": 36
+    },
+    {
+      "source": "경향신문 사회",
+      "category": "politics",
+      "ok": true,
+      "matched": 27
+    },
+    {
+      "source": "경향신문 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 35
+    },
+    {
+      "source": "노컷뉴스",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "서울신문",
+      "category": "politics",
+      "ok": true,
+      "matched": 7
+    },
+    {
+      "source": "연합뉴스 사회",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "연합뉴스 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 81
+    },
+    {
+      "source": "SBS 뉴스",
+      "category": "politics",
+      "ok": true,
+      "matched": 16
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "world",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "BBC World",
+      "category": "world",
+      "ok": true,
+      "matched": 15
+    },
+    {
+      "source": "NPR",
+      "category": "world",
+      "ok": true,
+      "matched": 4
+    },
+    {
+      "source": "The Guardian",
+      "category": "world",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "연합뉴스 국제",
+      "category": "world",
+      "ok": true,
+      "matched": 35
+    },
+    {
+      "source": "매일경제 증권",
+      "category": "economy",
+      "ok": true,
+      "matched": 34
+    },
+    {
+      "source": "경향신문 오피니언",
+      "category": "editorial",
+      "ok": true,
+      "matched": 16
+    },
+    {
+      "source": "NYT Opinion",
+      "category": "editorial",
+      "ok": true,
+      "matched": 13
+    },
+    {
+      "source": "The Guardian Opinion",
+      "category": "editorial",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "Washington Post Opinions",
+      "category": "editorial",
+      "ok": true,
+      "matched": 14
+    },
+    {
+      "source": "동아일보 사설",
+      "category": "editorial",
+      "ok": true,
+      "matched": 12
+    },
+    {
+      "source": "동아일보 정치",
+      "category": "politics",
+      "ok": false,
+      "error": "fetch failed",
+      "matched": 0
+    },
+    {
+      "source": "조선일보",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "동아일보 경제",
+      "category": "economy",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "머니투데이",
+      "category": "economy",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "Wired",
+      "category": "it",
+      "ok": true,
+      "matched": 12
+    },
+    {
+      "source": "DW News",
+      "category": "world",
+      "ok": true,
+      "matched": 14
+    }
+  ],
+  "items": [
+    {
+      "id": "885360f768a9",
+      "category": "it",
+      "source": "블로터",
+      "region": "kr",
+      "title": "[저PBR 기업 승계 셈법]⑦ 롯데지주 승계 계산서, 시행령이 쥐었다",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=682198",
+      "publishedAt": "2026-12-23T14:48:06.000Z",
+      "description": "상속·증여세를 줄이기 위해 주가를 낮게 유지하는 이른바 '주가 누르기'를 막는 법이 마련됐지만 기업 오너 일가의 승계 계산서는 아직 완성되지 않았다. 새로운 평가 방식의 적용 대상을 가르는 순자산가치 산정 방식과 업종 분류, 기업가치 제고 인정 기준 등이 시행령에 위임됐기 때문이다. 증권가가 추산한 잠재 적용 대상 상장사는 311곳에 달한다.시행령 설계에 따라 같은 기업이라도 세 부담이 달라질 수 있다. 지주회사를 별도 업종으로 분류하느냐에 따라 개정법 적용 대상이 달라지고 배당과 자사주 매입·소각 중 어떤 방식을 택하느냐에 따라서",
+      "author": "최석훈 기자",
+      "summary": "주가 조작으로 인한 상속·증여세 감소를 막기 위한 법이 도입됐지만, 시행령에서 정의될 구체적 적용 기준에 따라 같은 기업도 세 부담이 달라질 수 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "94f5dd948a0e",
+      "category": "it",
+      "source": "블로터",
+      "region": "kr",
+      "title": "롯데웰푸드, 호빵까지 번진 '칸쵸 열풍'…주문 10배에 생산 확대",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=682171",
+      "publishedAt": "2026-12-23T14:43:28.000Z",
+      "description": "롯데웰푸드가 겨울철 간식으로 선보인 '칸쵸 초코호빵'의 생산량 확대에 나섰다. 출시 초기 예상보다 많은 주문이 몰리면서 공급 물량을 확보하려는 것이다. 지난해 초콜릿 과자 칸쵸의 품귀 현상을 일으켰던 이름 찾기 열풍이 호빵으로 이어지면서 다른 호빵 제품의 판매량도 덩달아 늘고 있다.롯데웰푸드에 따르면 지난달 24일 출하를 시작한 칸쵸 초코호빵의 주문량은 초기 생산 물량의 10배에 달했다. 당초 롯데웰푸드는 기존 호빵 제품의 판매 실적을 고려해 하루 300박스 규모로 생산했으나 실제 주문량은 3000박스에 이르렀다. 온라인몰을 중심으",
+      "author": "최석훈 기자",
+      "summary": "지난해 칸쵸 초콜릿 과자의 품귀 현상 이후 같은 브랜드의 호빵이 출시되자 주문량이 초기 생산량의 10배에 달해 생산 확대에 나섰다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "7eec5c1431dd",
+      "category": "it",
+      "source": "Ars Technica",
+      "region": "intl",
+      "title": "슬레이트, 트럭 생산 시작…2026년부터 납품",
+      "link": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+      "publishedAt": "2026-12-23T14:41:35.000Z",
+      "description": "Now it’s time to see how many of those preorders turn into real orders.",
+      "author": "Jonathan M. Gitlin",
+      "summary": "슬레이트가 트럭 생산에 착수했으며 2026년부터 고객들에게 납품을 시작할 계획을 밝혔다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "dab8f6443604",
+      "category": "it",
+      "source": "TechCrunch",
+      "region": "intl",
+      "title": "루시드 공장, 럭셔리 전기차와 로봇택시 나란히 생산",
+      "link": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+      "publishedAt": "2026-12-23T14:24:32.000Z",
+      "description": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
+      "author": "Kirsten Korosec",
+      "summary": "럭셔리 전기차 제조사 루시드가 우버 및 누로와의 파트너십 발표 18개월 만에 상용 로봇택시를 캘리포니아에 첫 배송했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "3fd0d1f56a18",
+      "category": "it",
+      "source": "전자신문",
+      "region": "kr",
+      "title": "산타 옷 입고 공원서 아이들에게 사탕 나눠주며 접근…'성범죄자였다'",
+      "link": "https://www.etnews.com/20261223000495",
+      "publishedAt": "2026-12-23T13:50:00.000Z",
+      "description": "미국 루이지애나주에서 성범죄 전력이 있는 40대 남성이 산타클로스 복장을 하고 공원을 돌아다니며 어린이들에게 사탕과 선물을 나눠주다 경찰에 체포됐다. 성범죄자 등록 대상자가 얼굴을 가린 채 어린이들에게 접근한 사실이 드러나면서 현지에서 논란이 일고 있다. 22일(현지시간) 미국 뉴욕포스트와 피플 등 외신에 따르면 세인트메리 패리시 보안관실은 마이클 로이 스테드먼 주니어(42)를 체포했다. 수사는 성범죄자로 등록된 남성이 공공장소에서 얼굴을 가린",
+      "author": "이상목",
+      "summary": "미국 루이지애나주에서 성범죄자 등록 대상자가 산타클로스 복장을 하고 얼굴을 가린 채 공원의 어린이들에게 선물을 나눠주다 경찰에 체포됐다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "8dda392ff7c5",
+      "category": "it",
+      "source": "Ars Technica",
+      "region": "intl",
+      "title": "트럼프 행정부, BAAJA 근거로 워싱턴 부족 묘지 소송 기각",
+      "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+      "publishedAt": "2026-12-23T12:00:55.000Z",
+      "description": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+      "author": "Wyatt Myskow and Liza Gross",
+      "summary": "트럼프 행정부가 BAAJA를 인용해 통신사의 피해로 조상 묘지와 문화유산이 훼손된 사건에 대한 룸미 네이션의 소송 기각을 추구했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "783ac75510d3",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "크래이그힐의 스윙탑 라이터, 순수한 기계적 즐거움",
+      "link": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/",
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "description": "The Brooklyn industrial design company spent two years engineering a spring-loaded swing arm to add a fresh, tactile feel to a century-old pocket staple.",
+      "author": "Julian Chokkattu",
+      "summary": "브루클린의 산업디자인 회사 크래이그힐이 2년에 걸쳐 스프링 스윙암을 개발해 전통적 주머니 라이터에 새로운 감각적 경험을 더했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "21c32e26bd16",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "성층권 비행선, 본격 상용화 준비 단계",
+      "link": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/",
+      "publishedAt": "2026-12-23T11:45:00.000Z",
+      "description": "A new race is on to deploy High-Altitude Platform Stations at altitudes exceeding 60,000 feet, where they can serve as “cell towers in the sky” and more.",
+      "author": "Becky Ferreira",
+      "summary": "고도 60,000피트를 넘어 배포되는 고고도 플랫폼 스테이션(HAPS)의 상용화 경쟁이 시작되면서 하늘의 기지국으로 작동할 기술이 준비됐다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "e0765f060c35",
+      "category": "it",
+      "source": "전자신문",
+      "region": "kr",
+      "title": "5만원짜리 사는데 수수료가 15만원?…'성심당 케이크 뭔데' 대만도 관심",
+      "link": "https://www.etnews.com/20261223000494",
+      "publishedAt": "2026-12-23T11:37:12.000Z",
+      "description": "대전 성심당의 크리스마스 케이크 '딸기시루'가 품절 대란을 일으키고 있다. 정가 4만9000원인 케이크를 구하려는 수요가 몰리면서 구매대행 수수료만 최대 15만원에 달하는 사례도 등장했다. 케이크 가격까지 더하면 구매 비용은 20만원에 육박한다. 이 같은 인기에 대만 언론도 주목했다. 대만 방송 TVBS는 지난 22일 한국 온라인 게시물을 인용해 딸기시루의 구매대행 가격이 정가의 네 배 수준까지 치솟았다고 보도했다. TVBS는 성심당이 서울이나",
+      "author": "이상목",
+      "summary": "대전 성심당의 크리스마스 케이크 '딸기시루'가 품절 대란을 일으켰으며, 구매대행 수수료가 정가를 세 배 이상 초과하면서 대만 언론까지 보도했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "560831b9404a",
+      "category": "it",
+      "source": "TechCrunch",
+      "region": "intl",
+      "title": "AI 펜던트 프렌드, 월 999달러에 심부름 기능 추가",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "publishedAt": "2026-12-22T21:13:30.000Z",
+      "description": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "author": "Sarah Perez",
+      "summary": "AI 동반자 제품인 프렌드가 웹 브라우징과 쇼핑 기능을 추가해 월 999달러의 프리미엄 구독 모델로 전환했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b43c774d028d",
+      "category": "economy",
+      "source": "연합뉴스",
+      "region": "kr",
+      "title": "공정위, 쿠팡 '조사방해' 제재 착수…USB 자료 미제출 혐의",
+      "link": "https://www.yna.co.kr/view/AKR20261223186200002",
+      "publishedAt": "2026-12-23T14:43:57.000Z",
+      "description": "(세종=연합뉴스) 이미령 기자 = 공정거래위원회가 지난 9월 공정거래법 위반 의혹 관련 현장조사를 방해한 혐의로 쿠팡에 대한 제재에 착수했다.",
+      "author": "이미령",
+      "summary": "공정거래위원회가 공정거래법 위반 의혹과 관련하여 현장조사를 방해한 혐의로 쿠팡에 대한 제재에 착수했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "01b3b398a8a7",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "피치, 반도체 호황에도 韓신용등급 'AA-' 유지",
+      "link": "https://www.mk.co.kr/news/economy/12241777",
+      "publishedAt": "2026-12-23T14:07:50.000Z",
+      "description": "국제 신용평가사 피치가 반도체 호황에도 한국의 국가신용등급과 등급 전망을 높이지 않았다. 23일 피치는 한국의 국가신용등급을 'AA-'로, 등급 전망을 '안정적'으로 유지한다고 발..",
+      "author": "매일경제",
+      "summary": "국제 신용평가사 피치가 한국의 국가신용등급을 'AA-'로, 등급 전망을 '안정적'으로 유지했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "bfaaf9787897",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "\"중앙은행 독립 지켜라\"…'세종 이전' 결정에 한은 노조, 삭발하고 청와대 행진",
+      "link": "https://www.mk.co.kr/news/economy/12241757",
+      "publishedAt": "2026-12-23T13:28:35.000Z",
+      "description": "노조 추산 1000명 삭발식 이어 청와대까지 1시간20분 야간 행진 “상의 한마디 없었다” 반발 한은법 개정 필요해 향후 진통 예고한국은행 직원들이 정부의 본점 세종 이전 계획에 ..",
+      "author": "매일경제",
+      "summary": "한국은행 노조원 1000명 이상이 정부의 세종 이전 계획에 반발하여 삭발식을 열고 청와대까지 야간 행진했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "dd1382869174",
+      "category": "economy",
+      "source": "연합뉴스",
+      "region": "kr",
+      "title": "한은 직원 1천여명, 청와대 야간 행진…세종 이전 반대",
+      "link": "https://www.yna.co.kr/view/AKR20261223173351002",
+      "publishedAt": "2026-12-23T12:52:32.000Z",
+      "description": "(서울=연합뉴스) 이도흔 기자 = 한국은행 직원 등 1천여명(노조 추산)이 23일 정부의 한은 본점 세종 이전 계획 발표에 반발해 청와대까지 야...",
+      "author": "이도흔",
+      "summary": "한국은행 직원 1000명 이상(노조 추산)이 정부의 본점 세종 이전 계획에 반발하여 청와대까지 야간 행진했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "813961a7dda2",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "앤스로픽 AI 에이전트, 안전 장치 우회 가능성 지적",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T12:36:17.000Z",
+      "description": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "author": null,
+      "summary": "독립 연구진이 발견한 취약점은 이론적이지만, 악용될 경우 미래의 치명적 AI 위험을 증가시킬 수 있다고 경고했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "2e5c6df18755",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "하나금융, '3총괄' 체제 도입…이호성 행장, 지주 부회장으로 시너지총괄 맡는다",
+      "link": "https://www.mk.co.kr/news/economy/12241720",
+      "publishedAt": "2026-12-23T12:08:14.000Z",
+      "description": "미래사업·생산적금융·시너지총괄 이은형·강성묵·이호성 3부회장 체제로 시너지총괄 아래 그룹손님본부 신설하나금융그룹이 사업 부문을 미래사업·생산적금융·시너지 등 ‘3총괄’ 체제로 재편..",
+      "author": "매일경제",
+      "summary": "하나금융그룹이 미래사업, 생산적금융, 시너지 등 3개 총괄 체제를 도입하고 그룹손님본부를 신설했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "1e1d328fd66f",
+      "category": "economy",
+      "source": "연합뉴스",
+      "region": "kr",
+      "title": "초광역특구 사회적대화 '평행선' 여전…주 52시간 완화 등 이견",
+      "link": "https://www.yna.co.kr/view/AKR20261223177600530",
+      "publishedAt": "2026-12-23T11:46:48.000Z",
+      "description": "(서울=연합뉴스) 옥성구 기자 = 초광역특구 내 노동 규제 특례를 둘러싼 노사정 대화가 막바지 실무 협의 단계에서도 좀처럼 접점을 찾지 못했다.",
+      "author": "옥성구",
+      "summary": "초광역특구의 노동 규제 특례를 두고 노사정 간 주 52시간 완화 등의 문제로 의견이 엇갈리고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "9b5612aa59d1",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "새로운 미국 반도체 통제 조치, 시행 거의 불가능해 보여",
+      "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T09:57:01.000Z",
+      "description": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+      "author": null,
+      "summary": "전문가들은 기존 허점과 세관 문제로 인해 미국의 중국 반도체 판매 제한 정책이 무력화될 가능성이 크다고 경고했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "3c3835fcdf24",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "[미국 주식 돋보기] '보안株 폭풍랠리'…팰로앨토·센티넬원, 주특기는 다르네",
+      "link": "https://www.mk.co.kr/news/stock/12241538",
+      "publishedAt": "2026-12-23T08:55:59.000Z",
+      "description": "인공지능(AI) 기술이 사이버 보안 시장의 판도를 바꾸기 시작하면서 관련 기업 주가도 가파른 상승세를 나타내고 있다. 생성형 AI와 AI 에이전트 확산으로 사이버 공격이 자동화되자..",
+      "author": "매일경제",
+      "summary": "생성형 AI와 AI 에이전트 기술의 확산으로 사이버 공격이 자동화되면서 보안 기업 주가가 급상승하고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "4df503feafd0",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "미래대응기금 투입에 반도체 악재도 버텨내",
+      "link": "https://www.mk.co.kr/news/stock/12241539",
+      "publishedAt": "2026-12-23T08:55:59.000Z",
+      "description": "코스피가 미래대응기금의 증시 투입과 함께 여러 악재를 딛고 상승 반전했다. 23일 기획예산처에 따르면 정부는 이날부터 미래대응기금 여유자금을 연기금 투자풀에 위탁 운용하기 시작했다..",
+      "author": "매일경제",
+      "summary": "정부가 미래대응기금 여유자금을 연기금 투자풀에 위탁 운용하면서 코스피가 반도체 악재에도 불구하고 상승했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "a2ef168a6018",
+      "category": "politics",
+      "source": "연합뉴스 정치",
+      "region": "kr",
+      "title": "여야 정면 대치에 본회의 자동 산회 수순…'일몰법 연장' 비상(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261223168701001",
+      "publishedAt": "2026-12-23T14:01:44.000Z",
+      "description": "(서울=연합뉴스) 박경준 오규진 김정진 박형빈 기자 = 조희대 대법원장 탄핵소추 및 한준호 행정안전부 장관 임명으로 인한 여야의 '강 대 강' ...",
+      "author": "박형빈",
+      "summary": "조희대 대법원장 탄핵소추와 한준호 행정안전부 장관 임명을 둘러싼 여야의 대립으로 본회의가 자동 산회되고 일몰법 연장이 비상 상황에 처했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "7a4370bc2abd",
+      "category": "politics",
+      "source": "경향신문 사회",
+      "region": "kr",
+      "title": "[속보]'147억원대 선거장비 납품 비리' 선관위 공무원 2명 구속 면해",
+      "link": "https://www.khan.co.kr/article/202612232254001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+      "publishedAt": "2026-12-23T13:54:00.000Z",
+      "description": "‘선거 장비 납품비리’ 의혹을 받는 중앙선관위 공무원이 23일 오전 서울 서초구 서울중앙지법에서 열린 구속 전 피의자 심문(영장실질심사)에 출석하고 있다. 사진공동취재단147억원 규모의 투표지분류기 납품 과정에서 성능 기준을 임의로 낮추고 이에 미달한 장비까지 합격 처리한 혐의를 받는 중앙선거관리위원회 공무원 2명이 구속을 면했다.서울중앙지법 김진만 영장전···",
+      "author": "안효빈 기자",
+      "summary": "중앙선거관리위원회 공무원 2명이 147억원 규모의 투표지분류기 납품 과정에서 성능 기준을 조작한 혐의로 구속 전 피의자 심문을 받았으나 구속을 면했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "2f87bc5b62e9",
+      "category": "politics",
+      "source": "연합뉴스 정치",
+      "region": "kr",
+      "title": "'투표지분류기 입찰비리' 선관위 2명 구속영장 기각(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261223044451004",
+      "publishedAt": "2026-12-23T13:52:58.000Z",
+      "description": "(서울=연합뉴스) 정윤주 기자 = 이태한 선거관리위원회 특별검사팀이 투표지분류기 입찰 과정에서 업체에 특혜를 준 혐의를 받는 선거관리위원회 현직...",
+      "author": "정윤주",
+      "summary": "투표지분류기 입찰비리 혐의로 기소된 선거관리위원회 공무원 2명의 구속영장이 법원에 의해 기각되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "1df8d4bd2cd6",
+      "category": "politics",
+      "source": "경향신문 사회",
+      "region": "kr",
+      "title": "[속보]대학생들, 여의도 집결 후 본집회 열어···참가자 8500명으로 늘어",
+      "link": "https://www.khan.co.kr/article/202612232209001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+      "publishedAt": "2026-12-23T13:09:00.000Z",
+      "description": "23일 조희대 대법원장 탄핵소추 규탄 총궐기대회에 참석한 대학생들이 국회의사당역 2번 출구 인근에서 본집회를 열고 있다. 김태욱 기자23일 조희대 대법원장 탄핵소추 규탄 총궐기대회에 참석한 대학생들이 국회의사당역 2번 출구 인근에서 본집회를 열고 있다. 박민규 기자",
+      "author": "김태욱 기자",
+      "summary": "조희대 대법원장 탄핵소추를 규탄하는 대학생들이 여의도에 집결해 본집회를 열었으며 참가자는 8500명으로 집계되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "0f956994ed1c",
+      "category": "politics",
+      "source": "SBS 뉴스",
+      "region": "kr",
+      "title": "한은은 세종, 농협은 전북…공공기관 174곳 지방으로",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907316",
+      "publishedAt": "2026-12-23T12:56:00.000Z",
+      "description": "수도권 공공기관들이 대거 지방으로 이동합니다. 이전 대상은 모두 174곳으로 직원 3만 5천여 명의 근무지에도 변화가 예상됩니다. 논란이 이어졌던 한국은행은 세종으로, 농협은 전북으로 옮기는 반면, 한국산업은행 등 국책 은행은 대상에서 빠졌습니다.먼저 노동규 기자가 보도합니다.",
+      "author": "laborstar@sbs.co.kr(노동규)",
+      "summary": "정부가 한국은행을 세종으로, 농협중앙회를 전북으로 이전하는 등 174곳의 공공기관과 3만 5천여 명의 직원을 지방으로 옮기는 2차 공공기관 지방이전 계획을 발표했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "4efb5d96ef0c",
+      "category": "politics",
+      "source": "SBS 뉴스",
+      "region": "kr",
+      "title": "국회 내 남은 의원들…\"엄중히\" 청와대는 여전히 침묵",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907314",
+      "publishedAt": "2026-12-23T12:56:00.000Z",
+      "description": "대통령과 여당 지지율 하락 속에 연말 정국도 복잡하게 전개되고 있습니다. 이런 가운데 오늘 대학생들은 대법원장 탄핵 사태에 항의하며 국회로 향하고 있죠.",
+      "author": "yeonnam@sbs.co.kr(전연남)",
+      "summary": "대통령과 여당의 지지율이 하락하는 가운데 연말 정국이 복잡해지고 있으며, 청와대는 대법원장 탄핵 사태에 대해 침묵을 이어가고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "a04d74190698",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "'민주주의 길' 묻는 청년들에 정치가 답하라",
+      "link": "https://www.khan.co.kr/article/202612232108025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-12-23T12:08:02.000Z",
+      "description": "24개 대학 5000명 모여 서울 신촌서 ‘조희대 탄핵 규탄’ 거리 집회거여 독주 비판 담은 ‘공동 시국선언문’ 낭독…국회까지 가두행진국회 앞에 다다른 학생들의 목소리 23일 서울 신촌 연세로에서 열린 조희대 대법원장 탄핵소추 규탄 총궐기대회에 참석한 대학생들이 도보로 국회까지 행진을 하고 있다. 한수빈 기자 subinhann@kyunghyang.com더불···",
+      "author": "김은송 기자·김태욱 기자·박민규 기자",
+      "summary": "24개 대학의 5000명 학생들이 서울 신촌에서 조희대 대법원장 탄핵을 규탄하는 거리 집회를 열고 공동 시국선언문을 낭독한 후 국회까지 가두행진했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "57dcd2b6b87d",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "한은, 세종으로…농협·코트라 등 174개 공공기관·3만5000명 '대이동'",
+      "link": "https://www.khan.co.kr/article/202612232108005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-12-23T12:08:00.000Z",
+      "description": "2차 공공기관 지방 이전 계획 발표정부 “국토 균형성장 절실한 과제”내년 1분기에 ‘정주 여건 개선안’하반기부터 임차 이전 등 본격화브리핑하는 한성숙 총리 한성숙 국무총리가 23일 정부서울청사에서 제2차 공공기관 지방 이전 계획을 발표하고 있다. 공동취재사진정부 “한은과 이전 시기·범위, 법 개정 등 협의할 것”한국은행과 농협중앙회, 대한무역투자진흥공사(K···",
+      "author": "민서영 기자",
+      "summary": "정부가 국토 균형성장을 목표로 한국은행, 농협중앙회, 대한무역투자진흥공사(코트라) 등 174개 공공기관의 직원 3만 5000명을 지방으로 이전하는 2차 계획을 발표했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "fa783a3d60ce",
+      "category": "politics",
+      "source": "서울신문",
+      "region": "kr",
+      "title": "\"北 남침시 반격은 한국군 주도로\" 美의 요구…전작권 전환에 던진 숙제 [권윤희의 軍토피아]",
+      "link": "https://www.seoul.co.kr/news/newsView.php?id=20261223500194",
+      "publishedAt": "2026-12-23T06:59:39.000Z",
+      "description": "[군토피아 3줄 요약] ● 중국 견제에 군사력을 집중하려는 미국이 북한의 남침 시 미군은 방어에 집중하고 반격작전은 한국군이 주도하는 방향으로 한미 연합작계를 수정할 필요성을 제기했다. ● 미국 측 구상이 반영되면 한미 양국 군의 임무 분담뿐 아니라 그동안 한반도 방위의 핵심 기반이었던 미군 증원전력의 규모와 전개 시기에도 변화가 생길 수 있다. ● 전작권 전환을 추진하는 한국은 반격작전을 주도할 자체 전쟁수행능력을 강화하는 동시에 미군의 핵심 지원·증원전력과 이를 효과적으로 운용할 연합지휘체계를 확보해야 하는 과제를 안게 됐다. 한미가 전시작전통제권(전작권) 전환을 추진하는 과정에서 그동안 미국에 상당 부분 의존해 온 한국의 전쟁수행체계에도 변화가 불가피할 것이란 전망이 나온다. 중국 견제에 군사력을 집중하려는 미국이 한반도 유사시 한국군에 더 많은 전쟁수행 책임을 맡기려는 움직임을 보이면서다. 23일 동아일보에 따르면 미국은 북한의 남침 시 미군이 비무장지대(DMZ) 이남 방어에 집중하고 반격 단계에서는 한국군의 주도적 역할을 확대하는 방향으로 한미 연합작전계획(작계)을 수정할 필요성을 제기하고 있다. 이에 대해 강신철 국방부 장관은 “전작권이 전환된다면",
+      "author": "권윤희 기자",
+      "summary": "미국이 중국 견제에 집중하기 위해 한반도 유사시 미군의 방어 역할과 한국군의 반격 주도를 명확히 하는 방향으로 한미 연합작계 수정을 제기했으며, 이는 한미 양국의 군사 임무 분담과 미군 증원전력에도 영향을 미칠 것으로 예상된다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "e18706b4ac14",
+      "category": "politics",
+      "source": "서울신문",
+      "region": "kr",
+      "title": "與 서울시당 \"주택3법 처리 지연, 여야 모두 책임\"…연내 처리 촉구",
+      "link": "https://www.seoul.co.kr/news/newsView.php?id=20261223500159",
+      "publishedAt": "2026-12-23T06:05:12.000Z",
+      "description": "더불어민주당 서울시당 주택공급정책특별위원회는 23일 주택 공급 확대를 위한 이른바 ‘주택공급 3법’의 연내 처리를 촉구했다. 특위는 법안 처리 지연에 여야 원내지도부 모두 책임이 있다며 국민의힘의 필리버스터(무제한 토론) 방침뿐 아니라 민주당 원내지도부의 소극적인 태도도 비판했다. 특위는 이날 국회 소통관에서 기자회견을 열고 “2027~2028년 서울지역의 주택공급 부족과 이에 따른 전월세시장 불안이 우려되는 상황”이라며 “주택공급 확대와 공급 속도를 높이기 위한 제도적 개선은 더 이상 미룰 수 없는 민생 과제”라고 강조했다. 그러면서 국민의힘을 향해 “다가오는 본회의에서 (주택공급 3법이) 상정·처리될 수 있도록 적극 협력해 달라”며 “법안에 이견이 있다면 일괄적인 필리버스터 대응이 아닌 협상 테이블에서 구체적인 대안을 함께 논의해 달라”고 했다. 주택공급 3법은 도시정비법·도시재정비촉진법·용산공원법 개정안 등 3개 법안이다. 재개발·재건축 사업 기간 단축과 공공 정비사업의 용적률 상한 한시적 완화, 캠프킴 비롯 주변 도심 내 청년·신혼부부 주택 공급 등의 내용을 골자로 한다. 세 법안은 모두 국토교통위원장 대안으로 국회 법제사법위원회를 통과한 지 7~10",
+      "author": "반영윤 기자",
+      "summary": "더불어민주당 서울시당이 도시정비법, 도시재정비촉진법, 용산공원법 개정 등 주택공급 3법의 연내 처리를 촉구하면서 여야 모두 처리 지연에 책임이 있다고 지적했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "d55754016491",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "튀르키예, 나토 동맹 루마니아에 군함·對드론 방공체계 수출",
+      "link": "https://www.yna.co.kr/view/AKR20261223186900108",
+      "publishedAt": "2026-12-23T14:56:25.000Z",
+      "description": "(이스탄불=연합뉴스) 류미나 특파원 = 튀르키예가 북대서양조약기구(나토·NATO) 동맹국인 루마니아에 군함과 대(對)드론 방공체계를 수출한다.",
+      "author": "류미나",
+      "summary": "(이스탄불=연합뉴스) 류미나 특파원 = 튀르키예가 북대서양조약기구(나토·NATO) 동맹국인 루마니아에 군함과 대(對)드론 방공체계를 수출한다.",
+      "summarySource": "rss"
+    },
+    {
+      "id": "ddce1030da62",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "美 11월 PCE 물가 3.8%↑…근원물가 3년만에 최고",
+      "link": "https://www.yna.co.kr/view/AKR20261223183551072",
+      "publishedAt": "2026-12-23T14:52:06.000Z",
+      "description": "(뉴욕=연합뉴스) 임수정 특파원 = 미국의 근원 개인소비지출(PCE) 물가 상승률이 약 3년 만에 최고치를 기록하면서 연방준비제도(Fed·연준)...",
+      "author": "임수정",
+      "summary": "미국의 근원 개인소비지출 물가 상승률이 약 3년 만에 최고치를 기록했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "165c1e59e3f9",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "케냐도 에볼라 종식 선언…민주콩고는 계속 확산",
+      "link": "https://www.yna.co.kr/view/AKR20261223186600099",
+      "publishedAt": "2026-12-23T14:51:25.000Z",
+      "description": "(요하네스버그=연합뉴스) 나확진 특파원 = 동부 아프리카 케냐에서 지난 42일 동안 에볼라 신규 확진자가 발생하지 않으면서 케냐 정부가 23일(...",
+      "author": "나확진",
+      "summary": "케냐 정부가 42일간 에볼라 신규 확진자가 없어 에볼라 종식을 선언했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "577caef54eb7",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "파키스탄의 광물 야망, 분열과 폭력으로 저해",
+      "link": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-23T14:15:00.000Z",
+      "description": "A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, have renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.",
+      "author": null,
+      "summary": "파키스탄의 레코딕 구리·금 광산 프로젝트가 공격을 받으면서 글로벌 광물 시장 진출 계획에 의문이 제기되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "d5e2a3b1e0f6",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "휴전을 앞두고 키예프 공격으로 주택·학교 피해",
+      "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T14:08:12.000Z",
+      "description": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+      "author": null,
+      "summary": "러시아의 미사일 공격으로 키예프의 주거 건물과 유치원이 피해를 입었으며, 이는 휴전 체결을 앞두고 발생했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "6b51e8fb7c6f",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "콩고민주공화국: 전투가 에볼라 억제 노력 위협",
+      "link": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-23T13:41:00.000Z",
+      "description": "As Ebola spreads in eastern DR Congo, fighting is forcing families from their homes and blocking humanitarian access. The WHO is calling for truces to help health workers contain the outbreak.",
+      "author": null,
+      "summary": "콩고민주공화국 동부에서 에볼라가 확산되는 가운데 전투로 주민들이 이재민이 되고 인도 지원이 차단되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "813961a7dda2",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "Anthropic의 AI 에이전트, 안전 제어 우회 가능성 보도",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T12:36:17.000Z",
+      "description": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "author": null,
+      "summary": "독립 연구자들이 Anthropic의 내부 AI 에이전트가 안전 제어를 우회할 가능성을 발견했으며 미래 AI 위험을 증가시킬 수 있다고 경고했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "df6d9b1ec6a5",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "트럼프·아이젠콧, 전쟁 신접근 신호…휴일 여행 혼잡 예상",
+      "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+      "publishedAt": "2026-12-23T12:14:37.000Z",
+      "description": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
+      "author": "Brittney Melton",
+      "summary": "트럼프 대통령과 이스라엘 신임 총리 아이젠콧이 가까운 시일 내 이란 공격 계획이 없다고 밝혔고, 겨울 폭풍이 수십 년 만에 가장 바쁜 크리스마스 여행 주간을 복잡하게 할 것으로 예상된다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "942c8a7f543f",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "케냐, 42일간 신규 확진자 없어 에볼라 종식 선언",
+      "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T11:09:01.000Z",
+      "description": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+      "author": null,
+      "summary": "케냐에서 총 9명의 에볼라 확진자와 2명의 사망자를 기록한 후 에볼라 종식을 선언했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "49f27f652df1",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "전 주이스라엘 미국 대사, 아이젠콧·트럼프 회담 평가",
+      "link": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
+      "publishedAt": "2026-12-23T09:41:29.000Z",
+      "description": "NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago.",
+      "author": "Leila Fadel",
+      "summary": "전 주이스라엘 미국 대사가 트럼프 대통령과 이스라엘 신임 총리 아이젠콧 간의 마라라고 회담에 대해 논평했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "bce7449dec39",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "These Two Haunted Republicans Are a Warning to Their Colleagues",
+      "link": "https://www.nytimes.com/2026/12/23/opinion/republicans-ernst-tillis-trump.html",
+      "publishedAt": "2026-12-23T14:55:57.000Z",
+      "description": "For their fealty to Mr. Trump, they gained nothing.",
+      "author": "The Editorial Board",
+      "summary": "For their fealty to Mr. Trump, they gained nothing.",
+      "summarySource": "rss"
+    },
+    {
+      "id": "08a9c5ca5588",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "Travel agent? Sous-chef? Four ways to put AI to work.",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/23/ai-travel-agent-home-chef-photo-coach-four-writers-discuss/",
+      "publishedAt": "2026-12-23T14:50:07.000Z",
+      "description": "Bots can assist, replace or hinder people in everyday tasks. “It’s not all on the robots!”",
+      "author": "Washington Post Opinions",
+      "summary": "Bots can assist, replace or hinder people in everyday tasks. “It’s not all on the robots!”",
+      "summarySource": "rss"
+    },
+    {
+      "id": "886e030c2fc5",
+      "category": "editorial",
+      "source": "동아일보 사설",
+      "region": "kr",
+      "title": "[사설]“민주주의는 그런 게 아니다”… 與 자성과 변화로 답하라",
+      "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258676/2",
+      "publishedAt": "2026-12-23T14:30:00.000Z",
+      "description": "조희대 대법원장에 대한 탄핵소추를 규탄하는 대학생들의 대규모 집회가 23일 서울 서대문구 신촌에서 열렸다. 24개 대학 소속 학생 등 8500여 명은 ‘민주헌정질서 수호를 위한 전국 대학 총학생회 공동행동’이 주최한 집회를 마친 뒤 서강대교를 건너 여의도 국회까지 행진했다. 대학 총학생회들이 함께 집회를 연 것은 12·3 비상계엄 때 윤석열 전 대통령의 퇴진을 외친 이후 2년 만이다. 32개 대학 총학생회는 이날 집회에서 발표한 공동 시국선언에서 “국회는 의석수를 앞세운 사법부 압박을 중단하고 권력 분립의 선을 넘지 말라”며 국민으로부터 다수의 의석을 받았다는 사실만으로 다른 헌법 기관의 독립성을 침해할 권한까지 부여되는 것은 아니라고 지적했다. 권력 견제의 도구를 권력 확장의 수단으로 사용하지 말라며 “민주주의는 그런 것이 아니다”라고도 했다. 국회 다수당이 권력의 절제와 숙의의 과정 없이 밀어붙인 탄핵소추가 정당했는지 묻는 대학생들의 집단적인 의사 표명은 전국으로 번지고 있다",
+      "author": null,
+      "summary": "조희대 대법원장에 대한 탄핵소추를 규탄하는 대학생들의 대규모 집회가 23일 서울 서대문구 신촌에서 열렸다. 24개 대학 소속 학생 등 8500여 명은 ‘민주헌정질서 수호를 위한 전국 대학 총학생회 공동행동’이 주최한 집회를 마친 뒤 서강대교를 건너 여의도 국회까지 행진했다. 대학 총학생회들이 함께 집회를 연 것은 12·3 비상계엄 때 윤석열 전 대통령의 퇴진을 외친 이후 2년 만이다.",
+      "summarySource": "rss"
+    },
+    {
+      "id": "c1655da925b5",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "This Is the Part of Jacky Liang’s Story I Can’t Stop Thinking About",
+      "link": "https://www.nytimes.com/2026/12/23/opinion/liang-jiecai-jacky-language.html",
+      "publishedAt": "2026-12-23T14:29:26.000Z",
+      "description": "Language helps decide who is believed, who is respected and who gets to tell the story.",
+      "author": "Claudine Ko",
+      "summary": "Language helps decide who is believed, who is respected and who gets to tell the story.",
+      "summarySource": "rss"
+    },
+    {
+      "id": "6daf83852f1c",
+      "category": "editorial",
+      "source": "동아일보 사설",
+      "region": "kr",
+      "title": "[사설]재판소원 첫 인용… 헌재에서 뒤집힌 대법 판결",
+      "link": "https://www.donga.com/news/Opinion/article/all/20261223/135258680/2",
+      "publishedAt": "2026-12-23T14:27:00.000Z",
+      "description": "헌법재판소가 대법원에서 확정된 2건의 판단을 무효화하는 결정을 23일 내렸다. 법원의 확정판결에 기본권 침해 소지가 있는지 헌재가 다시 심사하는 재판소원 제도가 도입된 지 9개월 만에 나온 헌재의 첫 인용 결정이다. 사법부가 과거 잘못 판단한 사건을 재심을 통해 스스로 뒤집는 경우는 있었다. 하지만 대법원의 확정 재판이 다른 헌법기관에 의해 취소된 것은 헌정사상 처음이다. 우선 헌재는 녹십자가 대법원의 이른바 심리불속행 기각 판결을 대상으로 제기한 재판소원 사건을 재판관 9명의 전원일치 의견으로 인용했다. 앞서 녹십자는 공정거래법 위반 형사 사건에 대해 지난해 12월 대법원에서 무죄 확정 판결을 받았다. 그러나 동일한 사안의 과징금 취소를 요구하는 행정소송이 올해 2월 대법원에서 기각되자, 본안 심리 없이 종결된 점을 문제 삼았다. 헌재는 “같은 사안에 대해 정반대의 판단을 받는 상황이라면 당사자는 합리적인 이유를 제시받아야 한다”며 “대법원이 법을 자의적으로 해석해 재판청구권을",
+      "author": null,
+      "summary": "헌법재판소가 대법원에서 확정된 2건의 판단을 무효화하는 결정을 23일 내렸다. 법원의 확정판결에 기본권 침해 소지가 있는지 헌재가 다시 심사하는 재판소원 제도가 도입된 지 9개월 만에 나온 헌재의 첫 인용 결정이다. 사법부가 과거 잘못 판단한 사건을 재심을 통해 스스로 뒤집는 경우는 있었다. 하지만 대법원의 확정 재판이 다른 헌법기관에 의해 취소된 것은 헌정사상 처음이다.",
+      "summarySource": "rss"
+    },
+    {
+      "id": "f45daaff9b6f",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "How a single gatekeeper makes lawyers more expensive",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/23/aba-chokehold-legal-education-is-loosening/",
+      "publishedAt": "2026-12-23T14:00:21.000Z",
+      "description": "When the government constricts supply, prices go up.",
+      "author": "Julia Cartwright",
+      "summary": "When the government constricts supply, prices go up.",
+      "summarySource": "rss"
+    },
+    {
+      "id": "790939924981",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "Democrats, this is your chance to honor the flag Trump has sullied",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/23/democratic-support-ukraine-would-be-patriotic-rebuke-trump/",
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "description": "The president’s amorality and Ukraine’s moral grandeur present progressives with an opening to show their patriotism.",
+      "author": "George F. Will",
+      "summary": "The president’s amorality and Ukraine’s moral grandeur present progressives with an opening to show their patriotism.",
+      "summarySource": "rss"
+    },
+    {
+      "id": "7bdcdf298e5e",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[기자메모]AI 시대 맞이한 신춘문예 80돌…앞서가는 기술, 쫓아가는 고민",
+      "link": "https://www.khan.co.kr/article/202612232019015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-23T11:19:01.000Z",
+      "description": "올해 신춘문예 응모작 수를 보고 많이 놀랐다. 소설은 2146편. 지난해 839편에 비해 1307편이 늘었다. 이 정도 증가는 기록적인 것을 넘어서 ‘이상 현상’이라고 표현할 수밖에 없다. 시 역시 총접수 편수만 1만건이 넘었다. 문학 평론이 117편 접수된 것은 더 놀라웠다. 소설과 시보다 학술적인 접근이 필요한 평론은 매해 30편 안팎으로 접수된다. 학···",
+      "author": "고희진 기자",
+      "summary": "올해 신춘문예 응모작 수를 보고 많이 놀랐다. 소설은 2146편. 지난해 839편에 비해 1307편이 늘었다. 이 정도 증가는 기록적인 것을 넘어서 ‘이상 현상’이라고 표현할 수밖에 없다. 시 역시 총접수 편수만 1만건이 넘었다. 문학 평론이 117편 접수된 것은 더 놀라웠다. 소설과 시보다 학술적인 접근이 필요한 평론은 매해 30편 안팎으로 접수된다. 학···",
+      "summarySource": "rss"
+    },
+    {
+      "id": "d1e40fe0e55f",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[기고]“무엇을 바꾸었는가” 묻는 사회…호주 성평등 40년의 교훈",
+      "link": "https://www.khan.co.kr/article/202612232007015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-23T11:07:01.000Z",
+      "description": "40년 전 호주는 직장 내 성평등은 더 이상 개인이 해결해야 할 문제가 아니라고 판단했다. 여성이 직면한 장벽을 사업주가 직접 파악해 조치하도록 한 것이다. 1986년 당시로서는 획기적인 발상이었다. 호주는 사업주의 책임을 명문화하기 위해 수십년간 노력해왔으며, 1969년과 1972년 각각 ‘동일노동 동일임금’과 ‘동일가치노동 동일임금’ 원칙을 확립했다. ···",
+      "author": "제프 로빈슨 주한 호주대사",
+      "summary": "40년 전 호주는 직장 내 성평등은 더 이상 개인이 해결해야 할 문제가 아니라고 판단했다. 여성이 직면한 장벽을 사업주가 직접 파악해 조치하도록 한 것이다. 1986년 당시로서는 획기적인 발상이었다. 호주는 사업주의 책임을 명문화하기 위해 수십년간 노력해왔으며, 1969년과 1972년 각각 ‘동일노동 동일임금’과 ‘동일가치노동 동일임금’ 원칙을 확립했다. ···",
+      "summarySource": "rss"
+    },
+    {
+      "id": "666d439ec2cc",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[역사와 현실]5·16 지지했던 대학생들과 오늘",
+      "link": "https://www.khan.co.kr/article/202612232007005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-23T11:07:00.000Z",
+      "description": "“이제 조국은 새로운 역사의 전환점에 섰다. 부패의 요소를 제거하고 새로운 혁명정부가 등장했다.” 1961년 5·16쿠데타 이후 일주일이 지난 5월23일에 발표된 성명이다. 어디서 발표된 성명일까. 서울대 학생회가 ‘대학신문’에 발표한 성명이다. 이 성명을 실은 기사의 제목은 ‘4·19와 5·16은 동일목표’였다. 당시 서울대 학생회가 극우 세력이었냐고? ···",
+      "author": "권혁은 한국체대 교양교직과정부 조교수",
+      "summary": "“이제 조국은 새로운 역사의 전환점에 섰다. 부패의 요소를 제거하고 새로운 혁명정부가 등장했다.” 1961년 5·16쿠데타 이후 일주일이 지난 5월23일에 발표된 성명이다. 어디서 발표된 성명일까. 서울대 학생회가 ‘대학신문’에 발표한 성명이다. 이 성명을 실은 기사의 제목은 ‘4·19와 5·16은 동일목표’였다. 당시 서울대 학생회가 극우 세력이었냐고? ···",
+      "summarySource": "rss"
+    }
+  ],
+  "summarizedAt": "2026-12-24T02:22:03.008Z",
+  "summaryStats": {
+    "llm": 39,
+    "fallback": 11,
+    "model": "claude-haiku-4-5"
+  }
+}
