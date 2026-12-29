@@ -1,0 +1,901 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-29T04:08:03.604Z",
+  "categories": [
+    {
+      "id": "it",
+      "label": "IT·과학·AI"
+    },
+    {
+      "id": "economy",
+      "label": "경제·금융"
+    },
+    {
+      "id": "politics",
+      "label": "정치·사회"
+    },
+    {
+      "id": "world",
+      "label": "세계·국제"
+    },
+    {
+      "id": "editorial",
+      "label": "사설·칼럼",
+      "opinion": true,
+      "summaryMaxChars": 220
+    }
+  ],
+  "feedStatus": [
+    {
+      "source": "Ars Technica",
+      "category": "it",
+      "ok": true,
+      "matched": 3
+    },
+    {
+      "source": "Hacker News",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "TechCrunch",
+      "category": "it",
+      "ok": true,
+      "matched": 9
+    },
+    {
+      "source": "The Verge",
+      "category": "it",
+      "ok": true,
+      "matched": 5
+    },
+    {
+      "source": "블로터",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "전자신문",
+      "category": "it",
+      "ok": true,
+      "matched": 10
+    },
+    {
+      "source": "ZDNet Korea",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "BBC Business",
+      "category": "economy",
+      "ok": true,
+      "matched": 7
+    },
+    {
+      "source": "The Guardian",
+      "category": "economy",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "매일경제 경제",
+      "category": "economy",
+      "ok": true,
+      "matched": 27
+    },
+    {
+      "source": "연합뉴스",
+      "category": "economy",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "경향신문 사회",
+      "category": "politics",
+      "ok": true,
+      "matched": 32
+    },
+    {
+      "source": "경향신문 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 23
+    },
+    {
+      "source": "노컷뉴스",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "서울신문",
+      "category": "politics",
+      "ok": true,
+      "matched": 4
+    },
+    {
+      "source": "연합뉴스 사회",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "연합뉴스 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 60
+    },
+    {
+      "source": "SBS 뉴스",
+      "category": "politics",
+      "ok": true,
+      "matched": 4
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "world",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "BBC World",
+      "category": "world",
+      "ok": true,
+      "matched": 13
+    },
+    {
+      "source": "NPR",
+      "category": "world",
+      "ok": true,
+      "matched": 4
+    },
+    {
+      "source": "The Guardian",
+      "category": "world",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "연합뉴스 국제",
+      "category": "world",
+      "ok": true,
+      "matched": 39
+    },
+    {
+      "source": "매일경제 증권",
+      "category": "economy",
+      "ok": true,
+      "matched": 29
+    },
+    {
+      "source": "경향신문 오피니언",
+      "category": "editorial",
+      "ok": true,
+      "matched": 14
+    },
+    {
+      "source": "NYT Opinion",
+      "category": "editorial",
+      "ok": true,
+      "matched": 6
+    },
+    {
+      "source": "The Guardian Opinion",
+      "category": "editorial",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "Washington Post Opinions",
+      "category": "editorial",
+      "ok": true,
+      "matched": 8
+    },
+    {
+      "source": "동아일보 사설",
+      "category": "editorial",
+      "ok": true,
+      "matched": 15
+    },
+    {
+      "source": "동아일보 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 14
+    },
+    {
+      "source": "조선일보",
+      "category": "politics",
+      "ok": true,
+      "matched": 2
+    },
+    {
+      "source": "동아일보 경제",
+      "category": "economy",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "머니투데이",
+      "category": "economy",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "Wired",
+      "category": "it",
+      "ok": true,
+      "matched": 8
+    },
+    {
+      "source": "DW News",
+      "category": "world",
+      "ok": true,
+      "matched": 15
+    }
+  ],
+  "items": [
+    {
+      "id": "2f3cdb65c801",
+      "category": "it",
+      "source": "TechCrunch",
+      "region": "intl",
+      "title": "에너지 저장 기술의 큰 성장, 더욱 밝은 미래 앞",
+      "link": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+      "publishedAt": "2026-12-28T14:04:00.000Z",
+      "description": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
+      "author": "Tim De Chant",
+      "summary": "리튬이온 배터리가 전력망의 판을 뒤집었고, 새로운 에너지 저장 기술들이 더욱 큰 변화를 가져올 것으로 보인다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "cc5cae8d482a",
+      "category": "it",
+      "source": "Ars Technica",
+      "region": "intl",
+      "title": "동작 추적 기술 입은 비둘기, 천적 경보 전파 방식 보여주다",
+      "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "publishedAt": "2026-12-28T14:00:34.000Z",
+      "description": "Awareness of predators seems to spread like a contagion through gaze networks.",
+      "author": "Federica Sgorbissa",
+      "summary": "모션캡처 기술을 입은 비둘기를 통해 천적 인식이 시선 네트워크를 통해 전염병처럼 퍼져나가는 것을 확인했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "9eba02b21450",
+      "category": "it",
+      "source": "The Verge",
+      "region": "intl",
+      "title": "아마존 에코 쇼 16, 주방에 진정한 컴퓨터를 놓다",
+      "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "publishedAt": "2026-12-28T14:00:00.000Z",
+      "description": "The Echo Show 16 is now more tablet than smart display. Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus. But its sheer size and high cost will be a deal-breaker for many. I've been testing the Show 16 home for a week, and one thing is already clear: Amazon has finally moved beyond the idea of a voice assistant with a screen attached. Th",
+      "author": null,
+      "summary": "아마존 에코 쇼 16은 단순한 음성 어시스턴트 화면을 넘어 가족 조직화, 스마트홈 제어, 사진 표시 등이 가능한 가정용 컴퓨터로 진화했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "ea0dd4b16512",
+      "category": "it",
+      "source": "전자신문",
+      "region": "kr",
+      "title": "가슴 키우려다 그만...'여성 가슴' 돼버린 남성",
+      "link": "https://www.etnews.com/20261228000304",
+      "publishedAt": "2026-12-28T13:30:00.000Z",
+      "description": "가슴을 키우기 위해 수술받은 남성의 가슴이 여성의 가슴처럼 변해버린 사연이 화제입니다. 아일랜드에 거주하는 브라질 출신 인플루언서 레시엘 자르손은 지난 9월 지방흡입을 받기 위해 튀르키예를 찾았습니다. 상담 과정에서 가슴에 보형물을 넣어 볼륨을 키우는 방법을 제안받았고 지방흡입과 함께 수술을 진행했습니다. 레시엘 씨는 200~250mL 크기의 남성용 보형물을 요청했지만, 수술 후 가슴이 둥글게 부풀어 오른 것을 보고 이상함을 느꼈습니다. 의료진",
+      "author": "이창민",
+      "summary": "브라질 출신 인플루언서가 터키에서 가슴 확대 수술을 받았으나 의료진이 남성용 보형물 대신 여성용 보형물을 삽입했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "535832d7115b",
+      "category": "it",
+      "source": "Ars Technica",
+      "region": "intl",
+      "title": "AI가 보안의 모든 것을 바꾼 2026년",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "publishedAt": "2026-12-28T13:00:38.000Z",
+      "description": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "author": "Dan Goodin",
+      "summary": "2026년은 보안 분야에서 AI의 긍정적, 부정적, 과장된 측면들이 모두 드러난 해였다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "e6b5d5e5b0b6",
+      "category": "it",
+      "source": "The Verge",
+      "region": "intl",
+      "title": "이메일 관리, 이제 AI에 맡길 시간",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "publishedAt": "2026-12-28T13:00:00.000Z",
+      "description": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near when we don't have to engage with an email platform directly. It can't come soon enough. This summer, I noticed the AI agents I was testing were flagging a couple of interesting emails. They were things that would h",
+      "author": null,
+      "summary": "이메일 관리의 번거로움이 증대되면서 AI 에이전트가 중요 메시지를 자동으로 선별해주는 미래가 임박했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "f369c2d67550",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "배터리 오래가는 최고의 노트북 6종",
+      "link": "https://www.wired.com/story/best-laptops-for-battery-life/",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "description": "Laptop battery life has improved significantly over the past few years, thanks in part to more efficient chips. These are among the longest-lasting options",
+      "author": "Luke Larsen",
+      "summary": "노트북 배터리 성능이 효율적인 칩 개발 덕분에 지난 몇 년간 크게 향상되었으며 가장 오래 지속되는 모델들을 소개했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "73f52b9f7423",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "기기의 카메라와 마이크 감시 여부를 확인하는 방법",
+      "link": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "description": "Do you always feel like somebody’s watching you? You’re not alone. Here’s how to take precautions to know for sure that you aren’t being surveilled.",
+      "author": "Justin Pot",
+      "summary": "기기의 카메라와 마이크 감시 우려가 커지면서 감시당하지 않기 위한 사전 조치 방법을 소개했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "ae6c82f95cdf",
+      "category": "it",
+      "source": "전자신문",
+      "region": "kr",
+      "title": "美, 쿠바 정밀 타격…韓 금융·산업·안보 영향 촉각",
+      "link": "https://www.etnews.com/20261228000427",
+      "publishedAt": "2026-12-28T08:54:26.000Z",
+      "description": "도널드 트럼프 미국 대통령은 28일(현지시간) 소셜미디어 트루스소셜을 통해 미군과 미 남부사령부가 쿠바에 대한 정밀 타격을 단행했다고 밝혔다. 트럼프 대통령은 아바나항의 군사시설과 해군 조선소를 파괴하고 공격용 드론과 미사일 관련 무기를 제거했다고 주장했다. 피트 헤그세스 미국 국방장관도 공습에 F-35 전투기가 투입됐다며 쿠바의 보복 시 압도적인 무력으로 대응하겠다고 경고했다. 미국 당국자들은 이번 작전이 제한적으로 진행됐으며 추가 공격 계획",
+      "author": "정치연",
+      "summary": "트럼프 미국 대통령은 미군과 남부사령부가 쿠바의 군사시설과 해군 조선소를 공격했으며 F-35 전투기가 투입되었다고 발표했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "9c96e181c491",
+      "category": "it",
+      "source": "TechCrunch",
+      "region": "intl",
+      "title": "트럼프, 칩 수출 제한 법안이 대만 공격을 불가피하게 만든다고 경고",
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "description": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "author": "Anthony Ha",
+      "summary": "트럼프 대통령은 의회 공화당원들에게 새로운 칩 수출 통제가 제3차 세계대전으로 이어질 수 있다고 경고했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "580d1e6e26b2",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "개미들도 6조씩 던졌다…배당 챙긴 기관마저 떠나면 코스피 어쩌나",
+      "link": "https://www.mk.co.kr/news/stock/12244588",
+      "publishedAt": "2026-12-28T13:03:04.000Z",
+      "description": "美中갈등에 양도세 회피 매물 코스피 반도체 대형주 동반하락 7거래일간 개인 6조 순매도에 29일 삼성전자 배당락 앞두고 기관까지 자금 이탈 우려 커져미·중 갈등이 심화될 조짐이 나..",
+      "author": "매일경제",
+      "summary": "미·중 갈등과 양도세 회피 매물로 인해 코스피가 7거래일간 반도체 대형주를 중심으로 하락했으며, 개인이 6조원을 순매도하고 삼성전자 배당락을 앞두고 기관도 자금 이탈이 우려되고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "49e5878a86ae",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "iM금융지주 황병우 회장 연임",
+      "link": "https://www.mk.co.kr/news/economy/12244489",
+      "publishedAt": "2026-12-28T10:08:23.000Z",
+      "description": "황병우 iM금융지주 회장(사진)이 연임에 성공했다. 28일 iM금융지주 회장후보추천위원회는 회의를 열고 차기 회장 후보로 황 회장을 추천했다고 밝혔다. 회추위는 앞서 지난 9월 ..",
+      "author": "매일경제",
+      "summary": "황병우 iM금융지주 회장이 회장후보추천위원회로부터 차기 회장 후보로 추천되어 연임에 성공했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b98cd1c52272",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "[단독] \"공무원도 9천피는 못참죠\"…마통 빚투 4년만에 늘었다는데",
+      "link": "https://www.mk.co.kr/news/economy/12244488",
+      "publishedAt": "2026-12-28T09:54:27.000Z",
+      "description": "4년간 줄었던 공무원 사용액 올해 상반기에 6% 넘게 증가 직장인 포함 총 10조원 돌파줄곧 감소하던 공무원 마이너스통장 사용이 올해 늘어난 것으로 나타났다. 상반기 증시 활황에 ..",
+      "author": "매일경제",
+      "summary": "4년간 감소하던 공무원의 마이너스통장 사용액이 올해 상반기 증시 활황에도 불구하고 6% 이상 증가하여 직장인 포함 총 10조원을 넘어섰다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "9e57b7b05c3f",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "[단독] \"저기는 성과급 520% 준대요\"…눈치싸움 시작된 '호실적' 은행권",
+      "link": "https://www.mk.co.kr/news/economy/12244487",
+      "publishedAt": "2026-12-28T09:48:20.000Z",
+      "description": "신한銀, 성과급 520% 축포 쏘자 역대급 실적 다른 은행원도 기대 작년 350%보다 최대 170%P ↑ 대신 임금인상률은 3%로 제한해신한은행 노사가 역대 최대 수준인 ‘520..",
+      "author": "매일경제",
+      "summary": "신한은행이 역대 최대 수준인 성과급 520%를 제시하면서 은행권 간 눈치싸움이 시작됐으며, 작년 350%보다 170%포인트 인상됐지만 임금인상률은 3%로 제한했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "11bcc0a5609f",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "주가 하락 막으려 도입한 공매도 규제…기업에는 이득이라고? [너드의 투자법]",
+      "link": "https://www.mk.co.kr/news/stock/12244486",
+      "publishedAt": "2026-12-28T09:46:48.000Z",
+      "description": "암스테르담대·라이스대 연구결과주식시장이 고전할 때면 어김없이 등장하는 단어들이 있습니다. 하나는 ‘증권시장안정펀드’, 그리고 다른 하나는 ‘공매도 금지’입니다. 엄밀한 정량 분석을..",
+      "author": "매일경제",
+      "summary": "주식시장이 어려울 때 도입되는 공매도 금지 같은 규제가 오히려 기업에는 이득이 될 수 있다는 암스테르담대와 라이스대의 연구 결과가 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "efc79ffdd240",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "\"내 사이즈가 아니에요\" - 선물 반품·교환·환불 권리",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T09:25:52.000Z",
+      "description": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+      "author": null,
+      "summary": "소비자들은 반품, 교환, 환불 등 다양한 권리를 가지고 있으며, 연말 성수기에는 대다수 점포들이 이를 초과 제공하고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b1e5afc3a7d5",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "[2027 신년기획] 경제 韓의 절반인데 시총 앞선 대만증시",
+      "link": "https://www.mk.co.kr/news/stock/12244443",
+      "publishedAt": "2026-12-28T08:46:07.000Z",
+      "description": "국제통화기금(IMF)이 대만의 올해 명목 국내총생산(GDP)을 세계 22위(1조200억달러)로 전망했다. 세계 12위인 한국(2조2460억달러)의 45% 수준이다. 반면 대만 증시..",
+      "author": "매일경제",
+      "summary": "국제통화기금이 대만의 올해 GDP를 세계 22위인 1조200억달러로 전망했으며, 이는 한국의 45% 수준이지만 대만 증시의 시가총액이 한국을 앞서고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "8d93bc0554a2",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "[2027 신년기획] \"기업가치 높이면 ESG평가 가점\"",
+      "link": "https://www.mk.co.kr/news/stock/12244436",
+      "publishedAt": "2026-12-28T08:45:19.000Z",
+      "description": "3년 뒤 내가 투자한 기업의 매출과 이익이 얼마나 될까. 대만증권거래소(TWSE)는 상장사들이 투자자들의 이런 질문에 숫자로 답하도록 최근 공시 규제를 오히려 완화했다. 그동안 T..",
+      "author": "매일경제",
+      "summary": "대만증권거래소가 상장사들이 기업가치를 높이면 ESG평가 가점을 부여하고, 투자자들의 미래 실적 질문에 답하도록 공시 규제를 완화했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "27f2c6609554",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "트럼프, AI칩 수출 제한 법안에 서명 거부",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T08:29:23.000Z",
+      "description": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "author": null,
+      "summary": "트럼프 대통령은 AI칩 수출을 엄격히 제한하는 법안이 미·중 관계를 손상시킨다며 서명을 거부하겠다고 했지만, 법안의 진행은 허용하겠다고 밝혔다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "eb5ade32d539",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "싱가포르, 엔비디아 칩 스캔들에서 메가스피드 고소한 첫 국가",
+      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T03:37:58.000Z",
+      "description": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "author": null,
+      "summary": "싱가포르가 엔비디아 칩 스캔들 관련 혐의로 메가스피드를 고소한 첫 번째 국가가 됐으며, 불법 칩 밀반출과 전직 임원의 혐의가 관련되어 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "cff29d4bb728",
+      "category": "politics",
+      "source": "경향신문 사회",
+      "region": "kr",
+      "title": "7년 만에 모인 인천대 학생들···'대법원장 탄핵·유담 교수 임용 의혹' 규탄",
+      "link": "https://www.khan.co.kr/article/202612282258001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+      "publishedAt": "2026-12-28T13:58:00.000Z",
+      "description": "학생총회서 규탄 결의안 2건 가결두 안건 모두 찬성률 90% 넘어인천대 전체학생총회. 연합뉴스인천대 학생들이 7년 만에 소집된 학생총회에서 국회의 조희대 대법원장 탄핵소추와 유담 교수 임용 과정에서 제기된 의혹에 대한 규탄 결의안을 각각 채택했다. 두 안건 모두 찬성률이 90%를 넘었다.인천대 제43대 중앙운영위원회는 28일 송도캠퍼스 대강당에서 학생총회를···",
+      "author": "강정의 기자",
+      "summary": "인천대 학생총회가 조희대 대법원장 탄핵소추와 유담 교수 임용 의혹 규탄 결의안을 채택했으며 두 안건 모두 90% 이상의 찬성률을 기록했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "14ed2f98499e",
+      "category": "politics",
+      "source": "연합뉴스 정치",
+      "region": "kr",
+      "title": "鄭, 金징계 기각에 \"민주당 공정한가\"…친청 \"정의가 위험 처해\"(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261228170151001",
+      "publishedAt": "2026-12-28T13:52:26.000Z",
+      "description": "(서울=연합뉴스) 김남권 박경준 오규진 기자 = 더불어민주당 정청래 전 대표는 28일 8·17 전당대회에서 '신천지 당원 집단 가입' 의혹을 제...",
+      "author": "박경준",
+      "summary": "정청래 전 대표는 민주당의 김민석 대표에 대한 징계 청원 기각이 불공정하다며 반발했고, 친청계는 정의 위기를 지적했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "cf7e7e23b326",
+      "category": "politics",
+      "source": "연합뉴스 정치",
+      "region": "kr",
+      "title": "金 징계 기각에 '석청대전' 재점화…당 내홍 악화일로",
+      "link": "https://www.yna.co.kr/view/AKR20261228170700001",
+      "publishedAt": "2026-12-28T13:47:06.000Z",
+      "description": "(서울=연합뉴스) 박재하 강태우 오규진 기자 = 더불어민주당 윤리심판원이 28일 김민석 대표에 대한 징계 청원을 기각하면서 친명(친이재명)계 당...",
+      "author": "박재하",
+      "summary": "민주당이 김민석 대표의 징계를 기각하면서 친명계와 친청계 간 갈등이 재점화되고 당내 내홍이 악화되고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "03d2eb2ec438",
+      "category": "politics",
+      "source": "SBS 뉴스",
+      "region": "kr",
+      "title": "민주당 윤리심판원, 김민석 징계 청원 기각…친청계 \"공정과 상식 어디에\"",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913369",
+      "publishedAt": "2026-12-28T13:32:00.000Z",
+      "description": "▲ 김민석 민주당 대표민주당 윤리심판원이 김민석 대표의 '신천지 발언'과 관련한 징계 청원을 기각했습니다.이창환 윤리심…",
+      "author": "spirit@sbs.co.kr(김관진)",
+      "summary": "민주당 윤리심판원이 김민석 대표의 신천지 발언 관련 징계 청원을 기각했으며, 친청계는 공정성 문제를 제기했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "554f56552762",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "친청계, 김민석 징계청원 기각에 \"도저히 받아들일 수 없어···최민희보다 엄중한 책임 물어야\"",
+      "link": "https://www.khan.co.kr/article/202612282222001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-12-28T13:22:00.000Z",
+      "description": "최민희(오른쪽부터), 한민수, 이성윤 더불어민주당 최고위원이 지난달 13일 국회 소통관에서 현안관련 기자회견을 하고 있다. 공동취재사진친정청래(친청)계 의원들이 28일 김민석 더불어민주당 대표에 대한 징계 청원 기각에 대해 “도저히 받아들일 수 없다”며 “최민희 의원에게 들이댄 잣대를 김 대표에게도 똑같이 댄다면, 김 대표에게 더 엄중한 책임을 물어야 하는···",
+      "author": "민서영 기자",
+      "summary": "친청계 의원들은 김민석 대표 징계 기각 결정이 최민희 의원에게 적용된 기준과 불일치한다며 이중잣대를 비판했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "7e628b9e23d4",
+      "category": "politics",
+      "source": "동아일보 정치",
+      "region": "kr",
+      "title": "김민석 '신천지 의혹 제기' 징계 기각…정청래 \"민주당 공정한가\" 반발",
+      "link": "https://www.donga.com/news/Politics/article/all/20261228/135280238/1",
+      "publishedAt": "2026-12-28T13:09:00.000Z",
+      "description": "더불어민주당 김민석 대표의 ‘반분신(반명·분열주의·신천지) 3자 비밀 연합’ 의혹 발언에 대한 징계 청원이 28일 기각됐다. 친청(친정청래)계 최민희 의원에 대한 당원 자격정지 2년의 중징계가 확정된 지 일주일 만으로 당내 갈등이 더욱 고조될 것으로 보인다.당 윤리심판원은 이날 오후 서울 여의도 중앙당사에서 회의를 열고 김 대표에 대한 징계 청원을 기각했다. 이창환 윤리심판원장은 회의 직후 기자들과 만나 신천지 신도 당원 가입 의혹제기와 관련해 김 대표가 경쟁 후보를 특정해 지목하지 않았다며 “특정 전당대회 후보나 해당 후보를 지지하는 당원들의 명예를 훼손하거나 모욕한 것으로 볼 수는 없다”고 기각 사유를 설명했다. 윤리심판원은 당원정비 태스크포스(TF) 조사에서 신천지의 당원 개입이 일부 확인됐다는 점도 고려됐다고 밝혔다.앞서 김 대표는 8·17 전당대회 과정에서 반명(반이재명)·분열주의·신천지 세력의 비밀 연합 의혹을 제기했다. 그러나 당 자체 조사에서 3자 연합의 증거가 나오지",
+      "author": null,
+      "summary": "민주당이 김민석 대표의 신천지 의혹 발언 관련 징계를 기각했으며, 친청계는 최민희 의원 사건과의 이중잣대를 비판했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "0e3746e03c7d",
+      "category": "politics",
+      "source": "경향신문 사회",
+      "region": "kr",
+      "title": "관세사 수석의 남편도 'AI 부정행위' 입건",
+      "link": "https://www.khan.co.kr/article/202612282200005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+      "publishedAt": "2026-12-28T13:00:00.000Z",
+      "description": "화공기술사 시험 현장서 적발경찰, 부부 공모 가능성 조사 중경찰이 화공안전기술사 시험에서 인공지능(AI)을 이용해 부정행위를 저지른 혐의를 받는 40대 남성을 수사 중이다. 이 남성은 같은 혐의로 이미 경찰 수사를 받고 있는 올해 관세사 시험 수석 합격자의 남편으로 알려졌다.28일 경향신문 취재를 종합하면, 서울경찰청 광역수사단 반부패수사대는 최근 위계공무···",
+      "author": "김태욱 기자",
+      "summary": "관세사 시험 수석 합격자의 남편이 화공안전기술사 시험에서 인공지능을 이용한 부정행위로 경찰에 입건돼 부부 공모 가능성을 조사받고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "1a2be1d8eeae",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "이 대통령 \"내가 독재? 국힘은 반성부터 하라\"",
+      "link": "https://www.khan.co.kr/article/202612282131025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-12-28T12:31:02.000Z",
+      "description": "“불법계엄이 독재” SNS 잇단 글난국 돌파 위한 ‘진영 대결’ 분석임명장 수여…관례 깨고 당일 공지 이재명 대통령이 28일 청와대에서 한준호 행정안전부 장관에게 임명장을 수여하고 있다. 청와대는 그동안 국무위원들의 임명식 일정을 전날 출입기자단에 공지해왔지만, 이날은 당일에 알렸다. 청와대 제공날 선 언어로 야당 직접 겨냥 ‘대립각’ ‘모두의 대통령’ ···",
+      "author": "정환보 기자",
+      "summary": "이재명 대통령이 독재 비판에 반박하며 국민의힘의 반성을 촉구했고, 임명식을 관례를 깨고 당일에 공지했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "895f03cb7337",
+      "category": "politics",
+      "source": "서울신문",
+      "region": "kr",
+      "title": "'북한 노동신문' 개방 1년… 무관심에 열람자 예년 수준",
+      "link": "https://www.seoul.co.kr/news/newsView.php?id=20261229006002",
+      "publishedAt": "2026-12-28T09:09:13.000Z",
+      "description": "정부가 북한 노동신문을 일반에 공개한 지 30일로 1년을 맞지만 열람자 숫자는 예년과 별 차이가 없는 것으로 나타났다. 개방 당시 북한의 체제 선전물이 무분별하게 퍼질 수 있다는 우려가 제기됐지만 북한에 대한 국민들의 관심 자체가 줄면서 기존 북한 연구자 외에는 노동신문을 찾아보지 않은 것으로 분석된다. 서울신문이 28일 통일부의 ‘노동신문 이용실적 통계’를 분석한 결과 올해 1~11월 북한자료센터 디지털 아카이브를 통한 노동신문 열람자 수는 988명, 열람 건수는 8만 7166건으로 집계됐다. 지난해 같은 기간 열람자 수(933명)와 열람 건수(8만 4777건)에 비해 소폭 증가한 수준이다. 2024년과 비교하면 오히려 열람자 수와 건수는 줄어들었다. 2024년 같은 기간 열람자 수는 1032명, 열람 건수는 10만 2245건이었다. 정부는 지난해 12월 30일 노동신문을 특수자료에서 일반자료로 재분류했다. 기존에는 북한자료센터에서 별도의 신청서를 작성해야 노동신문을 볼 수 있었지만 일반자료 전환 이후에는 누구나 신청 절차 없이 열람할 수 있게 됐다. 그럼에도 자료를 열람한 숫자와 건수는 의미 있는 변화를 보이지 않은 것이다. 노동신문에 대한 관심이 저조한",
+      "author": "이주원 기자",
+      "summary": "정부가 북한 노동신문을 일반 공개한 지 1년이 지났으나 열람자 수는 예년 수준으로 북한에 대한 국민 관심이 저조한 것으로 나타났다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "606e64db3051",
+      "category": "politics",
+      "source": "조선일보",
+      "region": "kr",
+      "title": "\"이세희 닮은, 9살 연하 마케팅女\" 허경환, AI 의심 속 '007작전' ♥story싹 공개",
+      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GM4TSMBXMY3WCZBUGM4TCZJRGQ/",
+      "publishedAt": "2026-12-27T21:19:00.000Z",
+      "description": "[OSEN=김수형 기자] ‘미운 우리 새끼’에서 허경환이 9세 연하 예비신부와의 첫 만남부터 결혼을 결심한 이유, 2세 소식까지 모두 공개했다. 배우 이세희 닮은꼴이라는 예비신부의 미모에 AI 합성 의혹(?)까지 불거진 가운데, 비밀 연애 비하인드도 전해져 눈길을 끌었다.27일 방송된 SBS 예능 ‘미운 우리 새끼’에서는 최근 자필 편지를 통해 결혼과 2세",
+      "author": "OSEN",
+      "summary": "배우 허경환이 예능 프로그램에서 9세 연하의 예비신부와의 첫 만남과 결혼 결심 이유를 공개했으나 신부의 미모에 AI 합성 의혹이 불거졌다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "1e0156d64d53",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "[속보] 트럼프 \"쿠바 반격은 어리석은 짓…추가 공격은 불필요\"",
+      "link": "https://www.yna.co.kr/view/AKR20261228174700071",
+      "publishedAt": "2026-12-28T14:58:44.000Z",
+      "description": "(",
+      "author": "백나리",
+      "summary": "트럼프 대통령은 쿠바의 반격을 '어리석은 짓'이라고 비판하며 미국의 추가 공격은 불필요하다고 밝혔다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "4fb303d78069",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "[속보] 트럼프 \"미국 본토에 대한 직접적 위협에 쿠바 공습\"",
+      "link": "https://www.yna.co.kr/view/AKR20261228174600071",
+      "publishedAt": "2026-12-28T14:56:48.000Z",
+      "description": "(",
+      "author": "백나리",
+      "summary": "트럼프 대통령은 미국 본토에 대한 직접적 위협을 이유로 쿠바 공습을 감행했다고 발표했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "efb4b9563c51",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하락 출발",
+      "link": "https://www.yna.co.kr/view/AKR20261228174500009",
+      "publishedAt": "2026-12-28T14:55:31.000Z",
+      "description": "·",
+      "author": "국제뉴스공용1",
+      "summary": "미국의 쿠바 공격과 중국 반도체 규제 강화 뉴스에 뉴욕증시가 하락세로 출발했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "61fde0200e89",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "미국이 공개한 쿠바 드론 사진이 '별로 위협적이지 않다'는 분석",
+      "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T14:47:15.000Z",
+      "description": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
+      "author": null,
+      "summary": "이코노미스트 워싱턴 국장은 미국이 제시한 쿠바 위협의 심각성과 공유된 드론 사진 사이에 괴리가 있다고 지적했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "992d59a3ef8a",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "미국은 왜 쿠바를 공격했나?",
+      "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T14:19:07.000Z",
+      "description": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+      "author": null,
+      "summary": "BBC 보안 담당 기자 프랭크 가드너가 미국의 쿠바 공격 배경과 향후 전개를 분석했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "f899bcc60f47",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "아프리카가 자체 인형로봇을 만들 수 있을까?",
+      "link": "https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-28T14:09:00.000Z",
+      "description": "From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simply import these intelligent machines or develop and control its own?",
+      "author": null,
+      "summary": "케냐와 에티오피아 등에서 인형로봇이 확산되면서, 아프리카가 기술을 단순히 수입할지 아니면 자체 개발·제어할지가 중요한 과제가 되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "e6b8fb27bcda",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "미국의 쿠바 공격과 메가스피드의 불법 칩 거래 혐의",
+      "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+      "publishedAt": "2026-12-28T12:24:34.000Z",
+      "description": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+      "author": "Brittney Melton",
+      "summary": "트럼프 대통령은 쿠바에 대한 군사 공격으로 드론과 미사일 프로그램을 제거했다고 발표했고, 메가스피드는 불법 칩 거래 혐의로 기소됐다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "119850ab199b",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "다트 선수 보 그리브스, 월드 챔피언십에서 여성 선수 최고 성적",
+      "link": "https://www.dw.com/en/beau-greaves-history-making-darts-player-aiming-for-world-title/a-80304458?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-28T11:04:00.000Z",
+      "description": "Beau Greaves is making headlines at the 2027 World Darts Championship, progressing further than any woman has before. Where has the 22-year-old superstar come from?",
+      "author": null,
+      "summary": "보 그리브스는 2027년 월드 다트 챔피언십에서 역사상 가장 멀리 진출한 여성 선수가 되어, 22세의 이 신성이 국제 무대에서 주목받고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "fff3b2bca465",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "중동의 쿠르드족 영향력이 쇠퇴하고 있나?",
+      "link": "https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-28T10:14:00.000Z",
+      "description": "It's been a year of political setbacks for the Kurds in Turkey, Syria and Iraq. Across the region, Kurdish influence and autonomy are facing fresh challenges.",
+      "author": null,
+      "summary": "터키, 시리아, 이라크의 쿠르드족이 지난 1년간 정치적 후퇴를 겪었으며, 지역 전역에서 쿠르드족의 영향력과 자치권이 새로운 도전에 직면했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "5e73bdcae803",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "전쟁 피로에 지친 미국, 대만 방위에 소극적으로",
+      "link": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped",
+      "publishedAt": "2026-12-28T09:49:18.000Z",
+      "description": "Amid the wars, data shows Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year. Though overall support stays high, experts cite conflict fatigue.",
+      "author": "Jan Camenzind Broomby",
+      "summary": "올해 미국인의 중국 대만 침공 시 직접 개입 지지도가 하락했으며, 전문가들은 각종 분쟁으로 인한 국민 피로도를 원인으로 지적했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "26846093882c",
+      "category": "editorial",
+      "source": "동아일보 사설",
+      "region": "kr",
+      "title": "[사설]美, 쿠바 공습… '트럼프 남은 2년' 이런 장면 몇 번 더 보게 될까",
+      "link": "https://www.donga.com/news/Opinion/article/all/20261228/135279998/2",
+      "publishedAt": "2026-12-28T14:30:00.000Z",
+      "description": "미국이 28일 쿠바에 대한 전격적인 공습을 단행해 수도 아바나 항구의 군사 시설과 해군 조선소 등을 파괴했다. 현지 시간 새벽 F-35 전투기들이 주도한 기습 직후 도널드 트럼프 대통령은 소셜미디어에 “내 지시로 상당한 규모의 공격용 드론과 미사일 프로그램을 제거하기 위한 정밀 타격이 성공했다”며 쿠바 정부를 ‘존속해서는 안 될 잔혹한 독재 정권’이라고 불렀다. 공습은 트럼프 대통령이 크리스마스 연휴를 맞아 자신의 별장인 플로리다주 마러라고에 머물고 있는 가운데 이뤄졌다. 올해 초 니콜라스 마두로 베네수엘라 대통령 생포·압송, 2월 말 시작된 대대적인 이란 공격에 이어 나온 쿠바 공습은 미국의 이익을 위해서라면 압도적인 군사력을 거리낌 없이 사용할 수 있다는 ‘힘의 우선주의’를 다시 한번 확인시켜 줬다. 공습 직전 “쿠바를 해방시킬 기회가 왔다”고 밝힌 트럼프 대통령은 그간 경제 제재 조치를 잇달아 취하며 압박의 강도를 높여 왔다. 마두로 정권 붕괴 뒤에는 쿠바의 주요 원유 공급원",
+      "author": null,
+      "summary": "동아일보는 트럼프의 쿠바 공습을 미국의 '힘의 우선주의'를 보여주는 사례로 분석하며, 앞으로 비슷한 군사행동이 반복될 수 있음을 우려했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "1d2d6f4be452",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "트럼프의 쿠바 공격, 정당성을 찾는 전쟁",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/28/trumps-cuba-attack-is-war-search-justification/",
+      "publishedAt": "2026-12-28T14:27:49.000Z",
+      "description": "The president’s intent to oust the regime has long been obvious.",
+      "author": "Max Boot",
+      "summary": "Max Boot는 트럼프 대통령의 쿠바 정권 붕괴 의도가 이미 명백했다고 지적했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "18b9610963ac",
+      "category": "editorial",
+      "source": "동아일보 사설",
+      "region": "kr",
+      "title": "[사설]도움받은 이가 돕는 이로… 우리 사회 데우는 기부의 힘",
+      "link": "https://www.donga.com/news/Opinion/article/all/20261228/135280002/2",
+      "publishedAt": "2026-12-28T14:27:00.000Z",
+      "description": "철근공이던 강상국 씨(64)는 추락사고 후유증으로 일을 놓은 뒤 술로 끼니를 때웠다. 그를 일으켜 세운 것은 복지관의 반찬 만들기 사업이었다. 건강을 되찾은 그는 기초생활수급자이면서도 매달 2만 원을 후원하고 유산 기부까지 약정했다. 국립암센터에서 폐암 치료비를 지원받고 새 삶을 찾은 70대 김모 씨는 빠듯한 생계급여를 쪼개 매달 1만 원을 센터에 보낸다. 가장 간절할 때 내밀어 준 손의 온기를 또렷이 기억하기에 기꺼이 손을 건네는 것이다. 동아일보가 전한 ‘기부를 낳은 기부’ 사연들은 차가운 세밑에 잔잔한 울림을 준다. 보육원을 떠나며 원장과 영양사가 모아 준 후원금을 발견한 송희석 씨(27)는 9년째 같은 시설의 동생 3명에게 매달 1만 원씩 보낸다. 김정윤 씨(21)는 초등학생 때 자신의 곁을 지킨 멘토 언니를 떠올리며 이제 가정위탁 아동의 길잡이가 됐다. 희망브리지 전국재해구호협회에 따르면 구호성금 수혜자 7751명이 6년간 다시 기부한 금액만 18억8450만 원에 달한다.",
+      "author": null,
+      "summary": "동아일보는 기초생활수급자와 의료지원 수혜자들이 나중에 다시 기부자가 되어 선순환을 이루는 사례들을 소개하며 기부의 긍정적 영향력을 강조했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "f5a111981864",
+      "category": "editorial",
+      "source": "동아일보 사설",
+      "region": "kr",
+      "title": "[사설]대입-내신 빠진 '맹탕' 백년대계… 4년 허송한 '옥상옥' 국교위",
+      "link": "https://www.donga.com/news/Opinion/article/all/20261228/135280000/2",
+      "publishedAt": "2026-12-28T14:24:00.000Z",
+      "description": "국가교육위원회가 ‘2028∼2037년 국가교육발전계획’ 시안을 28일 공개했다. 이번 시안은 ‘창의적 학습 국가’를 목표로 7개 영역, 70개 세부 추진 과제로 62쪽을 꽉 채웠지만 정작 핵심은 비어 있었다. 수능·내신 등 대입 개편안은 물론 초등 교과서 한자 병기, 초등 저학년 오후 3시 하교, 고교학점제 외부 전문가 교원 자격 부여, 교원 감축 같은 핵심 쟁점들은 모두 빠진 것이다. 2022년 9월 출범한 국교위가 4년 넘게 다섯 차례나 발표를 미룬 끝에 꺼낸 첫 작품이 ‘맹탕’이라는 비판을 피하기 어렵게 됐다. 이번 시안에 제시된 추진 과제는 ‘공정한 출발과 전인적 성장’ ‘교육과정과 평가 혁신’ ‘평생 학습권 보장’ ‘인공지능(AI) 시대 학습 기반 구축’ 등 마치 교육학개론 목차 같은 당연하고 선언적인 말로 가득했다. 시행령에 명시된 추진 과제별 시간표나 재원 마련 방안도 없었다. 교육부와 교육청이 이처럼 추상적인 수사를 정책으로 구현할 수 있을지 의문이다. 오죽하면 “계",
+      "author": null,
+      "summary": "동아일보는 국교위의 발전계획 시안이 대입·내신 개편, 초등 한자 병기 등 핵심 쟁점들을 모두 빠뜨렸다며 '맹탕'이라고 비판했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "6ab55929ca92",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "나는 훌륭한 기술 독점자가 되었을 텐데",
+      "link": "https://www.nytimes.com/2026/12/28/opinion/anthropic-ipo-envy.html",
+      "publishedAt": "2026-12-28T12:52:08.000Z",
+      "description": "Feeling some jealousy over the huge paydays for A.I. tech investors? Let me help. I’ve been dealing with financial envy all my life.",
+      "author": "Joel Stein",
+      "summary": "Joel Stein은 AI 기술 투자자들의 거액 수익에 느끼는 질투심을 다루며, 평생 재정 질투를 경험해온 자신의 이야기를 나눴다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "95271bb8365d",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "돋보이다: 2026년 최고의 책들",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/28/standout-eight-writers-pick-best-books-2026/",
+      "publishedAt": "2026-12-28T12:30:00.000Z",
+      "description": "Writers’ picks of the year, from fiction to ancient history, economics to current affairs.",
+      "author": "Washington Post Opinions",
+      "summary": "Washington Post는 소설부터 고대사, 경제학, 시사에 이르는 다양한 분야의 2026년 최고의 책들을 선정하여 소개했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "1db4f9932efb",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[김재인의 피지컬vs디지털]이해하는 '나들'의 공동체",
+      "link": "https://www.khan.co.kr/article/202612282003005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-28T11:03:00.000Z",
+      "description": "AI 시대에 지식이 필요 없다는 말은 틀리거나 지나친 과장이다 지식의 장소는 외장 기억 매체일 수 있지만 지식의 주체는 각 개인이다 지식에 있어 ‘우리’라는 별도의 주체는 없으며‘나들’이 있을 뿐이다 지식은 공동체를 이룬 ‘이해하는 각자’에 의해 겨우 지탱된다 공동체는 이해하는 나와 이해하지 못하는 나, 두 부류의 개인들로 이루어져 있다 이해하는···",
+      "author": "김재인 경희대 비교문화연구소 교수",
+      "summary": "김재인 교수는 AI 시대에도 지식이 필수이며, 지식의 주체는 개인이고 공동체는 이해하는 각자로 이루어진다고 주장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "edace1a58998",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "2026년의 가장 좋은 문장들",
+      "link": "https://www.nytimes.com/2026/12/28/opinion/best-sentences-2026.html",
+      "publishedAt": "2026-12-28T11:00:21.000Z",
+      "description": "A loopy year meant for lively prose.",
+      "author": "Frank Bruni",
+      "summary": "Frank Bruni는 소용돌이쳤던 2026년이 생생한 산문을 낳은 한 해라고 평가했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "7996789474cc",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[생각그림]하루에 한 가지 소원",
+      "link": "https://www.khan.co.kr/article/202612282000035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-28T11:00:03.000Z",
+      "description": "종이에 아크릴(53×78㎝)어릴 적에는 좋아하는 만화를 보려면 그 시간에 맞춰 티브이 앞에 앉아서 기다리곤 했습니다. 만화가 나오는 시간이 하필이면 저녁 먹는 시간이랑 겹쳐버리면, 엄마한테 혼나면서 후다닥 밥을 먹고 빨리 티브이 앞으로 가곤 했습니다. 좋아했던 만화 중에 하루 한 가지 소원을 들어주는 라는 만화가 있었습니다. ···",
+      "author": "김상민 기자",
+      "summary": "어린 시절 좋아하던 만화와 추억을 되돌아보며, 과거의 소원을 품었던 순간들을 그리워했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "cfa118687e09",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[직설]잘 누며 삽니다",
+      "link": "https://www.khan.co.kr/article/202612282000025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-28T11:00:02.000Z",
+      "description": "플랫 화이트가 좋다. 씁쓸한 샷의 맛에 부드러운 우유의 질감이 어우러진 커피. 무언가 시작하기 전 마시면 반짝 집중력이 생긴다. 가끔 정말 힘들어 드러눕고 싶을 때면 연유가 잔뜩 든 스패니시 라테를 마신다. 카페에 오래 머물고 싶을 때는 카푸치노를 시킨다. 큰 머그잔에 가득 담긴, 우유 향이 폴폴 나는 따뜻한 커피를 시간을 두고 나누어 마신다. 왜 이렇게 ···",
+      "author": "김지우 작가·‘굴러라 구르님’ 대표",
+      "summary": "김지우 작가는 각기 다른 종류의 커피를 마시며 느끼는 개인의 감정과 순간들을 통해 삶의 위로와 의미를 찾는다고 표현했다.",
+      "summarySource": "llm"
+    }
+  ],
+  "summarizedAt": "2026-12-29T04:12:26.162Z",
+  "summaryStats": {
+    "llm": 50,
+    "fallback": 0,
+    "model": "claude-haiku-4-5"
+  }
+}
