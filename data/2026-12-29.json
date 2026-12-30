@@ -1,0 +1,905 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-30T02:28:00.424Z",
+  "categories": [
+    {
+      "id": "it",
+      "label": "IT·과학·AI"
+    },
+    {
+      "id": "economy",
+      "label": "경제·금융"
+    },
+    {
+      "id": "politics",
+      "label": "정치·사회"
+    },
+    {
+      "id": "world",
+      "label": "세계·국제"
+    },
+    {
+      "id": "editorial",
+      "label": "사설·칼럼",
+      "opinion": true,
+      "summaryMaxChars": 220
+    }
+  ],
+  "feedStatus": [
+    {
+      "source": "Ars Technica",
+      "category": "it",
+      "ok": true,
+      "matched": 6
+    },
+    {
+      "source": "Hacker News",
+      "category": "it",
+      "ok": true,
+      "matched": 1
+    },
+    {
+      "source": "TechCrunch",
+      "category": "it",
+      "ok": true,
+      "matched": 8
+    },
+    {
+      "source": "The Verge",
+      "category": "it",
+      "ok": true,
+      "matched": 6
+    },
+    {
+      "source": "블로터",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "전자신문",
+      "category": "it",
+      "ok": false,
+      "error": "fetch failed",
+      "matched": 0
+    },
+    {
+      "source": "ZDNet Korea",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "BBC Business",
+      "category": "economy",
+      "ok": true,
+      "matched": 2
+    },
+    {
+      "source": "The Guardian",
+      "category": "economy",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "매일경제 경제",
+      "category": "economy",
+      "ok": true,
+      "matched": 36
+    },
+    {
+      "source": "연합뉴스",
+      "category": "economy",
+      "ok": true,
+      "matched": 2
+    },
+    {
+      "source": "경향신문 사회",
+      "category": "politics",
+      "ok": true,
+      "matched": 24
+    },
+    {
+      "source": "경향신문 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 39
+    },
+    {
+      "source": "노컷뉴스",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "서울신문",
+      "category": "politics",
+      "ok": true,
+      "matched": 2
+    },
+    {
+      "source": "연합뉴스 사회",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "연합뉴스 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 77
+    },
+    {
+      "source": "SBS 뉴스",
+      "category": "politics",
+      "ok": true,
+      "matched": 17
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "world",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "BBC World",
+      "category": "world",
+      "ok": true,
+      "matched": 10
+    },
+    {
+      "source": "NPR",
+      "category": "world",
+      "ok": true,
+      "matched": 6
+    },
+    {
+      "source": "The Guardian",
+      "category": "world",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "연합뉴스 국제",
+      "category": "world",
+      "ok": true,
+      "matched": 36
+    },
+    {
+      "source": "매일경제 증권",
+      "category": "economy",
+      "ok": true,
+      "matched": 32
+    },
+    {
+      "source": "경향신문 오피니언",
+      "category": "editorial",
+      "ok": true,
+      "matched": 11
+    },
+    {
+      "source": "NYT Opinion",
+      "category": "editorial",
+      "ok": true,
+      "matched": 10
+    },
+    {
+      "source": "The Guardian Opinion",
+      "category": "editorial",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "Washington Post Opinions",
+      "category": "editorial",
+      "ok": true,
+      "matched": 14
+    },
+    {
+      "source": "동아일보 사설",
+      "category": "editorial",
+      "ok": false,
+      "error": "타임아웃 15000ms",
+      "matched": 0
+    },
+    {
+      "source": "동아일보 정치",
+      "category": "politics",
+      "ok": false,
+      "error": "타임아웃 15000ms",
+      "matched": 0
+    },
+    {
+      "source": "조선일보",
+      "category": "politics",
+      "ok": true,
+      "matched": 5
+    },
+    {
+      "source": "동아일보 경제",
+      "category": "economy",
+      "ok": false,
+      "error": "타임아웃 15000ms",
+      "matched": 0
+    },
+    {
+      "source": "머니투데이",
+      "category": "economy",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "Wired",
+      "category": "it",
+      "ok": true,
+      "matched": 10
+    },
+    {
+      "source": "DW News",
+      "category": "world",
+      "ok": true,
+      "matched": 12
+    }
+  ],
+  "items": [
+    {
+      "id": "20a45cdbe61a",
+      "category": "it",
+      "source": "Hacker News",
+      "region": "intl",
+      "title": "인터넷 아카이브에 1,700개 레이브 테이프 업로드",
+      "link": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "publishedAt": "2026-12-29T14:34:50.000Z",
+      "description": "Article URL: https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html Comments URL: https://news.ycombinator.com/item?id=51104263 Points: 375 # Comments: 122",
+      "author": "cainxinth",
+      "summary": "1,700개의 레이브 테이프가 인터넷 아카이브(Internet Archive)에 업로드되어 누구나 접근할 수 있게 되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "d39ef219e24c",
+      "category": "it",
+      "source": "The Verge",
+      "region": "intl",
+      "title": "모든 것을 갖춘 게이머를 위한 엘리트 컨트롤러 Aeon Pro",
+      "link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "description": "The Aeon Pro has a slightly less traditional button layout, allowing it to accommodate a screen at the top. | Photo: Brad Bourque / The Verge SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released one in some time. The buttons, joysticks, and triggers are excellent, and there are features you won't find on most other Xbox / PC controllers, including swappable batteries and a built-in OLED display. The lu",
+      "author": null,
+      "summary": "SteelSeries의 새 게임 컨트롤러 Aeon Pro는 OLED 디스플레이와 교체 가능한 배터리, 우수한 버튼과 조이스틱 등을 갖춘 고급 게이머용 컨트롤러이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "7ce70a9d047d",
+      "category": "it",
+      "source": "The Verge",
+      "region": "intl",
+      "title": "전화 경험을 재정의하는 새 앱",
+      "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "description": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls with the people you care about. Sounds suspiciously wholesome, right? Catch helps you find pockets of time throughout your day when you'd be open to a phone call, like when you're in the car or on a walk. During those chunks of time, you can indicate in the app that you're available for a phone call. Catch will indicate your availability to whichever",
+      "author": null,
+      "summary": "Clicks 공동창업자가 개발한 Catch 앱은 사용자의 일과 중 전화 가능한 시간대를 찾아주고 그 가용성을 친구들과 공유해준다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "5d6ba2c1d2ee",
+      "category": "it",
+      "source": "Ars Technica",
+      "region": "intl",
+      "title": "2027년 주목할 보건 뉴스: RFK Jr. 이후의 전망",
+      "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+      "publishedAt": "2026-12-29T13:00:18.000Z",
+      "description": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+      "author": "Beth Mole",
+      "summary": "RFK Jr.의 반백신 의제로 도전이 많던 한 해 이후, 2027년 보건 분야에서 기대할 만한 여러 소식들이 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "5a9f6d12c256",
+      "category": "it",
+      "source": "Ars Technica",
+      "region": "intl",
+      "title": "2026년 최고의 영화들",
+      "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+      "publishedAt": "2026-12-29T12:00:15.000Z",
+      "description": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
+      "author": "Jennifer Ouellette",
+      "summary": "2026년은 코미디, 드라마, 전기영화, 다큐멘터리, SF, 호러 등 다양한 장르에서 훌륭한 작품들을 제시했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "bdc4afc504e5",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "Dell XPS 13 vs. Surface Laptop: 두 우수한 노트북 비교",
+      "link": "https://www.wired.com/story/dell-xps-13-vs-surface-laptop/",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "description": "I've reviewed multiple versions of the XPS 13 and Surface Laptop, and they repeatedly are at the top of my list for recommendations. Here’s how these two excellent laptops compare.",
+      "author": "Luke Larsen",
+      "summary": "평론가가 여러 버전의 XPS 13과 Surface Laptop을 검토한 결과, 두 노트북 모두 최고 추천 명단에 오르는 우수한 제품임을 확인했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "5b44012339af",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "아이픽스잇의 Workbench: 휴대폰 속 수리 작업실",
+      "link": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "description": "The repair-focused organization offers a new way to track everything you might one day need to fix—and keep it all maintained.",
+      "author": "Boone Ashworth",
+      "summary": "수리 전문 조직 iFixit이 휴대폰에서 수리 필요 항목을 추적하고 유지보수하는 Workbench 앱을 선보였다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "5e7fb60ecca1",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "Chromebook vs. PC 노트북: Chrome OS, Windows, Googlebook 비교",
+      "link": "https://www.wired.com/story/chromebooks-vs-windows-laptops/",
+      "publishedAt": "2026-12-29T11:30:00.000Z",
+      "description": "Here’s everything you need to know about choosing between a Chromebook, a similarly priced Windows laptop, and the new Googlebook.",
+      "author": "Luke Larsen",
+      "summary": "Chromebook, Windows 노트북, 그리고 새로운 Googlebook 중에서 사용자에게 맞는 제품을 선택하기 위한 완전 비교 가이드이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "a5afb46d3620",
+      "category": "it",
+      "source": "TechCrunch",
+      "region": "intl",
+      "title": "2027년 근로자들을 위한 AI의 선물: 더 많은 보안 취약점",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "publishedAt": "2026-12-28T22:30:28.000Z",
+      "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "author": "Connie Loizos",
+      "summary": "AI는 아직 대량 실직을 초래하지 않았지만, 초급 프로그래머의 일자리를 압박하면서 동시에 사이버 위협 방어 인력 수요를 증가시킬 것으로 예측된다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "89a3a6fec923",
+      "category": "it",
+      "source": "TechCrunch",
+      "region": "intl",
+      "title": "단어 맞추기 게임이 AI를 제어할 수 있을까?",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "publishedAt": "2026-12-28T21:27:00.000Z",
+      "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "author": "Aditya Mehta",
+      "summary": "Perplexity는 단어 맞추기 게임 형태로 최첨단 AI 모델의 실제 역량을 정확히 측정할 수 있는 평가 방법을 제시했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "be0e5b5f3b1c",
+      "category": "economy",
+      "source": "연합뉴스",
+      "region": "kr",
+      "title": "그랜드코리아레저 경영본부장에 김용섭 전 문체부 정책관",
+      "link": "https://www.yna.co.kr/view/AKR20261229178300030",
+      "publishedAt": "2026-12-29T11:09:03.000Z",
+      "description": "(서울=연합뉴스) 이상서 기자 = 그랜드코리아레저(GKL)는 신임 경영본부장에 김용섭 전 문화체육관광부 지역문화정책관을 임명했다고 29일 밝혔다...",
+      "author": "이상서",
+      "summary": "(서울=연합뉴스) 이상서 기자 = 그랜드코리아레저(GKL)는 신임 경영본부장에 김용섭 전 문화체육관광부 지역문화정책관을 임명했다고 29일 밝혔다...",
+      "summarySource": "rss"
+    },
+    {
+      "id": "02a0518e543c",
+      "category": "economy",
+      "source": "연합뉴스",
+      "region": "kr",
+      "title": "'876가구 공급' 서울 미아16구역 도심복합사업 무산",
+      "link": "https://www.yna.co.kr/view/AKR20261229174400003",
+      "publishedAt": "2026-12-29T10:51:26.000Z",
+      "description": "(세종=연합뉴스) 오진송 기자 = 서울 강북구 미아16구역에 주택 876가구를 공급하는 도심 공공주택 복합사업(도심복합사업)이 주민 동의 요건을...",
+      "author": "오진송",
+      "summary": "(세종=연합뉴스) 오진송 기자 = 서울 강북구 미아16구역에 주택 876가구를 공급하는 도심 공공주택 복합사업(도심복합사업)이 주민 동의 요건을...",
+      "summarySource": "rss"
+    },
+    {
+      "id": "49238e44ec85",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "과표 하위 2구간만 상한 높여…연봉 5천만원땐 年19만원 감세",
+      "link": "https://www.mk.co.kr/news/economy/12245420",
+      "publishedAt": "2026-12-29T10:45:54.000Z",
+      "description": "29일 정부가 4년 만에 소득세 과세표준을 손질하고 나선 배경엔 이른바 '스텔스 증세'에 대한 비판이 있다. 고물가로 직장인의 실질소득은 제자리인데 명목 임금이 오르며 세 부담만 ..",
+      "author": "매일경제",
+      "summary": "29일 정부가 4년 만에 소득세 과세표준을 손질하고 나선 배경엔 이른바 '스텔스 증세'에 대한 비판이 있다. 고물가로 직장인의 실질소득은 제자리인데 명목 임금이 오르며 세 부담만 ..",
+      "summarySource": "rss"
+    },
+    {
+      "id": "9a9ebfe448d9",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "가맹점주 5명만 모여도 본사와 납품가 협상가능",
+      "link": "https://www.mk.co.kr/news/economy/12245414",
+      "publishedAt": "2026-12-29T10:41:34.000Z",
+      "description": "앞으로 같은 브랜드 프랜차이즈 가맹점주들이 5명만 모여도 점주단체를 만들어 본사와 식자재 납품단가나 판촉비 분담 비율 등 거래 조건을 놓고 협의할 수 있게 된다. 본사는 정당한 이..",
+      "author": "매일경제",
+      "summary": "앞으로 같은 브랜드 프랜차이즈 가맹점주들이 5명만 모여도 점주단체를 만들어 본사와 식자재 납품단가나 판촉비 분담 비율 등 거래 조건을 놓고 협의할 수 있게 된다. 본사는 정당한 이..",
+      "summarySource": "rss"
+    },
+    {
+      "id": "1ab60cf386ee",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "해외법인 ‘징검다리’로 세금 피했나…한국오라클 1조원 조세소송",
+      "link": "https://www.mk.co.kr/news/economy/12245384",
+      "publishedAt": "2026-12-29T10:07:30.000Z",
+      "description": "글로벌 기업 조세회피 대응 세미나 “법원, 중간 법인만 보고 판단” 지적 “거래 전 과정 살펴 소득 귀속 따져야”다국적기업의 조세회피 여부를 판단할 때 중간 법인뿐 아니라 거래 구..",
+      "author": "매일경제",
+      "summary": "글로벌 기업 조세회피 대응 세미나 “법원, 중간 법인만 보고 판단” 지적 “거래 전 과정 살펴 소득 귀속 따져야”다국적기업의 조세회피 여부를 판단할 때 중간 법인뿐 아니라 거래 구..",
+      "summarySource": "rss"
+    },
+    {
+      "id": "f0c6a88795d4",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "“전쟁 나면 결국 드론 싸움이더라”…美 쿠바 공습에 들썩이는 드론주",
+      "link": "https://www.mk.co.kr/news/stock/12245375",
+      "publishedAt": "2026-12-29T09:02:25.000Z",
+      "description": "對드론 방어체계 사업 확대 한화시스템 13% 올라 타격·요격용 드론 생산 니어스랩도 10% 급등미국이 쿠바를 공습한 영향으로 국내 드론 관련주가 일제히 급등했다. 미국이 공격용 드..",
+      "author": "매일경제",
+      "summary": "對드론 방어체계 사업 확대 한화시스템 13% 올라 타격·요격용 드론 생산 니어스랩도 10% 급등미국이 쿠바를 공습한 영향으로 국내 드론 관련주가 일제히 급등했다. 미국이 공격용 드..",
+      "summarySource": "rss"
+    },
+    {
+      "id": "1fdaded98d48",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "내년엔 4500피? 7800피?…투자 고수들의 증시 전망 [2027 대예측]",
+      "link": "https://www.mk.co.kr/news/stock/12245369",
+      "publishedAt": "2026-12-29T08:56:13.000Z",
+      "description": "2027 증시 대예측 ① 시장 전망2027년 주식시장은 어떤 흐름일까. 상고하저일까, 상저하고일까. 매경플러스가 국내 자산운용업계를 대표하는 펀드매니저 7명에게 새해 증시 전망을 ..",
+      "author": "매일경제",
+      "summary": "2027 증시 대예측 ① 시장 전망2027년 주식시장은 어떤 흐름일까. 상고하저일까, 상저하고일까. 매경플러스가 국내 자산운용업계를 대표하는 펀드매니저 7명에게 새해 증시 전망을 ..",
+      "summarySource": "rss"
+    },
+    {
+      "id": "6d8707a8622d",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "[단독] 비밀번호 안 털려도 해킹당한다…MS 서버 악성파일 320배 폭증",
+      "link": "https://www.mk.co.kr/news/stock/12245368",
+      "publishedAt": "2026-12-29T08:55:21.000Z",
+      "description": "해커들 MS웹서버 집중 공격 무단침입해 원격으로 장악 클라우드·AI 인증키도 노려 韓기업 서버 노후돼 먹잇감 카카오클라우드도 해킹 공격최근 운영 중인 웹 서버가 뚫린 A사는 해커의..",
+      "author": "매일경제",
+      "summary": "해커들 MS웹서버 집중 공격 무단침입해 원격으로 장악 클라우드·AI 인증키도 노려 韓기업 서버 노후돼 먹잇감 카카오클라우드도 해킹 공격최근 운영 중인 웹 서버가 뚫린 A사는 해커의..",
+      "summarySource": "rss"
+    },
+    {
+      "id": "8d14046a39bb",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "Man who sofa surfed for two years calls for housing action",
+      "link": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T07:10:17.000Z",
+      "description": "Barry Gelling sought help from charity Housing Matters before securing a home in Ramsey.",
+      "author": null,
+      "summary": "Barry Gelling sought help from charity Housing Matters before securing a home in Ramsey.",
+      "summarySource": "rss"
+    },
+    {
+      "id": "3b2b8c091213",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "Cost of living increases debt concerns",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T06:28:44.000Z",
+      "description": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
+      "author": null,
+      "summary": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
+      "summarySource": "rss"
+    },
+    {
+      "id": "fa755cf00b2e",
+      "category": "politics",
+      "source": "SBS 뉴스",
+      "region": "kr",
+      "title": "한준호에 공개 지시한 이 대통령…'가짜 뉴스 챙겨달라'",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915170",
+      "publishedAt": "2026-12-29T14:53:00.000Z",
+      "description": "이재명 대통령이 오늘 국무회의에서 한준호 행정안전부 장관에게 공개 업무 지시를 내렸습니다. 가짜뉴스 대응을 챙기라는 거였습니다. 국민의힘에선 이 소식이 가짜뉴스인 줄 알았다며 비난이 쏟아졌습니다.하정연 기자가 취재했습니다.",
+      "author": "ha@sbs.co.kr(하정연 기자)",
+      "summary": "이재명 대통령이 국무회의에서 한준호 행정안전부 장관에게 가짜뉴스 대응을 지시했으나, 국민의힘에서는 이를 의심하고 비난했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "a1b94d15328e",
+      "category": "politics",
+      "source": "SBS 뉴스",
+      "region": "kr",
+      "title": "파견 연장 동의안 국회 통과…'일몰법안' 연내 처리 위기",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915168",
+      "publishedAt": "2026-12-29T14:50:00.000Z",
+      "description": "해외 파병부대 파견 기한 연장 동의안 등 7개 안건이 여야 대치 속에 국회 본회의를 가까스로 통과했습니다. 하지만 올해 연장하지 못하면 효력이 …",
+      "author": "spring@sbs.co.kr(김보미 기자)",
+      "summary": "해외 파병부대 파견 기한 연장 동의안을 포함한 7개 안건이 여야 대치 속에 국회 본회의를 가까스로 통과했으나 일몰법안의 연내 처리가 위기에 처했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "32a6a655d60f",
+      "category": "politics",
+      "source": "조선일보",
+      "region": "kr",
+      "title": "[태평로] 떠나길 거부하는 86세대의 마지막 추태",
+      "link": "https://www.chosun.com/opinion/taepyeongro/2026/12/29/5UGGX7BBXJCLXOQQNADZ6NEFDA/",
+      "publishedAt": "2026-12-29T14:36:00.000Z",
+      "description": "",
+      "author": "김태훈 논설위원",
+      "summary": "86세대가 정치에서 떠나려 하지 않는 현상을 마지막 추태라고 평가한 조선일보 사설이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "e21bfb9bab5a",
+      "category": "politics",
+      "source": "연합뉴스 정치",
+      "region": "kr",
+      "title": "홍익대, '조희대 탄핵 규탄' 결의안 가결…98.8% 찬성",
+      "link": "https://www.yna.co.kr/view/AKR20261229183500004",
+      "publishedAt": "2026-12-29T14:35:43.000Z",
+      "description": "(서울=연합뉴스) 전재훈 기자 = 홍익대 학생들이 29일 오후 학생총회를 열고 국회의 조희대 대법원장 탄핵소추에 대한 규탄 결의안을 공식 채택했...",
+      "author": "전재훈",
+      "summary": "홍익대 학생들이 국회의 조희대 대법원장 탄핵소추에 대한 규탄 결의안을 98.8% 찬성으로 가결했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "54e8514fd05c",
+      "category": "politics",
+      "source": "연합뉴스 정치",
+      "region": "kr",
+      "title": "울산대·UNIST 학생총회서 '대법원장 탄핵소추 규탄' 입장 결의",
+      "link": "https://www.yna.co.kr/view/AKR20261229182600057",
+      "publishedAt": "2026-12-29T14:07:13.000Z",
+      "description": "(울산=연합뉴스) 김용태 기자 = 울산 주요 대학인 울산대학교와 울산과학기술원(UNIST) 학생들이 29일 나란히 학생총회를 열고 조희대 대법원...",
+      "author": "김용태",
+      "summary": "울산대와 UNIST 학생들이 조희대 대법원장 탄핵소추를 규탄하는 입장을 나란히 결의했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "a3dc0836adf1",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "여권번호까지 탈탈…법무부, 닷새 만에 '더 크게' 털렸다",
+      "link": "https://www.khan.co.kr/article/202612292132005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-12-29T12:32:00.000Z",
+      "description": "‘하이코리아’서 국내 체류 외국인 개인정보 2만4000건 추가 유출난민신청자 등 신원 특정 가능성…피해 여부 확인 안내도 안 해지난 14일 개인정보 유출 사고가 발생한 법무부 종합 전자정부 포털 ‘하이코리아’에서 닷새 만에 더 큰 규모의 개인정보 유출 사고가 발생했다. 국내 체류 외국인의 여권번호와 체류자격 등 민감한 개인정보가 유출돼 추가 피해가 우려된다···",
+      "author": "이홍근 기자",
+      "summary": "지난 14일 법무부 전자정부 포털에서 발생한 개인정보 유출 사고 이후, 닷새 만에 국내 체류 외국인의 여권번호·체류자격 등이 추가로 유출됐다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "4cd436e0686a",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "이 대통령 \"돌멩이의 도움 필요한 때\"···SNS 통해 지지층 결집 메시지",
+      "link": "https://www.khan.co.kr/article/202612292117025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-12-29T12:17:02.000Z",
+      "description": "SNS 통해 지지층 결집 메시지“국가 균형발전에 역량 총집중” 이재명 대통령이 29일 청와대에서 열린 국무회의에서 발언하고 있다. 청와대사진기자단‘개혁 대 기득권’ 대립 구도 부각에…“쇄신 나서야 지지율 반등” 지적이재명 대통령이 “국민과의 약속을 지키는 데 방해와 장애물이 너무 많다”며 “대통령의 친구들, 돌멩이의 도움이 필요한 때”라고 밝혔다. 조희대 ···",
+      "author": "김윤나영 기자",
+      "summary": "이재명 대통령이 국무회의에서 국민의 도움이 필요함을 강조하며 SNS를 통해 지지층 결집 메시지를 전달했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "3606c178a652",
+      "category": "politics",
+      "source": "경향신문 사회",
+      "region": "kr",
+      "title": "헌재, 국회 측에 '6가지 탄핵소추 사유 모두' 보완 요구",
+      "link": "https://www.khan.co.kr/article/202612292117005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+      "publishedAt": "2026-12-29T12:17:00.000Z",
+      "description": "‘조희대 탄핵’ 첫 변론준비기일조 측엔 계엄날 회의 목적 요구내달 12일, 2차 변론준비기일헌정사상 첫 대법원장 탄핵심판이 시작됐다. 헌법재판소는 국회 측에 조희대 대법원장의 탄핵소추 사유 6가지에 대해 위헌·위법 행위가 구체적으로 정리되지 않았다며 보완을 요구했다. 조 대법원장 측에도 이재명 대통령의 공직선거법 사건 재판 진행 경위 등에 대해 명확히 밝혀···",
+      "author": "김정화 기자·최혜린 기자",
+      "summary": "헌법재판소가 조희대 대법원장 탄핵심판 첫 변론준비기일에서 국회에 탄핵소추 사유 6가지의 구체적 정리를 보완하도록 요구했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "9fddd55f2a97",
+      "category": "politics",
+      "source": "경향신문 사회",
+      "region": "kr",
+      "title": "헌재 \"이재명 사건 검토 누가 지시했나\"…조희대 측 \"답변 불가\"",
+      "link": "https://www.khan.co.kr/article/202612292104025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+      "publishedAt": "2026-12-29T12:04:02.000Z",
+      "description": "첫 변론준비기일 어땠나긴장감 흐른 소심판정 29일 서울 헌법재판소 소심판정에서 열린 조희대 대법원장 탄핵심판 첫 변론준비기일에 정계선·정형식 헌법재판관(뒷줄 왼쪽부터)과 청구인, 피청구인 측 대리인들이 참석해 있다. 공동취재사진계엄 관련 위헌성 공표 등 두고 국회 측엔 “근거 불분명” 지적 조희대 측 “직무정지 목적”엔 “고민 필요해” 사실상 선 그어 ···",
+      "author": "김정화 기자·최혜린 기자",
+      "summary": "헌법재판소가 탄핵심판에서 이재명 사건 검토 지시 경위를 질문했으나, 조희대 측이 답변할 수 없다고 주장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "17553ec46774",
+      "category": "politics",
+      "source": "서울신문",
+      "region": "kr",
+      "title": "\"어떻게 조선이 두 개냐, 반민족적\"이라던 北… 34년 전 남북 '두 국가' 논쟁",
+      "link": "https://www.seoul.co.kr/news/newsView.php?id=20261229500020",
+      "publishedAt": "2026-12-29T00:26:04.000Z",
+      "description": "“하나의 북과 남이지, 어떻게 두 개의 국가예요?”(북측 백남준 남북정치분과위원장) 남과 북이 1992년 남북기본합의서 후속 협상 과정에서 한반도에 두 개의 국가가 존재하는지를 놓고 치열한 논쟁을 벌였던 기록이 공개됐다. 당시 북한은 남북을 두 국가로 보는 것 자체가 ‘반민족적’이라며 오늘날 ‘적대적 두 국가론’과는 정반대의 주장을 펼쳤다. 통일부는 29일 제9차 남북회담 문서를 공개했다. 이번에 공개된 문서는 1992년 1월부터 10월까지 20차례 진행된 남북고위급회담 후속 협상 과정을 기록한 2435쪽 분량이다. 1991년 12월 남북기본합의서 채택 이후 남북연락사무소 설치·운영과 화해 분야 부속합의서 협상 과정 등이 담겼다. 이번 회담 문서에서 눈길을 끄는 대목은 남북이 ‘특수관계’의 성격을 놓고 치열한 공방을 벌였다는 점이다. 앞서 남북은 기본합의서 전문에서 양측의 관계를 ‘나라와 나라 사이의 관계가 아닌 통일을 지향하는 과정에서 잠정적으로 형성되는 특수관계’로 규정했다. 하지만 이를 구체화하는 과정에서 남측은 남북이 각각 독립된 주권국가라는 현실을 인정해야 한다고 주장한 반면 북측은 이를 분열주의적 발상이라며 강하게 반발했다. 1992년 8월 28일",
+      "author": "이주원 기자",
+      "summary": "1992년 남북기본합의서 후속 협상에서 남북이 '특수관계' 성격을 놓고 공방을 벌였는데, 북한은 두 국가론을 반민족적이라 반발한 반면 남측은 주권국가임을 주장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "da8f339c5f75",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "리투아니아, 러에 군사장비 공급 지원 혐의로 5명 구금",
+      "link": "https://www.yna.co.kr/view/AKR20261229184300098",
+      "publishedAt": "2026-12-29T14:52:57.000Z",
+      "description": "(브뤼셀=연합뉴스) 현윤경 특파원 = 러시아 군에 필수 장비 공급을 지원한 혐의로 러시아인을 포함한 5명이 리투아니아에서 구금됐다고 로이터통신이...",
+      "author": "현윤경",
+      "summary": "리투아니아 당국이 러시아 군에 필수 장비 공급을 지원한 혐의로 러시아인을 포함한 5명을 구금했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "84c9c55a9e4a",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "스페인 보수 국민당 집권 눈앞…국왕, 페이호 총리 후보 지명",
+      "link": "https://www.yna.co.kr/view/AKR20261229183600081",
+      "publishedAt": "2026-12-29T14:39:18.000Z",
+      "description": "(파리=연합뉴스) 김정은 특파원 = 스페인 펠리페 6세 국왕이 29일(현지시간) 보수 성향 제1당인 국민당(PP)의 알베르토 누녜스 페이호 대표...",
+      "author": "김정은",
+      "summary": "스페인의 펠리페 6세 국왕이 보수 성향 제1당인 국민당(PP)의 알베르토 누녜스 페이호 대표를 총리 후보자로 공식 지명했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b3e28151730b",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "캘리포니아 시크 사원 총기 난사로 1명 사망, 5명 부상",
+      "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T14:27:41.000Z",
+      "description": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+      "author": null,
+      "summary": "캘리포니아의 시크 사원에서 발생한 총기 난사로 1명이 사망하고 5명이 부상했으며, 경찰은 시크 공동체가 의도적인 표적이 아닌 것으로 보고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b65edb05f01a",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "이탈리아, 우크라 무기 지원에 제동…인도적 지원은 계속",
+      "link": "https://www.yna.co.kr/view/AKR20261229181700109",
+      "publishedAt": "2026-12-29T14:21:46.000Z",
+      "description": "(로마=연합뉴스) 민경락 특파원 = 이탈리아가 우크라이나에 대한 새로운 무기 지원을 현 의회의 남은 임기 동안 중단하기로 한 것으로 전해졌다. ...",
+      "author": "민경락",
+      "summary": "이탈리아가 현 의회의 남은 임기 동안 우크라이나에 대한 새로운 무기 지원을 중단하기로 결정했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "231cfb2a9b30",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "11세 소년, 몽골 최고 불교 지도자 자리 차지",
+      "link": "https://www.dw.com/en/an-11-year-old-takes-mongolia-s-highest-buddhist-throne/a-80314543?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-29T14:14:00.000Z",
+      "description": "Publicly identified only as A. Altannar, the boy was born in the United States. His recognition by the Dalai Lama carries diplomatic sensitivities for neighboring China.",
+      "author": null,
+      "summary": "미국 태생의 11세 소년 A. 알탄나르가 달라이 라마로부터 몽골 최고 불교 지도자로 인정받았으며, 이는 이웃 중국과의 외교적 민감성을 야기한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "873dd9b7e07e",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "나이지리아 공항 인근 항공기 추락, 우크라이나 조종사 포함 4명 사망",
+      "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T13:52:30.000Z",
+      "description": "One survivor was recovered after the plane came down on Monday, authorities say.",
+      "author": null,
+      "summary": "나이지리아 공항 인근에서 항공기가 추락해 우크라이나 조종사를 포함한 4명이 사망했으며, 1명의 생존자가 구출됐다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "a5b2e9c36149",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "미국 쿠바 공격과 미국 범죄 감소의 과학",
+      "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+      "publishedAt": "2026-12-29T12:28:58.000Z",
+      "description": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
+      "author": "Brittney Melton",
+      "summary": "트럼프 대통령의 쿠바 공격에 대해 쿠바는 저항을 맹세했고 미국 쿠바계 주민들은 엇갈린 반응을 보였으며, 미국 범죄는 4년 연속으로 감소했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "249fdb2f1512",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "하시나의 귀국 실패, 인도 외교에 딜레마 초래",
+      "link": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-29T12:24:00.000Z",
+      "description": "Former Bangladeshi PM Sheikh Hasina's attempted return to her country from India has put New Delhi's calculations under scrutiny, highlighting the challenges of balancing political interests and bilateral ties.",
+      "author": null,
+      "summary": "방글라데시의 전직 총리 셰이크 하시나가 인도로부터의 귀국을 시도했으나 실패해 뉴델리의 정치적 판단과 양국 관계의 균형에 대한 검토를 초래했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "f5f02b825782",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "팩트체크: 미국 쿠바 공격과 거짓 연결된 구 영상들",
+      "link": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-29T11:51:00.000Z",
+      "description": "Viral social media posts claim to show US strike on Cuba, featuring footage of explosions and burning streets. But the videos were filmed elsewhere.",
+      "author": null,
+      "summary": "소셜 미디어에서 바이럴된 게시물이 폭발과 화재 장면을 미국의 쿠바 공격으로 주장하지만, 해당 영상들은 실제로 다른 지역에서 촬영된 것이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "0c39cfe29533",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "유엔 긴급회의서 미국이 쿠바 공격 옹호",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+      "publishedAt": "2026-12-29T11:20:54.000Z",
+      "description": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
+      "author": "Kate Bartlett",
+      "summary": "미국 유엔 대사 마이크 월츠는 트럼프 대통령이 증가하는 군사 위협으로부터 미국 본토를 보호하기 위해 조치했다고 주장했으나 주요 동맹국들은 회의적인 반응을 보였다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "78b50f6da95e",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "2026년 최고의 TV 드라마들: 진정한 매력",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/29/real-magic-six-writers-pick-best-tv-shows-2026/",
+      "publishedAt": "2026-12-29T12:30:00.000Z",
+      "description": "Spies, gangsters, football players and socialites: This year had something for everyone.",
+      "author": "Washington Post Opinions",
+      "summary": "2026년은 스파이, 갱스터, 미식축구 선수, 사교계 인물 등 다양한 주제의 드라마를 선보여 모든 취향의 시청자들을 만족시켰다고 평가했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "530f0c981335",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "새해 결심은 자기계발을 벗어나 사회를 위해",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/29/this-new-year-make-resolutions-all-us/",
+      "publishedAt": "2026-12-29T12:15:00.000Z",
+      "description": "Like Benjamin Franklin, you could resolve to do civic good.",
+      "author": "Rachel Davison Humphries",
+      "summary": "자기계발서 위주의 새해 결심 대신 벤자민 프랭클린처럼 공익을 위한 활동을 목표로 삼을 것을 제안했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "8a9bf9b10c4d",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "실리콘밸리의 무책임함에 가격을 매우다",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/29/how-hold-ai-companies-liable-harm-they-cause/",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "description": "Congress should require AI companies to buy liability insurance.",
+      "author": "Gabriel Weil, Sayash Kapoor",
+      "summary": "AI 기업들의 무책임한 행동에 대응하기 위해 의회가 AI 회사들에 배상책임보험 가입을 의무화해야 한다고 주장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "f09b5b731573",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "2026년 경제에 남은 영향, 주목할 다섯 가지",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/29/five-ways-2026-shook-up-rules-how-american-businesses-function/",
+      "publishedAt": "2026-12-29T11:45:00.000Z",
+      "description": "These five changes may make big differences in 2027.",
+      "author": "Julia Cartwright",
+      "summary": "2026년에 나타난 다섯 가지 경제 변화가 2027년에 큰 차이를 만들 수 있을 것이라며 그 중요성을 강조했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "08c9a3a90707",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "거리의 청년들, '다수당이 추진한 일이 반드시 옳은가' 민주당에 묻는 것",
+      "link": "https://www.khan.co.kr/article/202612292008035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-29T11:08:03.000Z",
+      "description": "김남희 더불어민주당 의원김남희 더불어민주당 의원이 지난 24일 국회 의원회관 사무실에서 경향신문과 만나 조희대 대법원장 탄핵소추에 대한 사과 배경과 전국여성위원장 취임 소회 등을 밝히고 있다. 한수빈 기자시민운동가·변호사 출신 초선 의원이다. 대형 로펌과 참여연대 상근활동가를 거쳐 서울대 법학전문대학원 교수로 재직한 뒤 2023년 더불어민주당 혁신위원으로 ···",
+      "author": "구혜영 논설위원",
+      "summary": "거리의 청년들이 다수당의 정책이 반드시 옳은지 의문을 제기하며 민주당에 대해 비판적 질문을 던지고 있다고 지적했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "efec4d662c58",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "아부와 찬양으로 권력자를 망치는 나라",
+      "link": "https://www.khan.co.kr/article/202612292003005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-29T11:03:00.000Z",
+      "description": "시민단체나 공익단체들이 ‘정치인·지식인들의 아부·찬양 모음집’을 주기적으로 공표하고 확산시켜 그들 스스로 아부·찬양을 주저하게 만드는 동시에 자신의 발언에 대해 책임지게 만드는 풍토를 조성해보자 대통령에게 아직 반전의 기회는 충분하다. 6년 전 대법원 무죄 선고 때의 마음으로 돌아가 겸손에 목숨을 걸어야 한다미국의 보험사 사원인 허버트 하인리히는 산업재해가···",
+      "author": "강준만 전북대 명예교수",
+      "summary": "시민단체가 정치인과 지식인들의 아부·찬양을 주기적으로 공개해 책임감을 조성해야 하며, 대통령은 겸손함으로 돌아가야 한다고 촉구했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "65072e5f41dd",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "정죄는 하늘의 몫?",
+      "link": "https://www.khan.co.kr/article/202612292000025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-29T11:00:02.000Z",
+      "description": "불세출의 역사서 를 쓴 사마천은 서문 역할을 겸한 에서 “하늘은 옳은가, 그른가?” 하며 절규했다. 역사를 봐도 또 현실을 봐도, 공자 같은 이들은 생애 내내 삶이 꼬이기 일쑤인 반면 당시 희대의 악인이었던 조폭 보스 도척은 휘하에 3천의 조직원을 거느린 채 갖은 복락에 겨워하다 천수를 누리고 죽었기 때문이다.사마천을···",
+      "author": "김월회 서울대 인문학연구원 원장",
+      "summary": "사마천의 역사서를 인용하며 선한 사람은 고통받고 악인은 복락을 누리는 현실이 불의하지만, 하늘의 심판에만 맡길 수 없다는 문제의식을 제기했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "560e83f07852",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "'또 시작이다': 미국의 쿠바 공격에 분노",
+      "link": "https://www.nytimes.com/2026/12/28/opinion/letters/anger-after-us-attack-on-cuba.html",
+      "publishedAt": "2026-12-29T05:57:05.000Z",
+      "description": "Readers react to the American attack on Cuba, putting it in a historical context. Also: How “The Gilded Age” reflects the Black experience.",
+      "author": null,
+      "summary": "미국의 쿠바 공격에 대해 역사적 맥락 속에서 독자들의 분노와 비판적 반응을 담았으며, 이러한 행동의 반복을 우려했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "71f6e320224e",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "트럼프의 쿠바 공격, 이제는?",
+      "link": "https://www.nytimes.com/2026/12/28/opinion/trump-cuba-strikes-what-next-live.html",
+      "publishedAt": "2026-12-29T00:56:11.000Z",
+      "description": "In a live conversation, three Opinion contributors make sense of the U.S. strikes on Cuba and what could come next.",
+      "author": "Michael J. Bustamante, Lydia Polgreen, Daniel J. Wakin, Derek Arthur and Vishakh",
+      "summary": "오피니언 기고자들이 미국의 쿠바 공격과 그 이후 전개 가능성에 대해 토론하며 현 상황에 대한 분석과 전망을 제시했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "12975685d8fa",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "2026년을 변화의 해로 만든 11명을 만나다",
+      "link": "https://www.nytimes.com/2026/12/28/opinion/2026-protesters-of-the-year.html",
+      "publishedAt": "2026-12-29T00:55:21.000Z",
+      "description": "Throughout 2026, the illustrator Olivier Kugler talked to protesters around the world about what got them out in the streets.",
+      "author": "Olivier Kugler",
+      "summary": "삽화가 올리비에 쿨러가 2026년 전 세계의 시위자 11명을 만나 그들을 거리로 나오게 한 변화의 동력이 무엇인지 보여주었다.",
+      "summarySource": "llm"
+    }
+  ],
+  "summarizedAt": "2026-12-30T02:33:48.349Z",
+  "summaryStats": {
+    "llm": 40,
+    "fallback": 10,
+    "model": "claude-haiku-4-5"
+  }
+}
