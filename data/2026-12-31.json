@@ -1,0 +1,901 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2027-01-01T02:29:18.468Z",
+  "categories": [
+    {
+      "id": "it",
+      "label": "IT·과학·AI"
+    },
+    {
+      "id": "economy",
+      "label": "경제·금융"
+    },
+    {
+      "id": "politics",
+      "label": "정치·사회"
+    },
+    {
+      "id": "world",
+      "label": "세계·국제"
+    },
+    {
+      "id": "editorial",
+      "label": "사설·칼럼",
+      "opinion": true,
+      "summaryMaxChars": 220
+    }
+  ],
+  "feedStatus": [
+    {
+      "source": "Ars Technica",
+      "category": "it",
+      "ok": true,
+      "matched": 4
+    },
+    {
+      "source": "Hacker News",
+      "category": "it",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "TechCrunch",
+      "category": "it",
+      "ok": true,
+      "matched": 6
+    },
+    {
+      "source": "The Verge",
+      "category": "it",
+      "ok": true,
+      "matched": 6
+    },
+    {
+      "source": "블로터",
+      "category": "it",
+      "ok": true,
+      "matched": 23
+    },
+    {
+      "source": "전자신문",
+      "category": "it",
+      "ok": true,
+      "matched": 14
+    },
+    {
+      "source": "ZDNet Korea",
+      "category": "it",
+      "ok": true,
+      "matched": 7
+    },
+    {
+      "source": "BBC Business",
+      "category": "economy",
+      "ok": true,
+      "matched": 9
+    },
+    {
+      "source": "The Guardian",
+      "category": "economy",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "매일경제 경제",
+      "category": "economy",
+      "ok": true,
+      "matched": 35
+    },
+    {
+      "source": "연합뉴스",
+      "category": "economy",
+      "ok": true,
+      "matched": 66
+    },
+    {
+      "source": "경향신문 사회",
+      "category": "politics",
+      "ok": true,
+      "matched": 40
+    },
+    {
+      "source": "경향신문 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 21
+    },
+    {
+      "source": "노컷뉴스",
+      "category": "politics",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "서울신문",
+      "category": "politics",
+      "ok": true,
+      "matched": 9
+    },
+    {
+      "source": "연합뉴스 사회",
+      "category": "politics",
+      "ok": true,
+      "matched": 3
+    },
+    {
+      "source": "연합뉴스 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 84
+    },
+    {
+      "source": "SBS 뉴스",
+      "category": "politics",
+      "ok": true,
+      "matched": 19
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "world",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "BBC World",
+      "category": "world",
+      "ok": true,
+      "matched": 17
+    },
+    {
+      "source": "NPR",
+      "category": "world",
+      "ok": true,
+      "matched": 4
+    },
+    {
+      "source": "The Guardian",
+      "category": "world",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "연합뉴스 국제",
+      "category": "world",
+      "ok": true,
+      "matched": 58
+    },
+    {
+      "source": "매일경제 증권",
+      "category": "economy",
+      "ok": true,
+      "matched": 13
+    },
+    {
+      "source": "경향신문 오피니언",
+      "category": "editorial",
+      "ok": true,
+      "matched": 15
+    },
+    {
+      "source": "NYT Opinion",
+      "category": "editorial",
+      "ok": true,
+      "matched": 15
+    },
+    {
+      "source": "The Guardian Opinion",
+      "category": "editorial",
+      "ok": false,
+      "error": "HTTP 403",
+      "matched": 0
+    },
+    {
+      "source": "Washington Post Opinions",
+      "category": "editorial",
+      "ok": true,
+      "matched": 12
+    },
+    {
+      "source": "동아일보 사설",
+      "category": "editorial",
+      "ok": true,
+      "matched": 14
+    },
+    {
+      "source": "동아일보 정치",
+      "category": "politics",
+      "ok": true,
+      "matched": 32
+    },
+    {
+      "source": "조선일보",
+      "category": "politics",
+      "ok": true,
+      "matched": 4
+    },
+    {
+      "source": "동아일보 경제",
+      "category": "economy",
+      "ok": true,
+      "matched": 8
+    },
+    {
+      "source": "머니투데이",
+      "category": "economy",
+      "ok": true,
+      "matched": 0
+    },
+    {
+      "source": "Wired",
+      "category": "it",
+      "ok": true,
+      "matched": 10
+    },
+    {
+      "source": "DW News",
+      "category": "world",
+      "ok": true,
+      "matched": 18
+    }
+  ],
+  "items": [
+    {
+      "id": "fb1356ad566e",
+      "category": "it",
+      "source": "블로터",
+      "region": "kr",
+      "title": "손보협회, '수익구조 정상화'…열쇠는 국회·당국에",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=682930",
+      "publishedAt": "2026-12-31T14:45:59.000Z",
+      "description": "손해보험협회가 2027년 최우선 과제로 수익 구조 정상화를 꺼내 들었다. 보험료를 올려도 적자가 이어지는 실손보험의 과잉 비급여를 관리하고 자동차보험과 장기손해보험의 보험금 누수를 막겠다는 구상이다. 비급여 관리법은 국회 심사를, 예금보험료율은 최종 확정을 앞두고 있어 국회·금융 당국과의 협의가 중요해질 것으로 보인다.31일 이병래 손해보험협회장은 \"손해보험산업이 견실한 성장을 이어가고 국민의 일상을 지키는 사회안전망으로서 본연의 역할을 충실히 수행할 수 있도록 수익구조 정상화에 역량을 집중하자\"고 밝혔다.보험 시장 포화와 신규 수",
+      "author": "이유리 기자",
+      "summary": "손해보험협회가 비급여 과잉 관리와 보험금 누수 방지를 통해 수익 구조를 정상화하려 하고 있으며, 이를 위해 국회와 금융 당국의 협의가 필요하다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "a23c58af6050",
+      "category": "it",
+      "source": "블로터",
+      "region": "kr",
+      "title": "롯데, 신사업 고도화 속도…바이오·AI 소재서 성장 발판 마련",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=682962",
+      "publishedAt": "2026-12-31T14:35:53.000Z",
+      "description": "롯데가 미래 성장 동력으로 육성해 온 신사업에서 성과를 내고 있다. 롯데이노베이트는 메타버스 기술을 활용한 기업용 커머스로 사업 영역을 넓히고 있다. 롯데바이오로직스는 송도 1공장을 조기 준공하고 가동 전 처음으로 대규모 수주에 성공했다. 롯데에너지머티리얼즈도 인공지능(AI)과 에너지저장장치(ESS) 중심으로 사업 구조를 재편하며 분기 최대 매출을 달성했다. 계열사 간 시너지와 기존 사업에서 축적한 기술력을 바탕으로 신사업의 경쟁력을 높이고 있다. 메타버스 기술로 기업용 커머스 시장 공략롯데이노베이트 자회사 칼리버스는 메타버스를 개",
+      "author": "최석훈 기자",
+      "summary": "롯데는 메타버스 기술을 활용한 커머스, 바이오로직스 송도 공장 준공, AI와 ESS 중심의 구조 재편을 통해 신사업 분야에서 성과를 내고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "24cdade14b11",
+      "category": "it",
+      "source": "전자신문",
+      "region": "kr",
+      "title": "정부, 심야 임시국무회의 열고 일몰법 5건 의결",
+      "link": "https://www.etnews.com/20261231000196",
+      "publishedAt": "2026-12-31T13:34:29.000Z",
+      "description": "정부가 올해 마지막 날인 오늘 밤 일몰 예정이던 법안 5건의 공포안을 의결했다. 정부는 31일 밤 9시 한성숙 국무총리 주재로 임시 국무회의를 열고 청년고용촉진특별법, 예금자보호법, 지방세특례제한법, 지방세기본법, 지방세법 개정안의 공포안을 의결했다. 이들은 전날부터 이틀에 걸쳐 열린 국회 본회의를 통과한 법안들이다. 다만 지방자치단체 기금관리기본법과 세종특별자치시 설치 등에 관한 특별법, 지방교육재정교부금법 개정안 등은 연내 처리하지 못해 새",
+      "author": "최기창",
+      "summary": "정부가 연말 일몰 예정이던 청년고용촉진특별법, 예금자보호법, 지방세 관련 법안 등 5건의 공포안을 의결했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "0ff8c226552b",
+      "category": "it",
+      "source": "전자신문",
+      "region": "kr",
+      "title": "내 딸 머리 쓰다듬어서…70대 노인 바닥에 내동댕이친 40대 싱가포르 아빠",
+      "link": "https://www.etnews.com/20261231000161",
+      "publishedAt": "2026-12-31T13:30:00.000Z",
+      "description": "싱가포르에서 자신의 딸 머리를 쓰다듬은 70대 노인을 바닥에 넘어뜨린 40대 남성이 형사재판에 넘겨졌다. 피해 노인은 허리 골절상을 입었다. 사건이 알려지자 현지에서는 남성의 대응이 과도했는지를 두고 논쟁이 벌어졌다. 지난 30일(현지시간) 홍콩 사우스차이나모닝포스트(SCMP)와 싱가포르 매체 CNA에 따르면 40세 남성 A씨는 73세 노점상 주인 여송쿤에게 고의로 상해를 입힌 혐의로 기소됐다. 사건은 지난 8월 15일 싱가포르 로키스퀘어의 한",
+      "author": "이상목",
+      "summary": "싱가포르에서 자신의 딸 머리를 쓰다듬은 70대 노인을 바닥에 넘어뜨린 40대 남성이 형사재판에 넘겨졌으며, 피해자는 허리 골절상을 입었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "345ee7fa3b52",
+      "category": "it",
+      "source": "ZDNet Korea",
+      "region": "kr",
+      "title": "퍼플렉시티 韓 공략 이끈 모리타 준, APAC 대표 사임",
+      "link": "https://zdnet.co.kr/view/?no=20261231201414",
+      "publishedAt": "2026-12-31T13:19:31.000Z",
+      "description": "[지디넷코리아]글로벌 인공지능(AI) 검색 기업 퍼플렉시티의 아시아태평양(APAC) 시장 공략을 이끌어온 모리타 준 대표가 2년여 만에 회사를 떠난다.모리타 대표는 31일 지디넷코리아에 이날부로 퍼플렉시티에서의 업무를 마무리한다고 밝혔다.그는 \"앞으로 이루고 싶은 꿈들이 더 있기에 회사와 충분한 논의를 거쳐 서로의 앞날을 응원하며 내린 결정\"이라고 설명했다.모리타 대표의 향후 거취는 아직 정해지지 않았다. 퍼플렉시티도 차기 APAC 대표를 내정하지 않은 상태다. 한국 사업은 기존 담당자가 계속 지원할 예정이다.모리타 대표는 미국 스탠퍼드대와 하버드대 교육대학원을 거쳐 카카오 글로벌 블록체인 사업 일본 디렉터 등을 역임했다. 2024년 11월 퍼플렉시티에 합류해 한국과 일본, 대만, 홍콩, 싱가포르 등 아태지역 사업을 총괄했다.퍼플렉시티는 2022년 설립된 미국 AI 기업이다. 이용자가 질문하면 웹에서 관련 정보를 찾아 답변과 출처를 함께 제공하는 '답변 엔진'으로 성장했다. 최근에는 AI 브라우저 '코멧'과 여러 AI 모델을 연결해 실제 업무를 수행하는 '퍼플렉시티 컴퓨터'를 선보이며 AI 에이전트로 사업 영역을 넓혔다.모리타 대표는 아태지역에서 현지 기업과",
+      "author": "김동원 기자",
+      "summary": "AI 검색 기업 퍼플렉시티의 아태지역 대표 모리타 준이 약 2년여 만에 회사를 떠났으며, 한국 사업은 기존 담당자가 계속 지원할 예정이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "32b8cd412efe",
+      "category": "it",
+      "source": "Ars Technica",
+      "region": "intl",
+      "title": "곰팡이로 오인된 남미 선주민 '빵'이 인류가 만든 실제 음식이었다",
+      "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "publishedAt": "2026-12-31T13:00:55.000Z",
+      "description": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+      "author": "Jacek Krywko",
+      "summary": "곰팡이로 잘못 식별된 남미 선주민의 음식이 인류가 만들고 토양에 저장한 실제 빵이었던 것으로 밝혀졌다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "168b7aa02d9f",
+      "category": "it",
+      "source": "The Verge",
+      "region": "intl",
+      "title": "더 버지가 기록한 2026년: 기술과 예술의 한 해",
+      "link": "https://www.theverge.com/tech/1063368/art-2026-best",
+      "publishedAt": "2026-12-31T13:00:00.000Z",
+      "description": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trump phone photo cake. We sent photographer Jack Califano deep into Minneapolis to cover the ICE siege of the Twin Cities, dove deep into the data around the environmental fallout of widespread GPU usage, and solicited your help to rank the original iPhone as the best Apple product ",
+      "author": null,
+      "summary": "더 버지가 2026년을 돌아보며 데이터센터 확산에 대한 저항, Apple 50주년, AI 변화 등 다양한 주제를 기획·리포팅했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "01caffef708e",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "새해를 더 잘 보내기 위해 바꾼 6가지 앱 설정",
+      "link": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "description": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise.",
+      "author": "Reece Rogers",
+      "summary": "휴대폰을 포기하지 않고도 앱의 피드 재설정과 알림음 차단으로 휴대폰과의 관계를 개선할 수 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "c1b65a30aad0",
+      "category": "it",
+      "source": "Wired",
+      "region": "intl",
+      "title": "레이저 바실리스크 V4 Pro: 업무와 게임 모두에 우수한 마우스",
+      "link": "https://www.wired.com/review/razer-basilisk-v4-pro/",
+      "publishedAt": "2026-12-31T11:30:00.000Z",
+      "description": "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.",
+      "author": "Henri Robbins",
+      "summary": "초경량 마우스보다 균형 잡힌 레이저 바실리스크 V4 Pro는 게이밍과 업무 용도 모두에 우수한 성능을 제공한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "e4d62fd22638",
+      "category": "it",
+      "source": "TechCrunch",
+      "region": "intl",
+      "title": "칼시 거래 플랫폼이 일반인에게 불리하게 구성되어 있나",
+      "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "publishedAt": "2026-12-30T18:49:46.000Z",
+      "description": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "author": "Connie Loizos",
+      "summary": "칼시는 모두에게 공정한 기회를 제공한다고 주장하지만 월스트리트저널 조사에 따르면 일부 거래자들이 불공정한 이점을 가지고 있을 수 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "15e665248dea",
+      "category": "economy",
+      "source": "연합뉴스",
+      "region": "kr",
+      "title": "반도체 호황에…이천·용인·평택도 보통교부세 못 받는다",
+      "link": "https://www.yna.co.kr/view/AKR20261231162700530",
+      "publishedAt": "2026-12-31T12:35:00.000Z",
+      "description": "(서울=연합뉴스) 송진원 차민지 기자 = 내년부터 경기 이천·용인·평택시도 정부로부터 보통교부세를 받지 않게 된다. 이에 따라 보통교부세 불교부...",
+      "author": "송진원",
+      "summary": "반도체 호황 등으로 경기도 이천, 용인, 평택시가 내년부터 정부의 보통교부세 지원 대상에서 제외되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "4951b40081a6",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "경영진의 부주의한 발언이 기업에 미치는 영향",
+      "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T12:06:55.000Z",
+      "description": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+      "author": null,
+      "summary": "기업 지도자의 판단 오류로 인한 부주의한 발언은 소비자의 강한 반발을 초래하며 그 부정적 영향을 회복하는 데 상당한 시간이 소요된다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "1e7c5b477479",
+      "category": "economy",
+      "source": "동아일보 경제",
+      "region": "kr",
+      "title": "[단독]LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
+      "link": "https://www.donga.com/news/Economy/article/all/20261231/135300421/1",
+      "publishedAt": "2026-12-31T11:52:00.000Z",
+      "description": "LG CNS와 LG에너지솔루션, LG전자, LG화학 등 LG그룹의 주요 4개 계열사에서 일부 입사지원자의 개인정보가 유출됐을 가능성이 확인됐다.31일 재계에 따르면 이들 4개사는 28일 일부 입사지원자의 개인정보 유출 가능성을 확인하고 대상자들에게 순차적으로 통지했다. 유출 가능성이 있는 정보는 이름, 생년월일 등이다. 4개사는 유출 가능성을 인지한 단계에서 대상자들에게 알렸으며, 실제 유출 여부는 추가로 확인할 예정이다.4개사는 대상자들에게 회사를 사칭한 문자메시지나 이메일 속 링크와 첨부파일을 열지 말고, 개인정보를 요구하는 연락에 응하지 말라고 안내했다. 관계기관 조사에는 협조할 계획이라고 밝혔다.이번 건은 이달 6일 발생한 LG CNS 클라우드PC 침해 정황을 조사하는 과정에서 추가로 확인된 것으로 알려졌다.",
+      "author": null,
+      "summary": "LG CNS·LG에너지솔루션·LG전자·LG화학 등 4개 계열사에서 일부 입사지원자의 이름과 생년월일 등 개인정보가 유출됐을 가능성이 확인되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "6f9db27b2434",
+      "category": "economy",
+      "source": "연합뉴스",
+      "region": "kr",
+      "title": "\"수협중앙회 여수로\" 1천500명 여수 시민 총궐기대회",
+      "link": "https://www.yna.co.kr/view/AKR20261231157300054",
+      "publishedAt": "2026-12-31T10:31:43.000Z",
+      "description": "(여수=연합뉴스) 장아름 기자 = 수협중앙회 전남광주 여수 유치를 촉구하는 시민 총궐기대회가 31일 여수시청에서 열렸다.",
+      "author": "장아름",
+      "summary": "수협중앙회의 여수 유치를 촉구하는 약 1500명의 여수 시민이 31일 여수시청에서 총궐기대회를 개최했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "68344b81b45f",
+      "category": "economy",
+      "source": "동아일보 경제",
+      "region": "kr",
+      "title": "기름만 먹던 제네시스 아냐…첫 하이브리드 GV80",
+      "link": "https://www.donga.com/news/Economy/article/all/20261231/135299065/1",
+      "publishedAt": "2026-12-31T09:52:00.000Z",
+      "description": "‘카’(Car) ‘리’뷰 ‘나’도 한다! 운전이 서투른 만큼 승차감과 안전 사양에 더 민감한 동아일보 자동차팀 최원영 기자가 출입 브랜드들 차를 가감 없이 리뷰하는 [최원영의 Car리나]. 독자 반응에 힘입어 동아일보 중후장대 유튜브 채널 ‘이륙하자 26HZ’ 속 코너로 전격 출범했습니다. 국내외 완성차 및 부품업계를 출입하는 최 기자가 솔직한 후기에 업계 뒷이야기까지 더해 풀어드립니다. 출퇴근·취재길의 생생한 ‘Car리나’를 아래 유튜브 영상 속 풀 버전으로 직접 만나보세요.☞ https://youtu.be/PtUwWMHSRZg오늘의 Car리나는 제네시스 최초의 하이브리드 모델, 대형 스포츠유틸리티차량(SUV) GV80 하이브리드입니다. 차는 참 좋은데 기름을 너무 많이 먹는다는 점이 늘 아쉬움으로 꼽혀왔는데요. 이 숙제를 풀겠다고 제네시스가 처음으로 GV80에 2.5 터보 하이브리드를 달고 나왔는데요. 제네시스다운 승차감에 정숙성, 연비까지 한 번에 잡을 수 있었는지 제가 오늘",
+      "author": null,
+      "summary": "제네시스가 처음 출시한 대형 SUV GV80에 2.5 터보 하이브리드를 탑재하여 연비 문제를 개선했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "74c489f027ee",
+      "category": "economy",
+      "source": "BBC Business",
+      "region": "intl",
+      "title": "가정용 에너지 요금, 봄에 1% 하락 전망",
+      "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T09:21:59.000Z",
+      "description": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+      "author": null,
+      "summary": "에너지 자문사 콘월 인사이트(Cornwall Insight)는 1월의 급격한 인상 이후에도 요금이 높게 유지될 것으로 예측하며 봄에는 1% 정도만 인하될 것으로 전망했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "8cfbc28e6687",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "휘발유값 1780원대 하락 전망 … 소비자 체감까진 2~3주 걸릴듯",
+      "link": "https://www.mk.co.kr/news/economy/12247195",
+      "publishedAt": "2026-12-31T09:00:00.000Z",
+      "description": "정부가 석유최고가격제 도입 10개월여 만인 1일 휘발유에 대한 최고가격제를 전격 해제하면서 소비자들의 관심은 실제 주유소 기름값이 얼마나 내려갈지에 쏠리고 있다. 경유와 등유는 각..",
+      "author": "매일경제",
+      "summary": "정부가 석유최고가격제를 해제하면서 휘발유값이 1780원대로 하락할 것으로 예상되나 소비자가 체감하기까지는 2~3주 소요될 것으로 보인다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "249bcfdad2df",
+      "category": "economy",
+      "source": "매일경제 경제",
+      "region": "kr",
+      "title": "'전세의 월세화' 가속 … 서울 오피스텔 가격은 나홀로 상승",
+      "link": "https://www.mk.co.kr/news/economy/12247199",
+      "publishedAt": "2026-12-31T08:09:55.000Z",
+      "description": "금융비용 부담과 수요 위축으로 전국 오피스텔 기준시가가 4년 연속 하락했지만 서울은 오히려 상승했다. 서울에서 전세의 월세화 현상으로 월세가 가파르게 오르면서 오피스텔 가격도 강세..",
+      "author": "매일경제",
+      "summary": "전국 오피스텔 기준시가가 4년 연속 하락하는 가운데 서울은 전세의 월세화로 월세가 급상승하면서 오피스텔 가격이 오히려 상승했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "74efe9bd934d",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "'백상 주관' HLL중앙, 하이브가 품는다",
+      "link": "https://www.mk.co.kr/news/stock/12247140",
+      "publishedAt": "2026-12-31T07:54:25.000Z",
+      "description": "연예기획사 하이브가 백상예술대상을 주관하고 패션 잡지 엘르 한국판을 내는 중앙그룹 계열사 에이치엘엘중앙(HLL중앙) 매각 우선협상대상자로 선정됐다. 하이브는 백상예술대상을 비롯한 ..",
+      "author": "매일경제",
+      "summary": "엔터테인먼트 회사 하이브가 백상예술대상 주관사이자 패션 매거진 엘르 한국판을 발행하는 HLL중앙의 인수 우선협상대상자로 선정되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b5dc8b00c917",
+      "category": "economy",
+      "source": "매일경제 증권",
+      "region": "kr",
+      "title": "황성엽 \"내년 대한민국 자본시장 '코리아 프리미엄' 시대 열 것\"",
+      "link": "https://www.mk.co.kr/news/stock/12246897",
+      "publishedAt": "2026-12-31T05:29:32.000Z",
+      "description": "황성엽 금투협회장 신년사황성엽 금융투자협회장이 내년에 협회가 업계의 목소리를 전달하는 통로를 넘어 문제를 해결하는 엔진이 되겠다는 신년사를 전했다. 금투협은 31일 황성엽 회장의 ..",
+      "author": "매일경제",
+      "summary": "황성엽 금융투자협회장이 신년사에서 내년 한국 자본시장이 '코리아 프리미엄' 시대를 열 것으로 전망하고 협회가 문제 해결의 주도적 역할을 하겠다고 밝혔다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "c6527a544964",
+      "category": "politics",
+      "source": "연합뉴스 사회",
+      "region": "kr",
+      "title": "광주 화정동 빌라서 불…연기흡입으로 80대 이송",
+      "link": "https://www.yna.co.kr/view/AKR20261231168900054",
+      "publishedAt": "2026-12-31T14:39:32.000Z",
+      "description": "(전남광주=연합뉴스) 민현기 기자 = 31일 오후 9시 56분께 전남광주 서구 화정동 한 3층짜리 빌라 1층에서 불이 났다.",
+      "author": "민현기",
+      "summary": "전남광주 서구 화정동의 3층 빌라 1층에서 불이 났으며, 80대가 연기 흡입으로 이송되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "096e16d8cc06",
+      "category": "politics",
+      "source": "SBS 뉴스",
+      "region": "kr",
+      "title": "초유의 대법원장 탄핵소추…2026 정치권 흔든 '말말말'",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918701",
+      "publishedAt": "2026-12-31T14:22:00.000Z",
+      "description": "올해는 지방선거부터 사상 초유의 대법원장 탄핵소추까지 정치권에도 굵직한 사건과 논란이 끊이질 않았습니다.한 해 정국을 달군 발언들을 장민성 기자가 되짚어봤습니다.",
+      "author": "ms@sbs.co.kr(장민성 기자)",
+      "summary": "2026년 정치권에서는 지방선거부터 사상 초유의 대법원장 탄핵소추까지 굵직한 사건과 논란이 계속되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "6b8e18a8ab46",
+      "category": "politics",
+      "source": "서울신문",
+      "region": "kr",
+      "title": "합참 작전본부장 첫 해군 발탁… 창군 이래 최초 여군 사단장 탄생",
+      "link": "https://www.seoul.co.kr/news/newsView.php?id=20270101008003",
+      "publishedAt": "2026-12-31T13:53:11.000Z",
+      "description": "육군사관학교 출신이 주로 맡았던 합동참모본부 작전본부장 자리를 처음으로 해군 장성이 맡게 됐다. 육군에서는 창군 이래 최초로 여군과 항공병과 출신의 사단장이 탄생한 가운데 현역 여성 장성은 역대 최대인 7명으로 늘었다. 국방부는 31일 이 같은 내용의 후반기 장성급 장교 인사를 발표했다. 합참 작전본부장은 곽광섭(왼쪽·해사48기) 해군 중장이 임명됐다. 이 자리에는 1970년대 공군이 3차례 맡았던 전례를 제외하면 주로 육사 출신이 보직돼 왔다. 국방부는 해군참모차장, 제1함대사령관, 해군본부 기획관리참모부장 등을 지낸 곽 중장이 “작전 전문성 및 정책적 식견, 탁월한 위기관리능력을 두루 갖춘 합동작전 지휘의 적임자”라고 소개했다. 이례적인 해군 출신 임명을 두고 군 안팎에선 핵추진잠수함 도입에 주력하는 정부 기조를 반영한 인사라는 분석이 나온다. 이에 대해 국방부는 “당연히 종합적으로 고려했고 작전본부장으로서의 임무수행 가능성에 중점을 뒀다”고 설명했다. 육군에서는 최초의 여군 사단장이 나왔다. 제35보병사단장에 보직된 김진희(오른쪽) 육군 소장(진)은 여군사관41기로 육군본부 군수참모부 물자차장 등 보병 군수분야의 주요 보직을 역임했다. 여군 장성의 최대",
+      "author": "백서연 기자",
+      "summary": "합동참모본부 작전본부장에 처음 해군 장성 곽광섭 중장이 임명되었고, 육군 첫 여군 사단장 김진희 소장이 탄생했으며 현역 여성 장성이 역대 최대인 7명으로 늘었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "59a0a89f6560",
+      "category": "politics",
+      "source": "연합뉴스 정치",
+      "region": "kr",
+      "title": "'부실 보안관리 은폐' 현직 선관위 직원 2명 구속영장 기각",
+      "link": "https://www.yna.co.kr/view/AKR20261231162900004",
+      "publishedAt": "2026-12-31T13:47:19.000Z",
+      "description": "(서울=연합뉴스) 최원정 기자 = 중앙선거관리위원회 내부망의 보안 관리 부실을 은폐한 혐의를 받는 선관위 직원 2명에 대한 구속영장이 법원에서 ...",
+      "author": "최원정",
+      "summary": "선관위 직원 2명이 내부망 보안 부실 은폐 혐의로 구속영장을 신청받았으나 법원에서 기각되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "9d5999ff7a8c",
+      "category": "politics",
+      "source": "연합뉴스 정치",
+      "region": "kr",
+      "title": "'공기관 3% 청년 의무고용' 법안, 일몰 3시간전 국무회의 통과(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261231160951001",
+      "publishedAt": "2026-12-31T13:31:26.000Z",
+      "description": "(서울=연합뉴스) 최주성 기자 = 공공기관 등에 청년을 고용할 의무를 부과하는 청년고용촉진법이 일몰 기한인 31일 국무회의 문턱을 넘었다.",
+      "author": "최주성",
+      "summary": "공공기관에 청년 고용을 의무화하는 청년고용촉진법이 일몰 기한인 12월 31일 국무회의를 통과했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "a8ff1817f7d7",
+      "category": "politics",
+      "source": "동아일보 정치",
+      "region": "kr",
+      "title": "'치킨게임' 여야, 4시간 남기고…5개 법안 일몰 면해",
+      "link": "https://www.donga.com/news/Politics/article/all/20261231/135300336/1",
+      "publishedAt": "2026-12-31T12:26:00.000Z",
+      "description": "조희대 대법원장 탄핵소추를 둘러싸고 ‘강 대 강’ 대치를 이어온 여야가 31일 지방세기본법 등 일몰 법안 2건을 추가로 처리했다. 여야의 막판 합의로 일몰 4시간을 남기고 공공기관의 청년 의무고용 기한을 연장하는 청년고용촉진특별법 개정안 등 이달 29일 국회 본회의를 통과한 3개 법안을 포함해 5개 법안이 국회 문턱을 넘은 것이다. 하지만 지방자치단체 기금관리기본법 등 일몰 법안 3건은 국민의힘이 처리에 합의해주지 않아 계류됐다. 2026년 마지막 날까지 민생 법안을 볼모로 대치하다 비판 여론을 의식해 뒤늦게 반쪽짜리 합의를 했다는 비판이 나온다. ● 법안 일몰 직전 ‘반쪽 합의’더불어민주당 한병도 원내대표와 국민의힘 정점식 원내대표는 31일 오후 6시 50분경 지방세기본법 개정안에 대한 필리버스터(무제한 토론)를 중단하고 지방세기본법 등 2개 법안 처리에 합의했다. 정 원내대표는 “필리버스터를 오늘 오후 8시부로 중단하고 미(未)처리된 5개 법안 중 지방세기본법과 지방세법 개정안을",
+      "author": null,
+      "summary": "여야가 일몰 4시간을 남기고 지방세기본법과 청년고용촉진특별법 등 5개 법안을 처리했으나 지방자치단체 기금관리기본법 등 3개 법안은 계류되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "a4d03e910d75",
+      "category": "politics",
+      "source": "경향신문 사회",
+      "region": "kr",
+      "title": "캄보디아서 '인신매매 혐의' 구금된 경주시 공무원 석방",
+      "link": "https://www.khan.co.kr/article/202612312123005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+      "publishedAt": "2026-12-31T12:23:00.000Z",
+      "description": "계절노동자 데리러 갔다 체포불구속 상태에서 재판받기로시 “협력업체 모집 절차 점검”한국에서 일할 외국인 계절노동자들을 인솔하러 캄보디아로 출국했다가 현지 당국에 인신매매 혐의로 구금됐던 경북 경주시 공무원이 석방됐다. 구금된 지 18일 만이다.경주시는 31일 오후(현지시간) 캄보디아 당국에 구금됐던 신모 농촌인력지원팀장(6급)과 협력업체 소속 한국인 통역사···",
+      "author": "강현석 기자",
+      "summary": "경주시 공무원이 계절노동자 인솔 차 캄보디아에서 인신매매 혐의로 18일간 구금되었다가 석방되었다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b8d5c76a3c9e",
+      "category": "politics",
+      "source": "경향신문 사회",
+      "region": "kr",
+      "title": "[포토뉴스]2027, 더 너른 세상으로",
+      "link": "https://www.khan.co.kr/article/202612312100005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "description": "백두에서 뻗은 산줄기가 금강산을 휘돌고 철책선을 넘어 남쪽으로 치닫는다. 설악산, 오대산, 태백산, 소백산, 속리산, 그리고 향적봉 아래 펼쳐진 덕유평전에서 숨을 고르는 산맥은 삿갓봉 너머로 고개를 치켜든다. 지리산 너른 품에 안기기 위해. 대간(大幹)은 이렇게 끊기지 않고 하나의 맥령(脈嶺)을 이루었다. 너른 품으로 우리를 보듬기 위해. 2026년 12월···",
+      "author": "권도현 기자",
+      "summary": "백두에서 지리산까지 한반도의 산맥이 연결되어 펼쳐지는 웅장한 대간(大幹)의 모습을 담은 포토뉴스이다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "5a7734935222",
+      "category": "politics",
+      "source": "경향신문 정치",
+      "region": "kr",
+      "title": "대통령만 보는 김민석 \"제 이름이 돌멩이\"",
+      "link": "https://www.khan.co.kr/article/202612312045005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+      "publishedAt": "2026-12-31T11:45:00.000Z",
+      "description": "탄핵 등 역풍에 ‘친명 결집’ 호소여당 내선 옹호·부정 의견 갈려이재명 대통령이 연일 지지층인 ‘돌멩이’의 도움이 필요하다고 호소하는 가운데 김민석 더불어민주당 대표(사진)가 “저도 이름부터가 돌멩이다. ‘석’ 자를 쓴다”고 호응했다. 국정 지지율이 하락세인 상태에서 대통령과 여당 대표가 내부 결집에 주력하는 모습이지만, 민주당 비공개 의원총회에서는 당 상···",
+      "author": "박하얀 기자·강한들 기자·김송이 기자",
+      "summary": "이재명 대통령의 지지층 결집 호소에 김민석 민주당 대표가 자신의 이름에 담긴 '석' 자로 '돌멩이'를 표현하며 호응했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "11a91489c27f",
+      "category": "politics",
+      "source": "조선일보",
+      "region": "kr",
+      "title": "KCM 아내, 15년 만에 일 시작했는데 넷째 임신…\"당혹스럽지만\"",
+      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/31/GAZWIMDFG4YDGNZUGUYDOZBUG4/",
+      "publishedAt": "2026-12-31T11:35:00.000Z",
+      "description": "[OSEN=박근희 기자] 가수 KCM이 넷째 임신 소식을 직접 전한 가운데, 아내의 솔직한 반응이 눈길을 끌었다.31일 유튜브 채널 'KCM'에는 '[케가네] 아듀 2026 넷째가 찾아왔어요'라는 제목의 영상이 게재됐다.이날 KCM은 2026년을 돌아보며 한 해를 마무리하는 소감을 전했다. 그는 \"2026년을 돌이켜 보면 저희가 정말 많은 분들의 축복 속에",
+      "author": "OSEN",
+      "summary": "가수 KCM이 15년 만에 직장 복귀한 아내의 넷째 임신 소식을 유튜브를 통해 공개했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "085553146d9a",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "뉴욕증시, 인플레 우려에 하락 출발",
+      "link": "https://www.yna.co.kr/view/AKR20261231169400009",
+      "publishedAt": "2026-12-31T14:55:35.000Z",
+      "description": "·",
+      "author": "국제뉴스공용1",
+      "summary": "뉴욕증시가 인플레이션에 대한 우려로 인해 약세를 보이며 거래를 출발했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "182d72818133",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "사우디 주도 연합군 '후티 반군, 홍해 남부에 기뢰 부설 시작'",
+      "link": "https://www.yna.co.kr/view/AKR20261231169200099",
+      "publishedAt": "2026-12-31T14:54:59.000Z",
+      "description": "(요하네스버그=연합뉴스) 나확진 특파원 = 예멘의 친이란 반군 후티가 홍해 남부 해역에 기뢰를 부설하기 시작했다고 사우디아라비아 주도 연합군이 ...",
+      "author": "나확진",
+      "summary": "사우디아라비아 주도 연합군은 예멘의 친이란 반군 후티가 홍해 남부 해역에 기뢰를 부설하기 시작했다고 주장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "8ac9f2aecb20",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "세계가 베토벤 서거 200주년을 기념한다",
+      "link": "https://www.dw.com/en/the-world-celebrates-beethoven-s-bicentennial/a-80278947?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-31T14:45:00.000Z",
+      "description": "The bicentennial of Beethoven's passing will be marked by extraordinary concerts, fresh perspectives, and an exploration of why the composer's music remains so compelling.",
+      "author": null,
+      "summary": "베토벤의 서거 200주년을 기념하기 위해 특별 콘서트와 음악의 매력에 대한 새로운 탐구가 진행된다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "976ab7f959d1",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "신스테사이저가 2027년 올해의 악기로 선정되다",
+      "link": "https://www.dw.com/en/why-the-synthesizer-is-the-2027-instrument-of-the-year/a-80273830?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-31T14:45:00.000Z",
+      "description": "The synthesizer is a pop music mainstay that is being celebrated in Germany throughout 2027 for bringing people and cultures together. And anyone can play.",
+      "author": null,
+      "summary": "신스테사이저가 2027년 독일의 올해 악기로 기념되고 있으며, 사람과 문화를 함께 모으는 음악의 대중성을 상징한다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "0176c406df73",
+      "category": "world",
+      "source": "연합뉴스 국제",
+      "region": "kr",
+      "title": "美 신규 실업수당 청구 18만8천건…저채용·저해고 지속",
+      "link": "https://www.yna.co.kr/view/AKR20261231168200072",
+      "publishedAt": "2026-12-31T14:09:17.000Z",
+      "description": "(뉴욕=연합뉴스) 김연숙 특파원 = 미국 노동부는 지난주(20∼26일) 신규 실업수당 청구 건수가 18만8천건으로, 한 주 전보다 6천건 증가했...",
+      "author": "김연숙",
+      "summary": "미국의 신규 실업수당 청구 건수가 지난주 18만8천건으로 전주 대비 6천건 증가하며, 저채용과 저해고 현상이 계속되고 있다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "3cc04799b9c3",
+      "category": "world",
+      "source": "DW News",
+      "region": "intl",
+      "title": "헝가리에서 로마족 소녀 피살",
+      "link": "https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-rdf",
+      "publishedAt": "2026-12-31T13:45:00.000Z",
+      "description": "A man suspected of posting racist threats on social media shot and killed a 9-year-old Roma girl in western Hungary. Prime Minister Peter Magyar has described the ‌attack as \"incomprehensible.\"",
+      "author": null,
+      "summary": "헝가리 서부에서 인종차별적 위협을 소셜미디어에 올린 남자가 9살 로마족 소녀를 총으로 살해했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "bc53b58d47bc",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "이란 '준비 완료' 경고, 트럼프의 대규모 공격 검토",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T12:33:17.000Z",
+      "description": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "author": null,
+      "summary": "이란이 준비 완료를 경고하는 가운데 미국 대통령이 대규모 전투 작전 재개를 논의했다는 보도에 유가가 6% 이상 급등했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "d5d7743da306",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "캘리포니아 폭풍으로 새해 계획 중단, 엡스타인 수사 공백",
+      "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+      "publishedAt": "2026-12-31T12:23:21.000Z",
+      "description": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
+      "author": "Brittney Melton",
+      "summary": "강한 폭풍이 캘리포니아 전역의 새해 계획을 방해하고 있으며, 뉴멕시코의 새 보고서는 제프리 엡스타인의 학대가 수년간 적발되지 않은 과정을 드러냈다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "bfd053881c6d",
+      "category": "world",
+      "source": "NPR",
+      "region": "intl",
+      "title": "인도 카슈미르 눈사태로 최소 65명 사망",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+      "publishedAt": "2026-12-31T11:13:35.000Z",
+      "description": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+      "author": "The Associated Press",
+      "summary": "인도 통제 카슈미르의 외딴 산악 마을을 눈사태가 덮어 최소 65명이 사망했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "420ca91224df",
+      "category": "world",
+      "source": "BBC World",
+      "region": "intl",
+      "title": "터키 관광 버스 절벽 추락으로 23명 사망, 25명 부상",
+      "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T11:08:35.000Z",
+      "description": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+      "author": null,
+      "summary": "새해 기념 행사를 위해 조지아로 가던 관광 버스가 비탈을 50m 아래로 떨어져 23명이 사망하고 25명이 부상했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "7e10bb4e147e",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "400명이 제시한 가장 황당한 새해 결심",
+      "link": "https://www.nytimes.com/2026/12/31/opinion/new-years-resolutions.html",
+      "publishedAt": "2026-12-31T14:56:26.000Z",
+      "description": "We asked for your silliest, most achievable New Year’s resolutions. 400 people wrote in.",
+      "author": "Nadja Spiegelman and Bruno Zocca",
+      "summary": "독자 400명이 기고한 황당하면서도 현실적으로 달성 가능한 새해 결심들 중 최고의 것들을 소개했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "fb7915878b6e",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "트럼프의 쿠바 모험",
+      "link": "https://www.nytimes.com/video/opinion/100000011370139/trumps-cuba-gamble.html",
+      "publishedAt": "2026-12-31T14:44:31.000Z",
+      "description": "President Trump has been hinting at an attack on Cuba for weeks. But why now? In a live conversation on “The Opinions,” the historian Michael Bustamante explains the historical significance of the timing and why Trump may want to act before a Democratic Congress takes office.",
+      "author": null,
+      "summary": "트럼프의 쿠바 공격을 역사가가 분석하며, 민주당 의회 출범 전 행동하려는 전략적 의도를 지적했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "fc3ed0e736c9",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "쿠바의 미래, 쿠바인들이 준비한다",
+      "link": "https://www.washingtonpost.com/opinions/2026/12/31/what-happens-if-cuban-regime-topples-cubans-are-it/",
+      "publishedAt": "2026-12-31T14:43:16.000Z",
+      "description": "Americans need not worry about a costly nation-building project.",
+      "author": "Rosa María Payá",
+      "summary": "쿠바 정권이 붕괴되면 쿠바인들이 스스로 대처할 것이므로 미국의 개입 우려는 불필요하다고 주장했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "6e6cad43b839",
+      "category": "editorial",
+      "source": "동아일보 사설",
+      "region": "kr",
+      "title": "[사설]불확실한 세계, 양극단의 정치",
+      "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300788/2",
+      "publishedAt": "2026-12-31T14:30:00.000Z",
+      "description": "2026년은 전쟁으로 시작해 전쟁으로 해가 저물었다. 연초 미국의 베네수엘라 기습, 이란 공습에 이어 연말 쿠바에 대한 군사작전이 감행됐다. 미국 우선주의를 앞세운 도널드 트럼프 행정부의 무역전쟁 포성도 계속됐다. 2027년 세계는 미국 중국 러시아 등 초강대국을 중심으로 자국 이익과 안보를 앞세우며 각자도생하는 대(大)분절(Great Fragmentation) 시대로 접어들고 있다. 중동전쟁과 무역전쟁의 이중 파도를 맞은 세계는 고유가, 고물가의 거친 소용돌이에 빨려 들어갔다. 이 여파로 미 집권 공화당은 11·3 중간선거에서 참패했다. 상·하원 모두 민주당이 장악한 ‘여소야대’ 의회가 1월 출범하면 관세와 외교적 성과로 ‘조기 레임덕’ 가능성을 덮으려는 트럼프 대통령과의 충돌이 불가피하다. 미국과 유럽의 정치 지형 변화는 한국과 일본 등 동맹국의 경제·안보에 불확실성을 키운다. 석유, 가스를 수입에 의존하는 한국은 호르무즈 해협과 같은 주요 에너지 해상 수송로가 막히면 직격",
+      "author": null,
+      "summary": "2027년 세계가 국가 간 대분절 시대로 진입한 가운데, 트럼프의 여소야대 의회 충돌과 에너지 수송로 차단 위험이 동맹국의 경제·안보를 위협한다고 우려했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "4713a9275ad1",
+      "category": "editorial",
+      "source": "동아일보 사설",
+      "region": "kr",
+      "title": "[사설]심상찮은 'AI 체르노빌 징후'… 정부-기업 준비돼 있나",
+      "link": "https://www.donga.com/news/Opinion/article/all/20261231/135300792/2",
+      "publishedAt": "2026-12-31T14:27:00.000Z",
+      "description": "미국 빅테크에서 처음으로 최신 인공지능(AI) 모델의 설계도가 외부로 유출됐다. 세계 각국의 정부 기관, 금융회사, 기업을 공격하던 ‘AI 해킹’이 이젠 그 AI 기술의 본산지에도 침투한 것이다. ‘AI 대부’ 제프리 힌턴은 “2027년 체르노빌급 대재앙이 발생할 수 있다”고 했다. 세계 최고 수준의 보안 시스템마저 뚫리면서 이 경고에 더 힘이 실리게 됐다. 구글은 외부 해커의 사이버 공격으로 자사 AI 모델들의 구조를 알 수 있는 ‘코드’가 유출됐다고 최근 발표했다. 작년 10월, 11월 공개한 최신 모델들인데, 그중 하나는 사이버 보안과 고난도 코딩 등에 특화된 최상위 모델이다. 이 시기 앤스로픽도 유사한 공격을 받았고, 지난달에는 프랑스의 미스트랄AI 역시 해킹 피해를 입었다. 해커들이 초강력 AI 모델을 통째 복제할 만큼의 정보를 확보할 경우 곧바로 다른 범죄에 악용할 수 있을 것이다. 또 북한을 포함해 그 누구든 위험 세력에 넘어간다면 전쟁이나 테러에 쓰일 가능성도 배제하",
+      "author": null,
+      "summary": "AI 모델 설계도 유출로 2027년 체르노빌급 대재앙이 발생할 수 있다며, 강력한 AI가 범죄나 테러에 악용될 위험을 경고했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "29cccd638738",
+      "category": "editorial",
+      "source": "NYT Opinion",
+      "region": "intl",
+      "title": "트럼프가 쿠바를 꺾을 수 있다는 착각",
+      "link": "https://www.nytimes.com/2026/12/31/opinion/cuba-attack-castro-reform.html",
+      "publishedAt": "2026-12-31T14:17:23.000Z",
+      "description": "The island’s future must be decided in Havana, not in Washington.",
+      "author": "Carlos Alzugaray",
+      "summary": "트럼프가 쿠바를 꺾을 수 있다고 생각하지만, 쿠바의 미래는 쿠바인 스스로가 결정해야 한다고 비판했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "ad0a3139eaa5",
+      "category": "editorial",
+      "source": "Washington Post Opinions",
+      "region": "intl",
+      "title": "2027년의 빅 서프라이즈에 베팅한다",
+      "link": "https://www.washingtonpost.com/opinions/interactive/2026/12/31/what-big-surprises-does-2027-have-store-take-my-quiz/",
+      "publishedAt": "2026-12-31T12:30:00.000Z",
+      "description": "Will AI break encryption? Will Putin retire to a dacha? This quiz has no wrong answers (yet).",
+      "author": "David Ignatius",
+      "summary": "AI 암호화 기술 돌파, 푸틴 은퇴 등 2027년의 예상 시나리오를 제시하며 독자들의 예측을 요청했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "b16e216dc542",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[알림]더 편안해진 본문 활자, 더 깊어진 질문과 사유…독자와 더 가까워진 경향신문",
+      "link": "https://www.khan.co.kr/article/202612312104005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-31T12:04:00.000Z",
+      "description": "새해 경향신문이 독자 여러분께서 더욱 편하게 읽을 수 있는 신문으로 다가갑니다. 본문 활자를 9.35포인트에서 10.2포인트로 9% 키워 가독성을 높였습니다. 글자 폭과 글자 간 간격도 보기 쉽게 조정했습니다. 오피니언면도 새로워집니다. 각 분야에서 깊이를 쌓아온 필자 40여명이 새로 합류해 흔들리는 국제 질서와 민주주의, 인공지능과 노동, 기후와 문명 전···",
+      "author": null,
+      "summary": "경향신문이 본문 활자를 9% 확대하고 필자 40여명을 새로 영입해 독자와의 거리를 좁히기로 했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "7e5a5e045da1",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[알림]새해, 다른 생각과 마주할 때입니다",
+      "link": "https://www.khan.co.kr/article/202612312054005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-31T11:54:00.000Z",
+      "description": "각 분야 48명의 새 목소리…더 다채로워지는 오피니언새해 경향신문 오피니언면은 더 다양한 목소리로 채워집니다. 세계 경제와 국제정치를 읽어온 석학부터 노동과 이주의 현장을 기록해온 활동가, 교실과 밭과 병동에서 일하는 당사자, 세상을 다르게 보는 젊은 세대까지 새 필자들이 지면에 함께합니다. 필자의 이름을 건 기명칼럼을 늘리고, 사진·미술·건축·사물로 오늘···",
+      "author": null,
+      "summary": "경향신문이 세계 경제, 노동, 교육 등 다양한 분야의 48명 새 필자를 영입해 오피니언 면을 다양화했다.",
+      "summarySource": "llm"
+    },
+    {
+      "id": "0c423135154e",
+      "category": "editorial",
+      "source": "경향신문 오피니언",
+      "region": "kr",
+      "title": "[임종진의 사진, 그 너머의 시선]사진 그 너머에서 내가 알게 된 것",
+      "link": "https://www.khan.co.kr/article/202612311916015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+      "publishedAt": "2026-12-31T10:16:01.000Z",
+      "description": "사진 그 너머에는 무엇이 있을까. 그럴듯한 예술 행위이면서 기억하고 싶은 순간을 채집하는 도구를 넘어 조금은 다르게 어떻게 이해할 수 있을까. 새해 첫날이 열리는 오늘, 다시 열리는 세상 풍경을 바라보며 함께 묻고 답을 나누고 싶다. 누구나 가지고 있을 자기만의 답. 미리 말하자면 그것은 누구나 옳다.첫눈이 소복하게 쌓였던 며칠 전 새벽. 자잘하게 세워둔 ···",
+      "author": "임종진 사진치유자",
+      "summary": "사진이 기억 기록 도구를 넘어 어떤 의미를 가지는지 탐구하며, 새해에 독자들과 함께 그 의미를 나누고 싶다고 제안했다.",
+      "summarySource": "llm"
+    }
+  ],
+  "summarizedAt": "2027-01-01T02:35:35.181Z",
+  "summaryStats": {
+    "llm": 50,
+    "fallback": 0,
+    "model": "claude-haiku-4-5"
+  }
+}
